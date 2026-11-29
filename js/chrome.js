@@ -1098,8 +1098,88 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', cleanSources); else cleanSources();
 
+  // ── Share bar ─────────────────────────────────────────────────
+  // Every article page (anything under /pages/, plus the power rankings) gets a share
+  // bar under the headline and another at the end. New pages get it automatically as
+  // long as they load this file, which every page does.
+  function isArticle() {
+    var p = location.pathname;
+    return /\/pages\//.test(p) || /\/power-rankings/.test(p);
+  }
+  function shareInfo() {
+    var canon = document.querySelector('link[rel="canonical"]');
+    var url = canon && canon.href ? canon.href : 'https://www.foddersports.com' + location.pathname.replace(/\.html$/, '');
+    var og = document.querySelector('meta[property="og:title"]');
+    var title = (og && og.content) || document.title.replace(/\s*\|\s*Fodder Sports\s*$/i, '');
+    return { url: url, title: title };
+  }
+  function shareHtml(where) {
+    var b = function (net, label) { return '<button type="button" class="fs-share-btn" data-net="' + net + '">' + label + '</button>'; };
+    return '<span class="fs-share-label">' + (where === 'end' ? 'Share this' : 'Share') + '</span>' +
+      (navigator.share ? '<button type="button" class="fs-share-btn fs-share-native" data-net="native">Share…</button>' : '') +
+      b('x', 'X') + b('reddit', 'Reddit') + b('facebook', 'Facebook') + b('bluesky', 'Bluesky') + b('copy', 'Copy link');
+  }
+  function doShare(net, btn) {
+    var s = shareInfo(), u = encodeURIComponent(s.url), t = encodeURIComponent(s.title), href = '';
+    if (net === 'native') { navigator.share({ title: s.title, url: s.url }).catch(function () {}); }
+    else if (net === 'x') href = 'https://x.com/intent/post?text=' + t + '&url=' + u;
+    else if (net === 'reddit') href = 'https://www.reddit.com/submit?url=' + u + '&title=' + t;
+    else if (net === 'facebook') href = 'https://www.facebook.com/sharer/sharer.php?u=' + u;
+    else if (net === 'bluesky') href = 'https://bsky.app/intent/compose?text=' + encodeURIComponent(s.title + ' ' + s.url);
+    else if (net === 'copy') {
+      var done = function () { var o = btn.textContent; btn.textContent = 'Copied'; btn.classList.add('on'); setTimeout(function () { btn.textContent = o; btn.classList.remove('on'); }, 1600); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(s.url).then(done, function () { window.prompt('Copy this link:', s.url); });
+      else window.prompt('Copy this link:', s.url);
+    }
+    if (href) window.open(href, '_blank', 'noopener,width=620,height=560');
+    track('share', { network: net, url: s.url });
+  }
+  function mountShare() {
+    if (!isArticle() || document.querySelector('.fs-share')) return;
+    var h1 = null;
+    Array.prototype.some.call(document.querySelectorAll('h1'), function (h) { if (!h.closest('.site-top')) { h1 = h; return true; } return false; });
+    if (!h1) return;
+    var st = document.createElement('style');
+    st.textContent = [
+      '.fs-share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 14px;}',
+      '.fs-share-label{font-family:var(--display,var(--font-head,"Barlow Condensed",sans-serif));font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted,var(--slate,#6b6f76));margin-right:2px;}',
+      '.fs-share-btn{font-family:var(--display,var(--font-head,"Barlow Condensed",sans-serif));font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink,#0a0a0a);background:var(--surface,var(--card-bg,#fff));border:1px solid var(--line,var(--rule,#d9dde4));border-radius:3px;padding:6px 11px;cursor:pointer;line-height:1.2;transition:border-color .15s,color .15s;}',
+      '.fs-share-btn:hover,.fs-share-btn:focus-visible{border-color:#FF4D00;color:#FF4D00;outline:none;}',
+      '.fs-share-btn.on{border-color:#FF4D00;color:#FF4D00;}',
+      '.fs-share-native{background:#FF4D00;border-color:#FF4D00;color:#fff;}',
+      '.fs-share-native:hover{color:#fff;opacity:.88;}',
+      '.fs-share-end{margin-top:8px;padding-top:18px;border-top:1px solid var(--line,var(--rule,#d9dde4));}'
+    ].join('');
+    document.head.appendChild(st);
+
+    var top = document.createElement('div');
+    top.className = 'fs-share fs-share-top';
+    top.innerHTML = shareHtml('top');
+    if (h1.parentElement && h1.parentElement.tagName === 'HEADER' && !h1.parentElement.classList.contains('site-header')) {
+      h1.parentElement.appendChild(top);
+    } else {
+      var after = h1, n = h1.nextElementSibling;
+      if (n && (n.tagName === 'P' || /dek|sub|byline|meta/i.test(n.className || ''))) after = n;
+      after.after(top);
+    }
+
+    var end = document.createElement('div');
+    end.className = 'fs-share fs-share-end';
+    end.innerHTML = shareHtml('end');
+    // End bar: the article's outer wrapper (the block holding the headline that sits right under <body>).
+    var box = document.querySelector('.wrap');
+    if (!box) { box = h1; while (box.parentElement && box.parentElement !== document.body) box = box.parentElement; }
+    if (box && box !== h1) box.appendChild(end);
+
+    document.addEventListener('click', function (e) {
+      var btn = e.target.closest && e.target.closest('.fs-share-btn');
+      if (btn) doShare(btn.getAttribute('data-net'), btn);
+    });
+  }
+
   // ── Boot ───────────────────────────────────────────────────────
   mountTop();
+  mountShare();
   wireNav();
   wrapPageFunctions();
   renderAccount();

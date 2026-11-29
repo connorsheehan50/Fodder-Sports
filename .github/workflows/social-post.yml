@@ -1,0 +1,55 @@
+# Posts each new Fodder Sports story to social media once it is live on the site.
+# Runs after any push that changes a feed. Platforms switch on when their keys are added
+# under Settings > Secrets and variables > Actions (see scripts/social_post.py).
+# It can also be run by hand from the Actions tab to post chosen stories, or to test with a dry run.
+name: Social posts
+
+on:
+  push:
+    branches: [main]
+    paths: ['data/*/feed.json']
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Story ids to post, comma-separated (from feed.json)'
+        required: true
+      dry_run:
+        description: 'Only show what would be posted'
+        type: boolean
+        default: true
+
+concurrency:
+  group: social-posts
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Wait for the site to deploy
+        if: github.event_name == 'push'
+        run: sleep 120
+
+      - name: Post
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          X_ENABLED: ${{ vars.X_ENABLED }}
+          IDS: ${{ inputs.ids }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python scripts/social_post.py --ids "$IDS" $DRY
+          else
+            python scripts/social_post.py --before "$BEFORE"
+          fi
