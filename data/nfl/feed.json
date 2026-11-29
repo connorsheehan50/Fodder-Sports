@@ -4,6 +4,74 @@
   "season": 2026,
   "items": [
     {
+      "id": "recap-den-pit-w12",
+      "type": "recap",
+      "date": "Nov. 27",
+      "teams": [
+        "DEN",
+        "PIT"
+      ],
+      "teams_full": [
+        "Denver Broncos",
+        "Pittsburgh Steelers"
+      ],
+      "title": "Steelers 27, Broncos 5: Pittsburgh's Defense Answers a Week of Chaos",
+      "desc": "T.J. Watt and Jalen Ramsey scored defensive touchdowns two days after the Steelers released Aaron Rodgers.",
+      "url": "/nfl/pages/broncos-at-steelers-recap-w12.html",
+      "because": null
+    },
+    {
+      "id": "recap-kc-buf-w12",
+      "type": "recap",
+      "date": "Nov. 26",
+      "teams": [
+        "KC",
+        "BUF"
+      ],
+      "teams_full": [
+        "Kansas City Chiefs",
+        "Buffalo Bills"
+      ],
+      "title": "Bills 13, Chiefs 10: Tyler Bass Wins It From 57 Yards in the Rain",
+      "desc": "Buffalo won a rain-soaked defensive struggle on the final play after a punt return set up Bass' field goal.",
+      "url": "/nfl/pages/chiefs-at-bills-recap-w12.html",
+      "because": null
+    },
+    {
+      "id": "recap-phi-dal-w12",
+      "type": "recap",
+      "date": "Nov. 26",
+      "teams": [
+        "PHI",
+        "DAL"
+      ],
+      "teams_full": [
+        "Philadelphia Eagles",
+        "Dallas Cowboys"
+      ],
+      "title": "Eagles 39, Cowboys 38: Joe Milton Leads Biggest Thanksgiving Comeback",
+      "desc": "Philadelphia erased a 31-10 third-quarter deficit and won on Jake Elliott's 59-yard field goal with two seconds left.",
+      "url": "/nfl/pages/eagles-at-cowboys-recap-w12.html",
+      "because": null
+    },
+    {
+      "id": "recap-chi-det-w12",
+      "type": "recap",
+      "date": "Nov. 26",
+      "teams": [
+        "CHI",
+        "DET"
+      ],
+      "teams_full": [
+        "Chicago Bears",
+        "Detroit Lions"
+      ],
+      "title": "Bears 39, Lions 35: Williams Finds Odunze With Three Seconds Left",
+      "desc": "Chicago rallied from 11 points down in the fourth quarter and took its only lead of the day on the final play.",
+      "url": "/nfl/pages/bears-at-lions-recap-w12.html",
+      "because": null
+    },
+    {
       "id": "preview-car-tb-w12",
       "type": "preview",
       "date": "Mon, Nov. 30 · 8:15 PM ET",
