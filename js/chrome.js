@@ -611,6 +611,18 @@
   };
   var LEAGUE_LABEL = { NCAAB: 'NCAAM' };
 
+  // "NFL:chi" for pro teams (abbreviation), "NCAAF:333" for college and soccer (ESPN number): the ids readers' picks use
+  function teamKey(sport, t) {
+    if (!t) return '';
+    var pro = /^(NFL|NBA|MLB|NHL|WNBA)$/.test(sport);
+    return sport + ':' + (pro ? String(t.abbreviation || '').toLowerCase() : String(t.id || ''));
+  }
+  function leagueBadgeHtml(sport) {
+    var logo = { NFL: 'nfl', NBA: 'nba', MLB: 'mlb', NHL: 'nhl', WNBA: 'wnba' }[sport];
+    return '<span class="fs-league">' + (logo ? '<img src="https://a.espncdn.com/i/teamlogos/leagues/500/' + logo + '.png" alt="" loading="lazy" onerror="this.remove()">' : '') +
+      esc(({ NCAAB: 'NCAAM', NCAAF: 'CFB' })[sport] || sport) + '</span>';
+  }
+
   function teamGames(fav) {
     var path = SPORT_PATH[fav.sport];
     if (!path || !fav.abbr) return Promise.resolve([]);
@@ -639,6 +651,7 @@
           away: (away.team || {}).shortDisplayName || (away.team || {}).displayName || '',
           homeFull: (home.team || {}).displayName || '',
           awayFull: (away.team || {}).displayName || '',
+          homeKey: teamKey(fav.sport, home.team), awayKey: teamKey(fav.sport, away.team),
           neutral: !!c.neutralSite,
           tv: b ? ((b.media && b.media.shortName) || (b.names || [])[0] || '') : '',
           fav: fav.name
@@ -707,15 +720,15 @@
       }
       el.innerHTML = games.map(function (g) {
         var dt = fmtDate(g.time);
-        function nm(short, full) {
+        function nm(short, full, key) {
           var mine = favNames.indexOf(full) >= 0 || favNames.some(function (n) { return full.indexOf(n) === 0; });
-          return mine ? '<b>' + esc(short) + '</b>' : esc(short);
+          return mine ? '<b class="fs-sched-fav" data-chip="' + esc(key) + '">' + esc(short) + '</b>' : esc(short);
         }
         var url = previewUrl(g, feed);
         var tag = url ? 'a href="' + esc(url) + '"' : 'div';
-        return '<' + tag + ' class="fs-sched-row">' +
-          '<div class="fs-sched-meta"><span class="fs-sched-league">' + esc(LEAGUE_LABEL[g.sport] || g.sport) + '</span>' + esc(dt.day) + '</div>' +
-          '<div class="fs-sched-teams">' + nm(g.away, g.awayFull) + ' <span style="font-weight:600;">' + (g.neutral ? 'vs' : 'at') + '</span> ' + nm(g.home, g.homeFull) + '</div>' +
+        return '<' + tag + ' class="fs-sched-row" data-teams="' + esc(g.awayKey + ' ' + g.homeKey) + '">' +
+          '<div class="fs-sched-meta">' + leagueBadgeHtml(g.sport) + esc(dt.day) + '</div>' +
+          '<div class="fs-sched-teams">' + nm(g.away, g.awayFull, g.awayKey) + ' <span style="font-weight:600;">' + (g.neutral ? 'vs' : 'at') + '</span> ' + nm(g.home, g.homeFull, g.homeKey) + '</div>' +
           '<div class="fs-sched-sub">' + esc(dt.time) + (g.tv ? ' · ' + esc(g.tv) : '') + (url ? ' · <span style="color:var(--orange);font-weight:700;">Read the preview →</span>' : '') + '</div>' +
           '</' + (url ? 'a' : 'div') + '>';
       }).join('');
@@ -964,6 +977,58 @@
   }
   window.fsApplyFavHighlights = applyFavHighlights;
 
+  // ── Your teams in the feed and the schedule ─────────────────────
+  // Anything with data-teams="NFL:chi NFL:det" (feed cards, schedule rows) gets a team-color edge
+  // when one of those teams is yours (two colors when both are), and its [data-chip] tags fill with
+  // the team color. NFL colors are the hand-picked ones above; other sports come from js/teams-data.js.
+  function favKeySet() {
+    var set = {};
+    favorites().forEach(function (f) {
+      var a = String(f.abbr || '').toLowerCase();
+      if (f.sport === 'NFL' && (a === 'was' || a === 'wsh')) { set['NFL:was'] = 1; set['NFL:wsh'] = 1; }
+      set[f.sport + ':' + a] = 1;
+      var al = window.FS_TEAM_ALIASES && (window.FS_TEAM_ALIASES[f.sport] || {})[a];
+      if (al) set[f.sport + ':' + al] = 1;
+    });
+    return set;
+  }
+  var colorWait = null;
+  function teamHex(key) {
+    var i = key.indexOf(':'), sport = key.slice(0, i), abbr = key.slice(i + 1);
+    if (sport === 'NFL') { var A = abbr.toUpperCase(); return NFL_COLORS[A === 'WSH' ? 'WAS' : A] || null; }
+    if (window.fsFindTeam) { var t = window.fsFindTeam(sport, abbr); return t && t.c ? '#' + t.c : null; }
+    // other sports need the team list once; repaint when it arrives
+    if (!colorWait && typeof loadTeams === 'function') colorWait = loadTeams().then(function () { paintFavItems(true); });
+    return null;
+  }
+  function paintFavItems(force) {
+    var favs = favKeySet();
+    document.querySelectorAll('[data-teams]').forEach(function (el) {
+      var keys = String(el.getAttribute('data-teams') || '').split(/\s+/).filter(function (k) { return favs[k]; });
+      var sig = keys.join(' ');
+      if (!force && el.getAttribute('data-fav-sig') === sig) return;
+      el.setAttribute('data-fav-sig', sig);
+      el.classList.toggle('fs-fav-item', keys.length > 0);
+      el.querySelectorAll('[data-chip]').forEach(function (c) {
+        var k = c.getAttribute('data-chip'), on = !!favs[k];
+        c.classList.toggle('fs-chip-fav', on);
+        if (on) {
+          var rgb = hexRgb(teamHex(k) || '#FF4D00');
+          c.style.background = 'rgb(' + rgb.join(',') + ')';
+          c.style.color = tagText(rgb);
+        } else if (c.classList.contains('card-team')) {
+          c.style.background = 'var(--ink)'; c.style.color = 'var(--off-white)';
+        } else { c.style.background = ''; c.style.color = ''; }
+      });
+      if (!keys.length) return;
+      var c1 = hexRgb(teamHex(keys[0]) || '#FF4D00'), c2 = keys[1] ? hexRgb(teamHex(keys[1]) || '#FF4D00') : c1;
+      el.style.setProperty('--fav1', 'rgb(' + c1.join(',') + ')');
+      el.style.setProperty('--fav2', 'rgb(' + c2.join(',') + ')');
+      el.style.setProperty('--fav-tint', 'rgba(' + c1.join(',') + ',.07)');
+    });
+  }
+  window.fsPaintFavItems = paintFavItems;
+
   var favCss = document.createElement('style');
   favCss.textContent = [
     'tr.fs-fav > td{background:var(--fav-tint) !important;border-top:2px solid var(--fav) !important;border-bottom:2px solid var(--fav) !important;}',
@@ -972,6 +1037,14 @@
     '.ranking-row.fs-fav{background:var(--fav-tint);box-shadow:inset 0 0 0 2px var(--fav);border-radius:4px;}',
     '.ranking-row.rank-extra:not(.fs-fav){display:none !important;}',
     '.ranking-row.rank-extra.fs-fav{margin-top:6px;}',
+    '.card.fs-fav-item{position:relative;}',
+    '.fs-fav-item::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;z-index:5;background:linear-gradient(var(--fav1) 0 50%,var(--fav2) 50% 100%);}',
+    '.card.fs-fav-item .card-body{background:linear-gradient(90deg,var(--fav-tint),transparent 70%);}',
+    '.card.fs-fav-item{border-color:var(--fav1) !important;}',
+    '.fs-sched-row.fs-fav-item{position:relative;padding-left:20px;}',
+    '.fs-sched-fav{display:inline-block;padding:1px 7px;border-radius:3px;background:var(--ink);color:#fff;}',
+    '.card-league,.fs-league{display:inline-flex;align-items:center;gap:4px;font-family:var(--font-head);font-size:10px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);border:1px solid var(--rule);background:var(--card-bg);padding:1px 6px 1px 4px;border-radius:3px;line-height:16px;}',
+    '.card-league img,.fs-league img{width:14px;height:14px;object-fit:contain;}',
     '.fs-fav-tag{display:inline-block;font-family:var(--font-head);font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;line-height:1;color:var(--fav-text);background:var(--fav);padding:3px 6px;border-radius:2px;margin-left:8px;vertical-align:middle;white-space:nowrap;}'
   ].join('\n');
   document.head.appendChild(favCss);
@@ -979,13 +1052,14 @@
   var favTimer = null;
   new MutationObserver(function () {
     clearTimeout(favTimer);
-    favTimer = setTimeout(applyFavHighlights, 30);
+    favTimer = setTimeout(function () { applyFavHighlights(); paintFavItems(); }, 30);
   }).observe(document.documentElement, { childList: true, subtree: true });
   window.addEventListener('fs-account', function () {
     document.querySelectorAll('.fs-fav').forEach(function (el) { el.classList.remove('fs-fav'); });
     applyFavHighlights();
+    paintFavItems(true);
   });
-  document.addEventListener('DOMContentLoaded', applyFavHighlights);
+  document.addEventListener('DOMContentLoaded', function () { applyFavHighlights(); paintFavItems(); });
 
   // ── Nav: teams panel inside each sport's dropdown ─────────────
   var teamsData = null;

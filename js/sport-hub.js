@@ -45,7 +45,7 @@
     $('feed').innerHTML = empty(LABEL + ' power rankings are coming.');
   } else {
     F.json('/data/' + SLUG + '/feed.json?t=' + Date.now()).catch(function () { return { items: [] }; }).then(function (feed) {
-      var items = (feed && feed.items) || [];
+      var items = ((feed && feed.items) || []).map(function (i) { return Object.assign({ sport: SPORT }, i); });
       if (TAB !== 'all') items = items.filter(function (i) { return i.type === TAB; });
       $('feed').innerHTML = items.length && window.buildCard ? items.map(window.buildCard).join('')
         : empty('No ' + LABEL + ' ' + (TAB === 'all' ? 'stories' : NAMES[TAB] || 'stories') + ' yet. Fodder Sports ' + LABEL + ' coverage is coming.');

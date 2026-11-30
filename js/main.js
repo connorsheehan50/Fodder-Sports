@@ -35,6 +35,13 @@ function typeLabel(type) {
 
 // ── Feed Card ────────────────────────────────────────────────
 
+// League badge on every card: logo where the league has one, then the short name
+function leagueName(sport) { return { NCAAB: 'NCAAM', NCAAF: 'CFB' }[sport] || sport; }
+function leagueBadge(sport) {
+  const logo = { NFL: 'nfl', NBA: 'nba', MLB: 'mlb', NHL: 'nhl', WNBA: 'wnba' }[sport];
+  return `<span class="card-league">${logo ? `<img src="https://a.espncdn.com/i/teamlogos/leagues/500/${logo}.png" alt="" loading="lazy" onerror="this.remove()">` : ''}${escHtml(leagueName(sport))}</span>`;
+}
+
 function buildCard(item) {
   const t = typeLabel(item.type);
   const teamA = item.teams ? item.teams[0] : '';
@@ -42,10 +49,13 @@ function buildCard(item) {
   const because = item.because ? `<div class="card-because">${escHtml(item.because)}</div>` : '';
   const desc = item.desc ? `<div class="card-desc">${escHtml(item.desc)}</div>` : '';
 
+  // Which league this story belongs to. Feeds other than the NFL's set item.sport (or the page that loads them does).
+  const sport = item.sport || 'NFL';
+  const LOGO_DIR = { NFL: 'nfl', NBA: 'nba', MLB: 'mlb', NHL: 'nhl', WNBA: 'wnba', NCAAF: 'ncaa', NCAAB: 'ncaa', NCAAW: 'ncaa', Soccer: 'soccer' };
   // ESPN logo CDN — WAS uses 'wsh'
   const espnAbbr = { 'WAS': 'wsh' };
   function logoUrl(abbr) {
-    return `https://a.espncdn.com/i/teamlogos/nfl/500/${(espnAbbr[abbr] || abbr).toLowerCase()}.png`;
+    return `https://a.espncdn.com/i/teamlogos/${LOGO_DIR[sport] || 'nfl'}/500/${(espnAbbr[abbr] || abbr).toLowerCase()}.png`;
   }
 
   const thumbBg = { preview: '#0d1a2e', recap: '#0a1a10', trade: '#1a0d00', breaking: '#1a0505', story: '#0d0a1a', rankings: '#000d1a' }[item.type] || '#0d0d0d';
@@ -65,7 +75,7 @@ function buildCard(item) {
   } else if (teamA) {
     thumbInner = `<div style="display:flex;align-items:center;justify-content:center;padding-top:6px;">${logoCircle(teamA, 50)}</div>`;
   } else {
-    thumbInner = `<div style="font-family:var(--font-head);font-size:11px;font-weight:800;color:rgba(255,255,255,.3);text-align:center;letter-spacing:.06em;">NFL</div>`;
+    thumbInner = `<div style="font-family:var(--font-head);font-size:11px;font-weight:800;color:rgba(255,255,255,.3);text-align:center;letter-spacing:.06em;">${escHtml(leagueName(sport))}</div>`;
   }
 
   const rkWeek = item.type === 'rankings' ? rkWeekFromItem(item) : 0;
@@ -76,14 +86,17 @@ function buildCard(item) {
         ${thumbInner}
       </div>`;
 
+  // data-teams lets the header script color the card for the reader's own teams (team-color edge and tag)
+  const teamKeys = (item.teams || []).map(a => sport + ':' + String(a).toLowerCase()).join(' ');
   return `
-    <a href="${escHtml(item.url || '#')}" class="card">
+    <a href="${escHtml(item.url || '#')}" class="card" data-sport="${escHtml(sport)}" data-teams="${escHtml(teamKeys)}">
       ${thumbHtml}
       <div class="card-body">
         <div class="card-meta">
+          ${leagueBadge(sport)}
           <span class="card-type ${t.cls}">${t.label}</span>
           <span class="card-date">${escHtml(item.date || '')}</span>
-          ${item.teams_full ? item.teams_full.map(tf => `<span style="font-family:var(--font-head);font-size:10px;font-weight:800;background:var(--ink);color:var(--off-white);padding:2px 6px;border-radius:2px;">${escHtml(tf)}</span>`).join('') : ''}
+          ${item.teams_full ? item.teams_full.map((tf, i) => `<span class="card-team" data-chip="${escHtml(item.teams && item.teams[i] ? sport + ':' + String(item.teams[i]).toLowerCase() : '')}" style="font-family:var(--font-head);font-size:10px;font-weight:800;background:var(--ink);color:var(--off-white);padding:2px 6px;border-radius:2px;">${escHtml(tf)}</span>`).join('') : ''}
         </div>
         ${because}
         <div class="card-title">${escHtml(item.title)}</div>

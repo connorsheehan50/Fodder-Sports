@@ -119,6 +119,7 @@
           (i.teams_full || []).indexOf(team.name) >= 0;
       });
       if (!items.length) { el.innerHTML = '<div class="tm-box"><p class="tm-empty">No Fodder Sports stories on the ' + E(team.short || team.name) + ' yet.</p></div>'; return; }
+      items = items.map(function (i) { return Object.assign({ sport: SPORT }, i); });
       el.innerHTML = window.buildCard ? items.map(window.buildCard).join('') : items.map(function (i) {
         return '<a class="tm-box" style="display:block;text-decoration:none;color:inherit" href="' + E(i.url) + '"><b>' + E(i.title) + '</b><br><span class="tm-empty">' + E(i.desc || '') + '</span></a>';
       }).join('');

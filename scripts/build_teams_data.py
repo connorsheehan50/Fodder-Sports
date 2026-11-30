@@ -56,6 +56,53 @@ SHORT_GROUP = {  # conference names as fans say them
 }
 
 
+# NFL colors picked by hand (Bears orange, Vikings purple, Chargers powder blue...); same as js/chrome.js
+NFL_COLORS = {
+    'ari': '97233F', 'atl': 'A71930', 'bal': '241773', 'buf': '00338D', 'car': '0085CA', 'chi': 'C83803', 'cin': 'FB4F14',
+    'cle': 'FF3C00', 'dal': '003594', 'den': 'FB4F14', 'det': '0076B6', 'gb': 'FFB612', 'hou': 'A71930', 'ind': '002C5F',
+    'jax': '006778', 'kc': 'E31837', 'lv': 'A5ACAF', 'lac': '0080C6', 'lar': '003594', 'mia': '008E97', 'min': '4F2683',
+    'ne': 'C60C30', 'no': 'D3BC8D', 'nyg': '0B2265', 'nyj': '125740', 'phi': '004C54', 'pit': 'FFB612', 'sf': 'AA0000',
+    'sea': '69BE28', 'tb': 'D50A0A', 'ten': '4B92DB', 'wsh': '773141',
+}
+SITE = 'https://site.api.espn.com/apis/site/v2/sports/'
+
+
+def vivid(primary, alt):
+    """The team's color for highlights: the primary, unless it is near-black or gray and the alternate is brighter."""
+    def hls(h):
+        import colorsys
+        try:
+            r, g, b = (int(h[i:i + 2], 16) / 255 for i in (0, 2, 4))
+        except (ValueError, TypeError):
+            return None
+        return colorsys.rgb_to_hls(r, g, b)
+    p, a = hls(primary), hls(alt)
+    if not p:
+        return (alt or '').upper() or None
+    dull = p[1] < 0.22 or p[2] < 0.25
+    if dull and a and 0.22 <= a[1] <= 0.8 and a[2] >= 0.35:
+        return alt.upper()
+    return primary.upper()
+
+
+def colors(path, qs='limit=1000'):
+    """ESPN team id -> highlight color, from the league's team list."""
+    req = urllib.request.Request(SITE + path + '/teams?' + qs, headers={'User-Agent': 'FodderSports/1.0'})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.load(r)
+    except Exception:
+        return {}
+    out = {}
+    for lg in d.get('sports', [{}])[0].get('leagues', []):
+        for t in lg.get('teams', []):
+            t = t['team']
+            c = vivid(t.get('color'), t.get('alternateColor'))
+            if c:
+                out[str(t['id'])] = c
+    return out
+
+
 def get(path, qs):
     req = urllib.request.Request(API + path + '/standings?' + qs, headers={'User-Agent': 'FodderSports/1.0'})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -71,13 +118,16 @@ def leaves(node, trail):
         yield from leaves(child, trail + [child.get('name') or child.get('abbreviation') or ''])
 
 
-def team_row(entry, id_mode):
+def team_row(entry, id_mode, palette=None):
     t = entry['team']
     abbr = (t.get('abbreviation') or '').lower() if id_mode == 'abbr' else str(t['id'])
     row = {'name': t.get('displayName') or t.get('name'), 'abbr': abbr,
            'short': t.get('shortDisplayName') or t.get('name') or ''}
     if abbr != str(t['id']):
         row['id'] = str(t['id'])   # ESPN number, needed for data calls; omitted when it equals abbr
+    c = NFL_COLORS.get(abbr) if id_mode == 'abbr' and palette is NFL_COLORS else (palette or {}).get(str(t['id']))
+    if c:
+        row['c'] = c            # highlight color (hex, no #)
     return row
 
 
@@ -85,13 +135,20 @@ def build():
     out = {}
     for key, label, path, id_mode, sources in SPORTS:
         teams, seen = [], set()
+        if key == 'NFL':
+            palette = NFL_COLORS
+        else:
+            palette = {}
+            groups = [q.split('&')[0].split('=')[1] for _, q in sources if q.startswith('group=')]
+            for g in groups or [None]:
+                palette.update(colors(path, 'limit=1000' + ('&groups=' + g if g else '')))
         for level, qs in sources:
             for trail, entries in leaves(get(path, qs), []):
                 # trail is e.g. ['American Football Conference', 'AFC East'] or ['Big Ten Conference']
                 group = trail[-1] if trail else label
                 parent = SHORT_GROUP.get(trail[0], trail[0]) if len(trail) > 1 else ''
                 for e in entries:
-                    row = team_row(e, id_mode)
+                    row = team_row(e, id_mode, palette)
                     if row['abbr'] in seen:
                         continue
                     seen.add(row['abbr'])
@@ -114,9 +171,10 @@ def build():
 
     soccer, seen = [], set()
     for slug, name in SOCCER:
+        palette = colors('soccer/' + slug)
         for trail, entries in leaves(get('soccer/' + slug, ''), []):
             for e in entries:
-                row = team_row(e, 'id')
+                row = team_row(e, 'id', palette)
                 key = (slug, row['abbr'])
                 if key in seen:
                     continue
