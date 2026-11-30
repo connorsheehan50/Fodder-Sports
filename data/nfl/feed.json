@@ -4,6 +4,176 @@
   "season": 2026,
   "items": [
     {
+      "id": "recap-ne-lac-w12",
+      "type": "recap",
+      "date": "Nov. 29",
+      "teams": [
+        "NE",
+        "LAC"
+      ],
+      "teams_full": [
+        "New England Patriots",
+        "Los Angeles Chargers"
+      ],
+      "title": "Patriots 35, Chargers 10: Stevenson Scores Four in a Rout",
+      "desc": "Tommy DeVito played clean in his first start for New England, and the Chargers fumbled four times.",
+      "url": "/nfl/pages/patriots-at-chargers-recap-w12.html",
+      "because": null
+    },
+    {
+      "id": "recap-was-ari-w12",
+      "type": "recap",
+      "date": "Nov. 29",
+      "teams": [
+        "WAS",
+        "ARI"
+      ],
+      "teams_full": [
+        "Washington Commanders",
+        "Arizona Cardinals"
+      ],
+      "title": "Commanders 27, Cardinals 17: Six Takeaways and a Return Score",
+      "desc": "Washington's defense forced six turnovers, and a fumbled kickoff return sealed Arizona's 12th straight home loss.",
+      "url": "/nfl/pages/commanders-at-cardinals-recap-w12.html",
+      "because": null
+    },
+    {
+      "id": "recap-sea-sf-w12",
+      "type": "recap",
+      "date": "Nov. 29",
+      "teams": [
+        "SEA",
+        "SF"
+      ],
+      "teams_full": [
+        "Seattle Seahawks",
+        "San Francisco 49ers"
+      ],
+      "title": "49ers 20, Seahawks 17: Nine Sacks Fuel a Second-Half Comeback",
+      "desc": "San Francisco erased a 17-3 halftime deficit with Mac Jones starting for the injured Brock Purdy.",
+      "url": "/nfl/pages/seahawks-at-49ers-recap-w12.html",
+      "because": null
+    },
+    {
+      "id": "recap-ten-jax-w12",
+      "type": "recap",
+      "date": "Nov. 29",
+      "teams": [
+        "TEN",
+        "JAX"
+      ],
+      "teams_full": [
+        "Tennessee Titans",
+        "Jacksonville Jaguars"
+      ],
+      "title": "Jaguars 37, Titans 20: Four Straight Touchdowns, but Costly Injuries",
+      "desc": "Jacksonville scored on its first four possessions, then lost two starters for the season.",
+      "url": "/nfl/pages/titans-at-jaguars-recap-w12.html",
+      "because": null
+    },
+    {
+      "id": "recap-lv-cle-w12",
+      "type": "recap",
+      "date": "Nov. 29",
+      "teams": [
+        "LV",
+        "CLE"
+      ],
+      "teams_full": [
+        "Las Vegas Raiders",
+        "Cleveland Browns"
+      ],
+      "title": "Raiders 16, Browns 13: Fernando Mendoza Gets His First Win",
+      "desc": "A fumbled kickoff and two Matt Gay field goals beat Cleveland, and Deshaun Watson was carted off late.",
+      "url": "/nfl/pages/raiders-at-browns-recap-w12.html",
+      "because": null
+    },
+    {
+      "id": "recap-nyg-ind-w12",
+      "type": "recap",
+      "date": "Nov. 29",
+      "teams": [
+        "NYG",
+        "IND"
+      ],
+      "teams_full": [
+        "New York Giants",
+        "Indianapolis Colts"
+      ],
+      "title": "Giants 34, Colts 30: Xavier Gipson's Punt Return Wins It",
+      "desc": "New York survived Anthony Richardson Sr.'s first start for Indianapolis, and John Harbaugh earned his 200th win.",
+      "url": "/nfl/pages/giants-at-colts-recap-w12.html",
+      "because": null
+    },
+    {
+      "id": "recap-nyj-mia-w12",
+      "type": "recap",
+      "date": "Nov. 29",
+      "teams": [
+        "NYJ",
+        "MIA"
+      ],
+      "teams_full": [
+        "New York Jets",
+        "Miami Dolphins"
+      ],
+      "title": "Jets 23, Dolphins 12: Bailey Breaks the Rookie Record in Miami",
+      "desc": "New York won its second straight game with five sacks and two late interceptions of Kyle McCord.",
+      "url": "/nfl/pages/jets-at-dolphins-recap-w12.html",
+      "because": null
+    },
+    {
+      "id": "recap-bal-hou-w12",
+      "type": "recap",
+      "date": "Nov. 29",
+      "teams": [
+        "BAL",
+        "HOU"
+      ],
+      "teams_full": [
+        "Baltimore Ravens",
+        "Houston Texans"
+      ],
+      "title": "Texans 26, Ravens 23 (OT): A Blocked Kick Saves Houston",
+      "desc": "Houston rallied from 14 down, blocked a go-ahead field goal with 16 seconds left, and won on a 57-yarder in overtime.",
+      "url": "/nfl/pages/ravens-at-texans-recap-w12.html",
+      "because": null
+    },
+    {
+      "id": "recap-no-cin-w12",
+      "type": "recap",
+      "date": "Nov. 29",
+      "teams": [
+        "NO",
+        "CIN"
+      ],
+      "teams_full": [
+        "New Orleans Saints",
+        "Cincinnati Bengals"
+      ],
+      "title": "Bengals 19, Saints 9: Cincinnati's Defense Wins an Ugly One in the Rain",
+      "desc": "The Saints went 0 for 4 on fourth down, twice from the Cincinnati 1-yard line.",
+      "url": "/nfl/pages/saints-at-bengals-recap-w12.html",
+      "because": null
+    },
+    {
+      "id": "recap-atl-min-w12",
+      "type": "recap",
+      "date": "Nov. 29",
+      "teams": [
+        "ATL",
+        "MIN"
+      ],
+      "teams_full": [
+        "Atlanta Falcons",
+        "Minnesota Vikings"
+      ],
+      "title": "Vikings 28, Falcons 14: Four Takeaways Spoil Atlanta's Comeback",
+      "desc": "Michael Penix Jr. turned it over on back-to-back fourth-quarter possessions after Atlanta tied it at 14.",
+      "url": "/nfl/pages/falcons-at-vikings-recap-w12.html",
+      "because": null
+    },
+    {
       "id": "breaking-jamar-cain-20261130",
       "type": "breaking",
       "date": "Nov. 30",
