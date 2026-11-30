@@ -4,6 +4,21 @@
   "season": 2026,
   "items": [
     {
+      "id": "breaking-jamar-cain-20261130",
+      "type": "breaking",
+      "date": "Nov. 30",
+      "teams": [
+        "DEN"
+      ],
+      "teams_full": [
+        "Denver Broncos"
+      ],
+      "title": "Broncos Defensive Line Coach Jamar Cain Dies at 46",
+      "desc": "The Broncos announced Monday that Cain, who built one of the league's best pass rushes on Sean Payton's staff, died suddenly. No cause has been given.",
+      "url": "/nfl/pages/breaking-jamar-cain-20261130.html",
+      "because": null
+    },
+    {
       "id": "recap-den-pit-w12",
       "type": "recap",
       "date": "Nov. 27",
