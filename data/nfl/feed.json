@@ -4,14 +4,14 @@
   "season": 2026,
   "items": [
     {
-      "id": "power-rankings-w13",
-      "type": "power-rankings",
+      "id": "rankings-w13",
+      "type": "rankings",
       "date": "Dec. 1",
       "teams": [],
       "teams_full": [],
       "title": "Week 13 Power Rankings: Bills Dethrone Chiefs on Thanksgiving, Bears Rise to No. 3",
       "desc": "San Francisco stays at the top after Mac Jones fills in for Brock Purdy. Buffalo climbs to No. 2 after beating Kansas City. Chicago surges to No. 3 after a Thanksgiving win over Detroit.",
-      "url": "/nfl/pages/power-rankings.html",
+      "url": "/nfl/power-rankings.html",
       "because": null
     },
     {
@@ -270,7 +270,7 @@
     {
       "id": "preview-car-tb-w12",
       "type": "preview",
-      "date": "Mon, Nov. 30 \u00b7 8:15 PM ET",
+      "date": "Mon, Nov. 30 · 8:15 PM ET",
       "teams": [
         "CAR",
         "TB"
@@ -287,7 +287,7 @@
     {
       "id": "preview-ne-lac-w12",
       "type": "preview",
-      "date": "Sun, Nov. 29 \u00b7 4:05 PM ET",
+      "date": "Sun, Nov. 29 · 4:05 PM ET",
       "teams": [
         "NE",
         "LAC"
@@ -304,7 +304,7 @@
     {
       "id": "preview-was-ari-w12",
       "type": "preview",
-      "date": "Sun, Nov. 29 \u00b7 4:25 PM ET",
+      "date": "Sun, Nov. 29 · 4:25 PM ET",
       "teams": [
         "WAS",
         "ARI"
@@ -321,7 +321,7 @@
     {
       "id": "preview-sea-sf-w12",
       "type": "preview",
-      "date": "Sun, Nov. 29 \u00b7 4:25 PM ET",
+      "date": "Sun, Nov. 29 · 4:25 PM ET",
       "teams": [
         "SEA",
         "SF"
@@ -338,7 +338,7 @@
     {
       "id": "preview-ten-jax-w12",
       "type": "preview",
-      "date": "Sun, Nov. 29 \u00b7 4:05 PM ET",
+      "date": "Sun, Nov. 29 · 4:05 PM ET",
       "teams": [
         "TEN",
         "JAX"
@@ -355,7 +355,7 @@
     {
       "id": "preview-lv-cle-w12",
       "type": "preview",
-      "date": "Sun, Nov. 29 \u00b7 8:20 PM ET",
+      "date": "Sun, Nov. 29 · 8:20 PM ET",
       "teams": [
         "LV",
         "CLE"
@@ -372,7 +372,7 @@
     {
       "id": "preview-nyg-ind-w12",
       "type": "preview",
-      "date": "Sun, Nov. 29 \u00b7 1:00 PM ET",
+      "date": "Sun, Nov. 29 · 1:00 PM ET",
       "teams": [
         "NYG",
         "IND"
@@ -389,7 +389,7 @@
     {
       "id": "preview-nyj-mia-w12",
       "type": "preview",
-      "date": "Sun, Nov. 29 \u00b7 1:00 PM ET",
+      "date": "Sun, Nov. 29 · 1:00 PM ET",
       "teams": [
         "NYJ",
         "MIA"
@@ -406,7 +406,7 @@
     {
       "id": "preview-bal-hou-w12",
       "type": "preview",
-      "date": "Sun, Nov. 29 \u00b7 1:00 PM ET",
+      "date": "Sun, Nov. 29 · 1:00 PM ET",
       "teams": [
         "BAL",
         "HOU"
@@ -423,7 +423,7 @@
     {
       "id": "preview-no-cin-w12",
       "type": "preview",
-      "date": "Sun, Nov. 29 \u00b7 1:00 PM ET",
+      "date": "Sun, Nov. 29 · 1:00 PM ET",
       "teams": [
         "NO",
         "CIN"
@@ -440,7 +440,7 @@
     {
       "id": "preview-atl-min-w12",
       "type": "preview",
-      "date": "Sun, Nov. 29 \u00b7 1:00 PM ET",
+      "date": "Sun, Nov. 29 · 1:00 PM ET",
       "teams": [
         "ATL",
         "MIN"
@@ -474,7 +474,7 @@
     {
       "id": "preview-den-pit-w12",
       "type": "preview",
-      "date": "Fri, Nov. 27 \u00b7 3:00 PM ET",
+      "date": "Fri, Nov. 27 · 3:00 PM ET",
       "teams": [
         "DEN",
         "PIT"
@@ -491,7 +491,7 @@
     {
       "id": "preview-kc-buf-w12",
       "type": "preview",
-      "date": "Thu, Nov. 26 \u00b7 8:20 PM ET",
+      "date": "Thu, Nov. 26 · 8:20 PM ET",
       "teams": [
         "KC",
         "BUF"
@@ -508,7 +508,7 @@
     {
       "id": "preview-phi-dal-w12",
       "type": "preview",
-      "date": "Thu, Nov. 26 \u00b7 4:30 PM ET",
+      "date": "Thu, Nov. 26 · 4:30 PM ET",
       "teams": [
         "PHI",
         "DAL"
@@ -525,7 +525,7 @@
     {
       "id": "preview-chi-det-w12",
       "type": "preview",
-      "date": "Thu, Nov. 26 \u00b7 1:00 PM ET",
+      "date": "Thu, Nov. 26 · 1:00 PM ET",
       "teams": [
         "CHI",
         "DET"
@@ -542,7 +542,7 @@
     {
       "id": "preview-gb-lar-w12",
       "type": "preview",
-      "date": "Wed, Nov. 25 \u00b7 8:00 PM ET",
+      "date": "Wed, Nov. 25 · 8:00 PM ET",
       "teams": [
         "GB",
         "LAR"
@@ -579,13 +579,13 @@
       "teams_full": [],
       "title": "Week 12 Power Rankings: 49ers Reclaim No. 1, Jaguars and Bengals Slide",
       "desc": "San Francisco returns to the top of our consensus after routing Minnesota in Mexico City. Jacksonville and Cincinnati each fall three spots after losses to the Giants and Commanders, and Kansas City climbs to third.",
-      "url": "/nfl/power-rankings.html",
+      "url": "/nfl/power-rankings-w12.html",
       "because": null
     },
     {
       "id": "preview-no-chi-w11",
       "type": "preview",
-      "date": "Sun, Nov. 22 \u00b7 1:00 PM ET",
+      "date": "Sun, Nov. 22 · 1:00 PM ET",
       "teams": [
         "NO",
         "CHI"
@@ -776,7 +776,7 @@
     {
       "id": "preview-tb-chi-w9",
       "type": "preview",
-      "date": "Sun, Nov. 8 \u00b7 SNF",
+      "date": "Sun, Nov. 8 · SNF",
       "teams": [
         "TB",
         "CHI"
@@ -1226,7 +1226,7 @@
     {
       "id": "preview-chi-sea-w8",
       "type": "preview",
-      "date": "Mon, Nov. 2 \u00b7 MNF",
+      "date": "Mon, Nov. 2 · MNF",
       "teams": [
         "CHI",
         "SEA"
