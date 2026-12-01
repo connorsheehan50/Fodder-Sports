@@ -1,0 +1,101 @@
+{
+ "_note": "Pages using a free Getty Images embed (non-commercial use only). Replace or license these photos before Fodder Sports earns money.",
+ "pages": {
+  "nfl/pages/bears-at-lions-recap-w12.html": {
+   "getty_id": "2307039875",
+   "title": "Chicago Bears v Detroit Lions",
+   "photographer": "Gregory Shamus",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/raiders-at-browns-recap-w12.html": {
+   "getty_id": "2307451685",
+   "title": "Las Vegas Raiders v Cleveland Browns",
+   "photographer": "Jason Miller",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/giants-at-colts-recap-w12.html": {
+   "getty_id": "2307421152",
+   "title": "New York Giants v Indianapolis Colts",
+   "photographer": "Michael Hickey",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/packers-at-rams-recap-w12.html": {
+   "getty_id": "2307583128",
+   "title": "Green Bay Packers v Los Angeles Rams",
+   "photographer": "Sean M. Haffey",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/seahawks-at-49ers-recap-w12.html": {
+   "getty_id": "2307549083",
+   "title": "Seattle Seahawks v San Francisco 49ers",
+   "photographer": "Ezra Shaw",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/broncos-at-steelers-recap-w12.html": {
+   "getty_id": "2307166688",
+   "title": "Denver Broncos v Pittsburgh Steelers",
+   "photographer": "Justin K. Aller",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/eagles-at-cowboys-recap-w12.html": {
+   "getty_id": "2307059998",
+   "title": "Philadelphia Eagles v Dallas Cowboys",
+   "photographer": "Logan Bowles",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/patriots-at-chargers-recap-w12.html": {
+   "getty_id": "2307429955",
+   "title": "New England Patriots v Los Angeles Chargers",
+   "photographer": "Ryan Sirius Sun",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/falcons-at-vikings-recap-w12.html": {
+   "getty_id": "2306936253",
+   "title": "Atlanta Falcons v Minnesota Vikings",
+   "photographer": "Stephen Maturen",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/ravens-at-texans-recap-w12.html": {
+   "getty_id": "2307423106",
+   "title": "Baltimore Ravens v Houston Texans",
+   "photographer": "Tim Warner",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/chiefs-at-bills-recap-w12.html": {
+   "getty_id": "2306504958",
+   "title": "Kansas City Chiefs v Buffalo Bills - NFL 2026",
+   "photographer": "Kathryn Riley",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/commanders-at-cardinals-recap-w12.html": {
+   "getty_id": "2307429039",
+   "title": "Washington Commanders v Arizona Cardinals",
+   "photographer": "Christian Petersen",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/titans-at-jaguars-recap-w12.html": {
+   "getty_id": "2307545707",
+   "title": "Tennessee Titans v Jacksonville Jaguars",
+   "photographer": "Rich Storry",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/jets-at-dolphins-recap-w12.html": {
+   "getty_id": "2307413497",
+   "title": "New York Jets v Miami Dolphins",
+   "photographer": "Megan Briggs",
+   "added": "2026-12-01"
+  },
+  "nfl/pages/saints-at-bengals-recap-w12.html": {
+   "getty_id": "2307421019",
+   "title": "New Orleans Saints v Cincinnati Bengals",
+   "photographer": "Caleb Bowlin",
+   "added": "2026-12-01"
+  }
+ },
+ "waiting": {
+  "panthers-at-buccaneers-recap-w12": {
+   "getty_id": "2307603235",
+   "note": "Add when the recap is published: python scripts/add_getty_photo.py <page> https://www.gettyimages.com/detail/2307603235"
+  }
+ }
+}
