@@ -43,7 +43,7 @@
 .fh-lead .fh-desc { font-size: 17px; line-height: 1.55; }
 
 /* Also leading */
-.fh-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.fh-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
 .fh-tile { flex-direction: column; }
 .fh-tile .fh-media { aspect-ratio: 16 / 9; max-width: 100%; }
 .fh-tile .fh-body { padding: 16px 18px 18px; flex-grow: 1; }
