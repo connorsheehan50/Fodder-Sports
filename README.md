@@ -29,6 +29,9 @@ The home page, My Feed (`/?tab=myfeed`), and `/nfl/` share one layout from `js/f
 
 - **Tone bars on cards** come from `data/<sport>/feed-extras.json`, which `scripts/build_feed_extras.py` builds by reading each page's coverage bars and Getty photo. A GitHub Action (`.github/workflows/feed-extras.yml`) reruns it after every push that changes a page or a feed, so page skills need no extra step. Each card shows one bar per team, the average across every side; the weighting lives only in `js/feed-home.js` and is never shown on the site.
 - **Recap headlines** get each team's rank going into the game automatically, from `data/nfl/power-rankings-history.json`.
-- **Top story** is the most-covered story of the latest few days. To pick one yourself, add `"lead": true` to its feed item (it holds for up to a week).
-- **Home** rolls each league's week of game previews into one card that opens that league's feed. My Feed and `/nfl/` list previews one by one.
+- **Top story:** previews never lead. A story leads for at most 24 hours after it goes up. Among stories published in the last 24 hours: breaking news first, then power rankings, then the most-covered story. `"lead": true` on a feed item puts it first, still only for its first 24 hours. If nothing new went up in a day, the next story from the past week takes over, so the top story changes daily.
+- **Publish times** come from the git history (when an item first appeared in the feed) and are written to `data/published.json`. Every story page shows "By Fodder Sports Staff" and that time under the headline (`js/chrome.js`).
+- **Links to other sites** open in a new tab on every page, whatever the page's own markup says (`js/chrome.js`).
+- **Home's latest list** shows a preview once its game is within two days; the week's slate card links to all of them.
+- **Home** has one card per league for the week's game previews, opening that league's feed. My Feed and `/nfl/` list every preview.
 - **How It Works** lives at `/how-it-works.html`; the nav links to it from every page.

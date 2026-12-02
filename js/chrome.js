@@ -1255,9 +1255,64 @@
     });
   }
 
+  // ── Byline and publish time at the top of every story ─────────
+  // "By Fodder Sports Staff · Dec. 2, 2026, 4:38 p.m. ET". The time is when the story first went up,
+  // from data/published.json (built from the git history by scripts/build_feed_extras.py).
+  function fmtPublished(iso) {
+    var d = new Date(iso);
+    if (isNaN(d)) return '';
+    var o = { timeZone: 'America/New_York' };
+    var part = function (opt) { return d.toLocaleString('en-US', Object.assign({}, o, opt)); };
+    var mon = part({ month: 'short' });
+    var monTxt = { May: 'May', Jun: 'June', Jul: 'July' }[mon] || (mon + '.');
+    if (mon === 'Sep') monTxt = 'Sept.';
+    var t = part({ hour: 'numeric', minute: '2-digit' }).replace(' AM', ' a.m.').replace(' PM', ' p.m.');
+    return monTxt + ' ' + part({ day: 'numeric' }) + ', ' + part({ year: 'numeric' }) + ', ' + t + ' ET';
+  }
+  function mountByline() {
+    if (!isArticle() || document.querySelector('.fs-byline')) return;
+    var h1 = null;
+    Array.prototype.some.call(document.querySelectorAll('h1'), function (h) { if (!h.closest('.site-top')) { h1 = h; return true; } return false; });
+    if (!h1) return;
+    var st = document.createElement('style');
+    st.textContent = '.fs-byline{font-family:var(--font-body,"Barlow",Arial,sans-serif);font-size:14px;line-height:1.4;color:var(--muted,var(--slate,#5c6067));margin:10px 0 0;}' +
+      '.fs-byline b{font-weight:700;color:var(--ink,#0a0a0a);}';
+    document.head.appendChild(st);
+    var el = document.createElement('p');
+    el.className = 'fs-byline';
+    el.innerHTML = 'By <b>Fodder Sports Staff</b><span class="fs-byline-time"></span>';
+    var share = document.querySelector('.fs-share-top');
+    if (share && share.parentElement) share.parentElement.insertBefore(el, share);
+    else {
+      var after = h1, n = h1.nextElementSibling;
+      if (n && (n.tagName === 'P' || /dek|sub/i.test(n.className || ''))) after = n;
+      after.after(el);
+    }
+    var key = function (u) { return String(u || '').split(/[?#]/)[0].replace(/\.html$/, '').replace(/\/index$/, '/'); };
+    fetch('/data/published.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      var pages = (d && d.pages) || {}, here = key(location.pathname), when = null;
+      Object.keys(pages).some(function (u) { if (key(u) === here) { when = pages[u]; return true; } return false; });
+      var txt = when ? fmtPublished(when) : '';
+      if (txt) el.querySelector('.fs-byline-time').textContent = ' · ' + txt;
+    }).catch(function () {});
+  }
+
+  // ── Links to other sites open in a new tab ─────────────────────
+  // Sources and references keep the reader on Fodder Sports, whatever the page's own markup says.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || a.target || e.defaultPrevented) return;
+    var href = a.getAttribute('href') || '';
+    if (!/^https?:\/\//i.test(href)) return;
+    try { if (new URL(href).host === location.host) return; } catch (err) { return; }
+    a.target = '_blank';
+    a.rel = ((a.rel || '') + ' noopener').trim();
+  }, true);
+
   // ── Boot ───────────────────────────────────────────────────────
   mountTop();
   mountShare();
+  mountByline();
   wireNav();
   wrapPageFunctions();
   renderAccount();

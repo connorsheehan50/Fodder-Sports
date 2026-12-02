@@ -239,15 +239,29 @@
   }
 
   // ── Picking what leads ──
+  // Top story rules:
+  // - Previews never lead. Recaps, breaking news, power rankings, trades, and stories can.
+  // - A story leads for at most 24 hours after it is published. Among stories published in the
+  //   last 24 hours: breaking news first, then power rankings, then the most-covered story.
+  //   ("lead": true on a feed item puts it first, still only for its first 24 hours.)
+  // - If nothing new came out in the last 24 hours, the next story in that order from the past
+  //   week takes over each day, so the top story always changes daily.
+  var PRIO = { breaking: 3, rankings: 2 };
+  function leadOrder(a, b) {
+    return ((b.lead ? 1 : 0) - (a.lead ? 1 : 0)) || ((PRIO[b.type] || 1) - (PRIO[a.type] || 1)) ||
+      (articleCount(b) - articleCount(a)) || (b.pub - a.pub);
+  }
   function pickLead(items, now) {
-    var pool = items.filter(function (i) { return i.type !== 'preview' && i.type !== 'rankings' && i.kind !== 'slate'; });
-    if (!pool.length) return null;
-    var newest = Math.max.apply(null, pool.map(function (i) { return i.time; }));
-    var flagged = pool.filter(function (i) { return i.lead && newest - i.time <= 7 * DAY; })[0];
-    if (flagged) return flagged;
-    var recent = pool.filter(function (i) { return newest - i.time <= 4 * DAY; });
-    recent.sort(function (a, b) { return (articleCount(b) - articleCount(a)) || (b.time - a.time); });
-    return recent[0] || pool[0];
+    var all = items.filter(function (i) { return i.type !== 'preview' && i.kind !== 'slate'; });
+    if (!all.length) return null;
+    var fresh = all.filter(function (i) { return now - i.pub <= DAY; }).sort(leadOrder);
+    if (fresh.length) return fresh[0];
+    var week = all.filter(function (i) { return now - i.pub <= 7 * DAY; });
+    if (!week.length) return all.slice().sort(function (a, b) { return b.pub - a.pub; })[0];
+    week.sort(function (a, b) { return ((PRIO[b.type] || 1) - (PRIO[a.type] || 1)) || (articleCount(b) - articleCount(a)) || (b.pub - a.pub); });
+    var newest = Math.max.apply(null, week.map(function (i) { return i.pub; }));
+    var k = Math.floor((now - newest) / DAY);
+    return week[k % week.length];
   }
   function bySize(a, b) { return (articleCount(b) - articleCount(a)) || (b.time - a.time); }
 
@@ -307,6 +321,7 @@
             c.sport = i.sport || s.key;
             c.extras = extras[i.id] || null;
             c.time = window.fsItemTime ? window.fsItemTime(i, season) : 0;
+            c.pub = (c.extras && Date.parse(c.extras.published)) || c.time;   // when it went up
             return c;
           }) };
         });
@@ -332,7 +347,7 @@
         var lead = take(pickLead(all, now));
         var tiles = [];
         var currentRk = all.filter(function (i) { return i.type === 'rankings'; })[0];
-        if (currentRk && now - currentRk.time < 9 * DAY) tiles.push(take(currentRk));
+        if (currentRk && free(currentRk) && now - currentRk.time < 9 * DAY) tiles.push(take(currentRk));
         if (mode === 'home') {
           SPORTS.forEach(function (s) { var sl = slateFor(all, s.key, now); if (sl) tiles.push(sl); });
         } else {
@@ -348,7 +363,10 @@
       }
 
       // Home rolls every preview into its league's slate card; My Feed and sport feeds list them.
-      var rest = all.filter(function (i) { return free(i) && !(mode === 'home' && i.type === 'preview'); });
+      // Home lists a preview once its game is within two days (the slate card covers the whole week);
+      // My Feed and sport feeds list every preview.
+      var soon = function (i) { return i.time >= now - DAY && i.time <= now + 2 * DAY; };
+      var rest = all.filter(function (i) { return free(i) && !(mode === 'home' && i.type === 'preview' && !soon(i)); });
       var topEl = document.getElementById('fh-top');
       if (!topEl && anchor) {
         topEl = document.createElement('div');

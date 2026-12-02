@@ -4,13 +4,15 @@ beyond the feed item itself.
 For every feed item whose page is on the site, it reads the page and records:
   - tone: each team's tone score from each side (home media, the other team's media, national),
     read from the page's coverage bars, plus how many articles each side had.
-  - photo: the Getty embed on the page, if there is one (for the card thumbnail).
+  - photo: the Getty embed on the page, if there is one.
+  - published: when the item first appeared in the feed (from git history), for the top-story
+    rules and the timestamp at the top of each page. Also written to data/published.json by page URL.
 
 The home page averages each team's tone into one bar; that weighting lives in js/feed-home.js,
 never here and never on a page. Run with no arguments; GitHub runs it after every push that
 changes a page or a feed (.github/workflows/feed-extras.yml).
 """
-import json, os, re, sys, html
+import json, os, re, sys, html, subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -91,7 +93,37 @@ def photo(src):
     return {'id': m.group(1), 'sig': m.group(2), 'w': int(m.group(3)), 'h': int(m.group(4)), 'items': m.group(5)}
 
 
+def first_seen(feed_rel, items):
+    """When each item first showed up in the feed, from one pass over git history.
+    An item counts as published the first time its id or its title was added."""
+    try:
+        log = subprocess.run(['git', '-C', ROOT, 'log', '--reverse', '--format=@@C %cI', '-p', '--unified=0', '--', feed_rel],
+                             capture_output=True, text=True, timeout=300).stdout
+    except Exception:
+        return {}
+    by_title = {i.get('title'): i.get('id') for i in items if i.get('title')}
+    ids = {i.get('id') for i in items}
+    seen, when = {}, None
+    for line in log.splitlines():
+        if line.startswith('@@C '):
+            when = line[4:].strip()
+            continue
+        if not line.startswith('+') or not when:
+            continue
+        m = re.search(r'"id":\s*"([^"]+)"', line)
+        if m and m.group(1) in ids:
+            seen.setdefault(m.group(1), when)
+        m = re.search(r'"title":\s*"((?:[^"\\]|\\.)*)"', line)
+        if m:
+            t = json.loads('"' + m.group(1) + '"')
+            if t in by_title:
+                seen.setdefault(by_title[t], when)
+    # the earliest of the id and the title wins
+    return seen
+
+
 def main():
+    published = {}
     getty = {}
     gp = os.path.join(ROOT, 'data', 'getty-photos.json')
     if os.path.isfile(gp):
@@ -102,6 +134,7 @@ def main():
             continue
         feed = json.load(open(feed_p, encoding='utf-8'))
         extras = {}
+        seen = first_seen(os.path.relpath(feed_p, ROOT).replace(os.sep, '/'), feed.get('items', []))
         for item in feed.get('items', []):
             p = page_path(item.get('url'))
             if not p or not item.get('id'):
@@ -118,6 +151,11 @@ def main():
                 if g.get('photographer'):
                     ph['credit'] = g['photographer']
                 e['photo'] = ph
+            if seen.get(item.get('id')):
+                e['published'] = seen[item['id']]
+                url = item.get('url', '').split('?')[0].split('#')[0]
+                if url and (url not in published or published[url] < e['published']):
+                    published[url] = e['published']
             if e:
                 extras[item['id']] = e
         out_p = os.path.join(ROOT, 'data', sport, 'feed-extras.json')
@@ -127,6 +165,13 @@ def main():
         if new != old:
             open(out_p, 'w', encoding='utf-8').write(new)
             print('updated', os.path.relpath(out_p, ROOT), len(extras), 'items')
+    pub_p = os.path.join(ROOT, 'data', 'published.json')
+    new = json.dumps({'_note': 'When each page was first published (UTC), by URL. Built by scripts/build_feed_extras.py.',
+                      'pages': dict(sorted(published.items()))}, indent=2) + '\n'
+    old = open(pub_p, encoding='utf-8').read() if os.path.isfile(pub_p) else ''
+    if new != old:
+        open(pub_p, 'w', encoding='utf-8').write(new)
+        print('updated data/published.json', len(published), 'pages')
 
 
 if __name__ == '__main__':
