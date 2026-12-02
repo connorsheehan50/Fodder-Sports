@@ -27,6 +27,7 @@
     '.fs-nav .nav-link:hover,.fs-nav .nav-link.active{color:var(--ink);}',
     '.fs-nav .nav-link.active{border-bottom-color:var(--ink);}',
     '.fs-nav .nav-soon{cursor:default;opacity:.7;}',
+    '.fs-nav .fs-nav-how{color:#C2410C;}',
     '.fs-nav .nav-soon:hover{color:var(--slate);}',
     '.fs-nav .nav-dropdown{top:100%;margin-top:3px;padding:0;}',
     '.fs-nav .nav-dd-links{display:flex;flex-direction:column;padding:6px 0;min-width:190px;}',
@@ -192,6 +193,7 @@
       var sp = (new URLSearchParams(location.search).get('sport') || 'nfl').toLowerCase();
       return { nfl: 'nfl', nba: 'nba', mlb: 'mlb', nhl: 'nhl', ncaaf: 'cfb', cfb: 'cfb' }[sp] || 'more';
     }
+    if (/^\/how-it-works(\.html)?$/.test(p)) return 'how';
     if (p === '/' || /^\/index(\.html)?$/.test(p)) return 'home';
     return '';
   }
@@ -248,6 +250,7 @@
                 return '<a href="' + sportHome(k) + '" class="nav-sub" data-sport="' + k + '">' + SPORT_NAV[k].label + ' <span class="nav-arrow">▸</span></a>';
               }).join('') +
             '</div><div class="nav-teams-panel"></div></div></div>' +
+          '<div class="nav-item"><a href="/how-it-works.html" class="nav-link fs-nav-how' + act('how') + '">How It Works</a></div>' +
         '</nav>' +
         '<form class="fs-search" id="fs-search" role="search" action="/search.html" onsubmit="return fsSearchSubmit(event)">' +
           '<button type="button" class="fs-search-toggle" aria-label="Search" onclick="fsSearchOpen()">' + SEARCH_ICON + '</button>' +
@@ -1028,6 +1031,7 @@
     });
   }
   window.fsPaintFavItems = paintFavItems;
+  window.fsTeamColor = function (sport, abbr) { return abbr ? teamHex(sport + ':' + String(abbr).toLowerCase()) : null; };
 
   var favCss = document.createElement('style');
   favCss.textContent = [

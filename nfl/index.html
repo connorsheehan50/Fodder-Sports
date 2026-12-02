@@ -6,6 +6,7 @@
   <title>NFL — Fodder Sports</title>
   <meta name="description" content="NFL coverage from every market. Follow your team and see what the other side is saying.">
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="/css/feed-home.css">
   <style>
     /* ── Header Buttons ── */
     .header-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
@@ -250,6 +251,7 @@
 </div>
 
 <script src="../js/main.js"></script>
+<script src="/js/feed-home.js"></script>
 <script>
 function getAccount() { try { return JSON.parse(localStorage.getItem('fs_account') || 'null'); } catch { return null; } }
 function saveAccount(d) { try { localStorage.setItem('fs_account', JSON.stringify(d)); } catch {} }

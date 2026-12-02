@@ -265,7 +265,8 @@
       "title": "Bears 39, Lions 35: Williams Finds Odunze With Three Seconds Left",
       "desc": "Chicago rallied from 11 points down in the fourth quarter and took its only lead of the day on the final play.",
       "url": "/nfl/pages/bears-at-lions-recap-w12.html",
-      "because": null
+      "because": null,
+      "lead": true
     },
     {
       "id": "preview-car-tb-w12",

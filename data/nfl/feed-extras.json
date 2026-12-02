@@ -1,0 +1,1533 @@
+{
+  "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
+  "items": {
+    "recap-ne-lac-w12": {
+      "tone": [
+        {
+          "team": "NE",
+          "short": "Patriots",
+          "color": "#002244",
+          "home": {
+            "city": "New England",
+            "s": 0.45,
+            "n": 24
+          },
+          "opp": {
+            "city": "Los Angeles",
+            "s": -0.3,
+            "n": 8
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": 108
+          }
+        },
+        {
+          "team": "LAC",
+          "short": "Chargers",
+          "color": "#0076b7",
+          "home": {
+            "city": "Los Angeles",
+            "s": -0.48,
+            "n": 8
+          },
+          "opp": {
+            "city": "New England",
+            "s": -0.55,
+            "n": 24
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.68,
+            "n": 108
+          }
+        }
+      ],
+      "photo": {
+        "id": "tWz8UDBzSTZJWq8O2CXYkw",
+        "sig": "PQShNCjSz1pleVgJrX5sLwydGyGnqbWIs-WmY34Y6Qo=",
+        "w": 594,
+        "h": 396,
+        "items": "2307429955",
+        "credit": "Ryan Sirius Sun"
+      }
+    },
+    "recap-was-ari-w12": {
+      "tone": [
+        {
+          "team": "WAS",
+          "short": "Commanders",
+          "color": "#5A1414",
+          "home": {
+            "city": "Washington",
+            "s": 0.4,
+            "n": 25
+          },
+          "opp": {
+            "city": "Arizona",
+            "s": 0.1,
+            "n": 14
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": 86
+          }
+        },
+        {
+          "team": "ARI",
+          "short": "Cardinals",
+          "color": "#97233F",
+          "home": {
+            "city": "Arizona",
+            "s": -0.29,
+            "n": 14
+          },
+          "opp": {
+            "city": "Washington",
+            "s": -0.19,
+            "n": 25
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.53,
+            "n": 86
+          }
+        }
+      ],
+      "photo": {
+        "id": "f1gxUIddRtpzDr6u10l25g",
+        "sig": "pUD_7aEgiqiS73DBPSFRFNI42CgrrlOuOxRV-Ze1Jcs=",
+        "w": 594,
+        "h": 402,
+        "items": "2307429039",
+        "credit": "Christian Petersen"
+      }
+    },
+    "recap-sea-sf-w12": {
+      "tone": [
+        {
+          "team": "SF",
+          "short": "49ers",
+          "color": "#AA0000",
+          "home": {
+            "city": "San Francisco",
+            "s": 0.39,
+            "n": 27
+          },
+          "opp": {
+            "city": "Seattle",
+            "s": 0.05,
+            "n": 36
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.26,
+            "n": 241
+          }
+        },
+        {
+          "team": "SEA",
+          "short": "Seahawks",
+          "color": "#002244",
+          "home": {
+            "city": "Seattle",
+            "s": -0.32,
+            "n": 36
+          },
+          "opp": {
+            "city": "San Francisco",
+            "s": -0.04,
+            "n": 27
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.29,
+            "n": 241
+          }
+        }
+      ],
+      "photo": {
+        "id": "AlCEmT_QT8dWzXbbT7cMMg",
+        "sig": "S6zMt1VRdTMsrgdR_teY0FOHRmXgPpAvb2BcPzRm61g=",
+        "w": 594,
+        "h": 396,
+        "items": "2307549083",
+        "credit": "Ezra Shaw"
+      }
+    },
+    "recap-ten-jax-w12": {
+      "tone": [
+        {
+          "team": "JAX",
+          "short": "Jaguars",
+          "color": "#006778",
+          "home": {
+            "city": "Jacksonville",
+            "s": 0.35,
+            "n": 24
+          },
+          "opp": {
+            "city": "Tennessee",
+            "s": 0.05,
+            "n": 13
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": 114
+          }
+        },
+        {
+          "team": "TEN",
+          "short": "Titans",
+          "color": "#0C2340",
+          "home": {
+            "city": "Tennessee",
+            "s": -0.15,
+            "n": 13
+          },
+          "opp": {
+            "city": "Jacksonville",
+            "s": 0.08,
+            "n": 24
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.34,
+            "n": 114
+          }
+        }
+      ],
+      "photo": {
+        "id": "XWQfKHAXSC1bI-n5wpyicQ",
+        "sig": "IuNl6pRHvtdBo11DzFKoFRFxwLryCI5_Oq2f5ASDdbA=",
+        "w": 594,
+        "h": 396,
+        "items": "2307545707",
+        "credit": "Rich Storry"
+      }
+    },
+    "recap-lv-cle-w12": {
+      "tone": [
+        {
+          "team": "LV",
+          "short": "Raiders",
+          "color": "#000000",
+          "home": {
+            "city": "Las Vegas",
+            "s": 0.5,
+            "n": 22
+          },
+          "opp": {
+            "city": "Cleveland",
+            "s": -0.09,
+            "n": 30
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.3,
+            "n": 202
+          }
+        },
+        {
+          "team": "CLE",
+          "short": "Browns",
+          "color": "#d23000",
+          "home": {
+            "city": "Cleveland",
+            "s": -0.4,
+            "n": 30
+          },
+          "opp": {
+            "city": "Las Vegas",
+            "s": 0.02,
+            "n": 22
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.14,
+            "n": 202
+          }
+        }
+      ],
+      "photo": {
+        "id": "ZXf0_VPHQuREMPV4XbdtMQ",
+        "sig": "HynJQGalVbgNXxP72K9tp6YOQvN5UtENIuQ5vmX0TXs=",
+        "w": 594,
+        "h": 396,
+        "items": "2307451685",
+        "credit": "Jason Miller"
+      }
+    },
+    "recap-nyg-ind-w12": {
+      "tone": [
+        {
+          "team": "NYG",
+          "short": "Giants",
+          "color": "#0B2265",
+          "home": {
+            "city": "New York",
+            "s": 0.29,
+            "n": 17
+          },
+          "opp": {
+            "city": "Indianapolis",
+            "s": 0.05,
+            "n": 17
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.18,
+            "n": 163
+          }
+        },
+        {
+          "team": "IND",
+          "short": "Colts",
+          "color": "#6c777a",
+          "home": {
+            "city": "Indianapolis",
+            "s": -0.26,
+            "n": 17
+          },
+          "opp": {
+            "city": "New York",
+            "s": -0.16,
+            "n": 17
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.34,
+            "n": 163
+          }
+        }
+      ],
+      "photo": {
+        "id": "zjfTaSuMSadH2vSlVL_y7w",
+        "sig": "qAV7lB3Od9njNJEU66ShNHf6Xse60aMPDN_tJzqKt4Y=",
+        "w": 594,
+        "h": 396,
+        "items": "2307421152",
+        "credit": "Michael Hickey"
+      }
+    },
+    "recap-nyj-mia-w12": {
+      "tone": [
+        {
+          "team": "NYJ",
+          "short": "Jets",
+          "color": "#125740",
+          "home": {
+            "city": "New York",
+            "s": 0.45,
+            "n": 15
+          },
+          "opp": {
+            "city": "Miami",
+            "s": -0.09,
+            "n": 21
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.01,
+            "n": 117
+          }
+        },
+        {
+          "team": "MIA",
+          "short": "Dolphins",
+          "color": "#008088",
+          "home": {
+            "city": "Miami",
+            "s": -0.41,
+            "n": 21
+          },
+          "opp": {
+            "city": "New York",
+            "s": -0.05,
+            "n": 15
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.43,
+            "n": 117
+          }
+        }
+      ],
+      "photo": {
+        "id": "AKIX_EVpRAJalO2HVJI26g",
+        "sig": "KJFQJB6dYBLsP0FmmhVlYOrEr4SV0A1cWyBxJe7GtAk=",
+        "w": 594,
+        "h": 396,
+        "items": "2307413497",
+        "credit": "Megan Briggs"
+      }
+    },
+    "recap-bal-hou-w12": {
+      "tone": [
+        {
+          "team": "HOU",
+          "short": "Texans",
+          "color": "#03202F",
+          "home": {
+            "city": "Houston",
+            "s": 0.4,
+            "n": 13
+          },
+          "opp": {
+            "city": "Baltimore",
+            "s": 0.0,
+            "n": 19
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.05,
+            "n": 132
+          }
+        },
+        {
+          "team": "BAL",
+          "short": "Ravens",
+          "color": "#241773",
+          "home": {
+            "city": "Baltimore",
+            "s": -0.58,
+            "n": 19
+          },
+          "opp": {
+            "city": "Houston",
+            "s": -0.2,
+            "n": 13
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.77,
+            "n": 132
+          }
+        }
+      ],
+      "photo": {
+        "id": "RW9C_xEWT59kbJEzhPblXg",
+        "sig": "AfoJjvs2IrO5SNc3lfa9-xUrGi3PzEQTsbN0xF2dD7s=",
+        "w": 594,
+        "h": 396,
+        "items": "2307423106",
+        "credit": "Tim Warner"
+      }
+    },
+    "recap-no-cin-w12": {
+      "tone": [
+        {
+          "team": "CIN",
+          "short": "Bengals",
+          "color": "#cf3704",
+          "home": {
+            "city": "Cincinnati",
+            "s": 0.43,
+            "n": 14
+          },
+          "opp": {
+            "city": "New Orleans",
+            "s": 0.23,
+            "n": 13
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.33,
+            "n": 130
+          }
+        },
+        {
+          "team": "NO",
+          "short": "Saints",
+          "color": "#876c34",
+          "home": {
+            "city": "New Orleans",
+            "s": -0.33,
+            "n": 13
+          },
+          "opp": {
+            "city": "Cincinnati",
+            "s": -0.09,
+            "n": 14
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.48,
+            "n": 130
+          }
+        }
+      ],
+      "photo": {
+        "id": "Jb_c3sqqQMtKZaF57KtRow",
+        "sig": "66GPmxiOMavpv_wmCDA9AmB3G1_TyUdc_yRT7ORkf70=",
+        "w": 594,
+        "h": 396,
+        "items": "2307421019",
+        "credit": "Caleb Bowlin"
+      }
+    },
+    "recap-atl-min-w12": {
+      "tone": [
+        {
+          "team": "MIN",
+          "short": "Vikings",
+          "color": "#4F2683",
+          "home": {
+            "city": "Minnesota",
+            "s": 0.42,
+            "n": 21
+          },
+          "opp": {
+            "city": "Atlanta",
+            "s": 0.16,
+            "n": 15
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.27,
+            "n": 144
+          }
+        },
+        {
+          "team": "ATL",
+          "short": "Falcons",
+          "color": "#A71930",
+          "home": {
+            "city": "Atlanta",
+            "s": -0.5,
+            "n": 15
+          },
+          "opp": {
+            "city": "Minnesota",
+            "s": -0.11,
+            "n": 21
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.34,
+            "n": 144
+          }
+        }
+      ],
+      "photo": {
+        "id": "Eg1qtEf5ShF0VwD8cneEwA",
+        "sig": "aYp1yC82Xe5UvuE9bCNo6mSWYDDYB6Z0X7Hs1-7bnUE=",
+        "w": 594,
+        "h": 396,
+        "items": "2306936253",
+        "credit": "Stephen Maturen"
+      }
+    },
+    "recap-den-pit-w12": {
+      "tone": [
+        {
+          "team": "PIT",
+          "short": "Steelers",
+          "color": "#996900",
+          "home": {
+            "city": "Pittsburgh",
+            "s": 0.55,
+            "n": 159
+          },
+          "opp": {
+            "city": "Denver",
+            "s": 0.0,
+            "n": 23
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": 384
+          }
+        },
+        {
+          "team": "DEN",
+          "short": "Broncos",
+          "color": "#cf3704",
+          "home": {
+            "city": "Denver",
+            "s": -0.5,
+            "n": 23
+          },
+          "opp": {
+            "city": "Pittsburgh",
+            "s": -0.2,
+            "n": 159
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.35,
+            "n": 384
+          }
+        }
+      ],
+      "photo": {
+        "id": "HKv8nfSZSNtNNLUIcAV65Q",
+        "sig": "-Ct35Y4ZhggopoCcEKx5K_ZcvbhEwH7KpoibfWDNFTg=",
+        "w": 594,
+        "h": 396,
+        "items": "2307166688",
+        "credit": "Justin K. Aller"
+      }
+    },
+    "recap-kc-buf-w12": {
+      "tone": [
+        {
+          "team": "BUF",
+          "short": "Bills",
+          "color": "#00338D",
+          "home": {
+            "city": "Buffalo",
+            "s": 0.6,
+            "n": 33
+          },
+          "opp": {
+            "city": "Kansas City",
+            "s": 0.05,
+            "n": 23
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.4,
+            "n": 254
+          }
+        },
+        {
+          "team": "KC",
+          "short": "Chiefs",
+          "color": "#E31837",
+          "home": {
+            "city": "Kansas City",
+            "s": -0.5,
+            "n": 23
+          },
+          "opp": {
+            "city": "Buffalo",
+            "s": 0.15,
+            "n": 33
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.45,
+            "n": 254
+          }
+        }
+      ],
+      "photo": {
+        "id": "74bLbqTKSihcMYJ3w59NBw",
+        "sig": "9SZCYOBTPQfULjNx_58YqT7KP1kF8Mz4IK-4qmpXcWM=",
+        "w": 594,
+        "h": 396,
+        "items": "2306504958",
+        "credit": "Kathryn Riley"
+      }
+    },
+    "recap-phi-dal-w12": {
+      "tone": [
+        {
+          "team": "PHI",
+          "short": "Eagles",
+          "color": "#004C54",
+          "home": {
+            "city": "Philadelphia",
+            "s": 0.6,
+            "n": 37
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": 0.0,
+            "n": 98
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.25,
+            "n": 391
+          }
+        },
+        {
+          "team": "DAL",
+          "short": "Cowboys",
+          "color": "#003594",
+          "home": {
+            "city": "Dallas",
+            "s": -0.8,
+            "n": 98
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": -0.5,
+            "n": 37
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.8,
+            "n": 391
+          }
+        }
+      ],
+      "photo": {
+        "id": "V2MwrcQ0RYlEnxa09RDG1w",
+        "sig": "9k0cE6rNxIHSsGvIpXQFtkXdzV5LCWrp2MYN1XHxWKg=",
+        "w": 594,
+        "h": 396,
+        "items": "2307059998",
+        "credit": "Logan Bowles"
+      }
+    },
+    "recap-chi-det-w12": {
+      "tone": [
+        {
+          "team": "CHI",
+          "short": "Bears",
+          "color": "#C83803",
+          "home": {
+            "city": "Chicago",
+            "s": 0.6,
+            "n": 84
+          },
+          "opp": {
+            "city": "Detroit",
+            "s": 0.45,
+            "n": 31
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.55,
+            "n": 304
+          }
+        },
+        {
+          "team": "DET",
+          "short": "Lions",
+          "color": "#0076B6",
+          "home": {
+            "city": "Detroit",
+            "s": -0.3,
+            "n": 31
+          },
+          "opp": {
+            "city": "Chicago",
+            "s": 0.2,
+            "n": 84
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.0,
+            "n": 304
+          }
+        }
+      ],
+      "photo": {
+        "id": "9OM7Ty6uSI9zUVMfF232sw",
+        "sig": "ifBsKbTygu6arxTHWYblk08gPetsx3UjdHCh_XDiEmo=",
+        "w": 594,
+        "h": 420,
+        "items": "2307039875",
+        "credit": "Gregory Shamus"
+      }
+    },
+    "preview-car-tb-w12": {
+      "tone": [
+        {
+          "team": "CAR",
+          "short": "Panthers",
+          "color": "#007bbb",
+          "home": {
+            "city": "Carolina",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Tampa Bay",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.1,
+            "n": null
+          }
+        },
+        {
+          "team": "TB",
+          "short": "Buccaneers",
+          "color": "#D50A0A",
+          "home": {
+            "city": "Tampa Bay",
+            "s": 0.0,
+            "n": null
+          },
+          "opp": {
+            "city": "Carolina",
+            "s": 0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-ne-lac-w12": {
+      "tone": [
+        {
+          "team": "NE",
+          "short": "Patriots",
+          "color": "#002244",
+          "home": {
+            "city": "New England",
+            "s": -0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "Chargers",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.5,
+            "n": null
+          }
+        },
+        {
+          "team": "LAC",
+          "short": "Chargers",
+          "color": "#0076b7",
+          "home": {
+            "city": "Chargers",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "New England",
+            "s": -0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.4,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-was-ari-w12": {
+      "tone": [
+        {
+          "team": "WAS",
+          "short": "Commanders",
+          "color": "#5A1414",
+          "home": {
+            "city": "Washington",
+            "s": 0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Arizona",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.1,
+            "n": null
+          }
+        },
+        {
+          "team": "ARI",
+          "short": "Cardinals",
+          "color": "#97233F",
+          "home": {
+            "city": "Arizona",
+            "s": -0.5,
+            "n": null
+          },
+          "opp": {
+            "city": "Washington",
+            "s": -0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.5,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-sea-sf-w12": {
+      "tone": [
+        {
+          "team": "SEA",
+          "short": "Seahawks",
+          "color": "#002244",
+          "home": {
+            "city": "Seattle",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "San Francisco",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.1,
+            "n": null
+          }
+        },
+        {
+          "team": "SF",
+          "short": "49ers",
+          "color": "#AA0000",
+          "home": {
+            "city": "San Francisco",
+            "s": 0.5,
+            "n": null
+          },
+          "opp": {
+            "city": "Seattle",
+            "s": 0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.4,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-ten-jax-w12": {
+      "tone": [
+        {
+          "team": "TEN",
+          "short": "Titans",
+          "color": "#0C2340",
+          "home": {
+            "city": "Tennessee",
+            "s": -0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "Jacksonville",
+            "s": -0.6,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.5,
+            "n": null
+          }
+        },
+        {
+          "team": "JAX",
+          "short": "Jaguars",
+          "color": "#006778",
+          "home": {
+            "city": "Jacksonville",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Tennessee",
+            "s": 0.6,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.4,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-lv-cle-w12": {
+      "tone": [
+        {
+          "team": "LV",
+          "short": "Raiders",
+          "color": "#000000",
+          "home": {
+            "city": "Las Vegas",
+            "s": 0.0,
+            "n": null
+          },
+          "opp": {
+            "city": "Cleveland",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        },
+        {
+          "team": "CLE",
+          "short": "Browns",
+          "color": "#d23000",
+          "home": {
+            "city": "Cleveland",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Las Vegas",
+            "s": 0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-nyg-ind-w12": {
+      "tone": [
+        {
+          "team": "NYG",
+          "short": "Giants",
+          "color": "#0B2265",
+          "home": {
+            "city": "Giants",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Indianapolis",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": null
+          }
+        },
+        {
+          "team": "IND",
+          "short": "Colts",
+          "color": "#6c777a",
+          "home": {
+            "city": "Indianapolis",
+            "s": -0.5,
+            "n": null
+          },
+          "opp": {
+            "city": "Giants",
+            "s": -0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.5,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-nyj-mia-w12": {
+      "tone": [
+        {
+          "team": "NYJ",
+          "short": "Jets",
+          "color": "#125740",
+          "home": {
+            "city": "Jets",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Miami",
+            "s": -0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "MIA",
+          "short": "Dolphins",
+          "color": "#008088",
+          "home": {
+            "city": "Miami",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Jets",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-bal-hou-w12": {
+      "tone": [
+        {
+          "team": "BAL",
+          "short": "Ravens",
+          "color": "#241773",
+          "home": {
+            "city": "Baltimore",
+            "s": -0.6,
+            "n": null
+          },
+          "opp": {
+            "city": "Houston",
+            "s": -0.6,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.7,
+            "n": null
+          }
+        },
+        {
+          "team": "HOU",
+          "short": "Texans",
+          "color": "#03202F",
+          "home": {
+            "city": "Houston",
+            "s": 0.0,
+            "n": null
+          },
+          "opp": {
+            "city": "Baltimore",
+            "s": -0.5,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-no-cin-w12": {
+      "tone": [
+        {
+          "team": "NO",
+          "short": "Saints",
+          "color": "#876c34",
+          "home": {
+            "city": "New Orleans",
+            "s": -0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Cincinnati",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "CIN",
+          "short": "Bengals",
+          "color": "#cf3704",
+          "home": {
+            "city": "Cincinnati",
+            "s": 0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "New Orleans",
+            "s": 0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.3,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-atl-min-w12": {
+      "tone": [
+        {
+          "team": "ATL",
+          "short": "Falcons",
+          "color": "#A71930",
+          "home": {
+            "city": "Atlanta",
+            "s": -0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "Minnesota",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "MIN",
+          "short": "Vikings",
+          "color": "#4F2683",
+          "home": {
+            "city": "Minnesota",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Atlanta",
+            "s": 0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.3,
+            "n": null
+          }
+        }
+      ]
+    },
+    "recap-gb-lar-w12": {
+      "tone": [
+        {
+          "team": "LAR",
+          "short": "Rams",
+          "color": "#003594",
+          "home": {
+            "city": "Los Angeles",
+            "s": 0.6,
+            "n": 14
+          },
+          "opp": {
+            "city": "Green Bay",
+            "s": 0.35,
+            "n": 16
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.4,
+            "n": 156
+          }
+        },
+        {
+          "team": "GB",
+          "short": "Packers",
+          "color": "#203731",
+          "home": {
+            "city": "Green Bay",
+            "s": -0.6,
+            "n": 16
+          },
+          "opp": {
+            "city": "Los Angeles",
+            "s": -0.35,
+            "n": 14
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.55,
+            "n": 156
+          }
+        }
+      ],
+      "photo": {
+        "id": "M16pBxU9TEdumRlkjIjajA",
+        "sig": "c61_hsvz_xU2QvN0OMkdQyphTwjlIyNkvSu_WfSwG_w=",
+        "w": 594,
+        "h": 396,
+        "items": "2307583128",
+        "credit": "Sean M. Haffey"
+      }
+    },
+    "preview-den-pit-w12": {
+      "tone": [
+        {
+          "team": "DEN",
+          "short": "Broncos",
+          "color": "#cf3704",
+          "home": {
+            "city": "Denver",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Pittsburgh",
+            "s": 0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": null
+          }
+        },
+        {
+          "team": "PIT",
+          "short": "Steelers",
+          "color": "#996900",
+          "home": {
+            "city": "Pittsburgh",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Denver",
+            "s": 0.0,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-kc-buf-w12": {
+      "tone": [
+        {
+          "team": "KC",
+          "short": "Chiefs",
+          "color": "#E31837",
+          "home": {
+            "city": "Kansas City",
+            "s": 0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "Buffalo",
+            "s": 0.5,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.4,
+            "n": null
+          }
+        },
+        {
+          "team": "BUF",
+          "short": "Bills",
+          "color": "#00338D",
+          "home": {
+            "city": "Buffalo",
+            "s": 0.6,
+            "n": null
+          },
+          "opp": {
+            "city": "Kansas City",
+            "s": 0.6,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.5,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-phi-dal-w12": {
+      "tone": [
+        {
+          "team": "PHI",
+          "short": "Eagles",
+          "color": "#004C54",
+          "home": {
+            "city": "Philadelphia",
+            "s": -0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": -0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.4,
+            "n": null
+          }
+        },
+        {
+          "team": "DAL",
+          "short": "Cowboys",
+          "color": "#003594",
+          "home": {
+            "city": "Dallas",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": -0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-chi-det-w12": {
+      "tone": [
+        {
+          "team": "CHI",
+          "short": "Bears",
+          "color": "#C83803",
+          "home": {
+            "city": "Chicago",
+            "s": 0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "Detroit",
+            "s": 0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "DET",
+          "short": "Lions",
+          "color": "#0076B6",
+          "home": {
+            "city": "Detroit",
+            "s": 0.5,
+            "n": null
+          },
+          "opp": {
+            "city": "Chicago",
+            "s": 0.5,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.4,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-gb-lar-w12": {
+      "tone": [
+        {
+          "team": "GB",
+          "short": "Packers",
+          "color": "#203731",
+          "home": {
+            "city": "Green Bay",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Rams",
+            "s": 0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.0,
+            "n": null
+          }
+        },
+        {
+          "team": "LAR",
+          "short": "Rams",
+          "color": "#003594",
+          "home": {
+            "city": "Rams",
+            "s": 0.0,
+            "n": null
+          },
+          "opp": {
+            "city": "Green Bay",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        }
+      ]
+    },
+    "preview-no-chi-w11": {
+      "tone": [
+        {
+          "team": "NO",
+          "short": "Saints",
+          "color": "#876c34",
+          "home": {
+            "city": "New Orleans",
+            "s": -0.15,
+            "n": null
+          },
+          "opp": {
+            "city": "Chicago",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.15,
+            "n": null
+          }
+        },
+        {
+          "team": "CHI",
+          "short": "Bears",
+          "color": "#C83803",
+          "home": {
+            "city": "Chicago",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "New Orleans",
+            "s": 0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.15,
+            "n": null
+          }
+        }
+      ]
+    }
+  }
+}

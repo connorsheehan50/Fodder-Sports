@@ -6,6 +6,7 @@
   <title>Fodder Sports: All Sides for All Teams</title>
   <meta name="description" content="All sides for all teams: who's panicking, who's hyped, and who's in denial.">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="/css/feed-home.css">
   <style>
     /* ── Sign-up Banner ── */
     .signup-banner {
@@ -780,6 +781,7 @@
 </div>
 
 <script src="js/main.js"></script>
+<script src="/js/feed-home.js"></script>
 <script>
 // ── Account State (localStorage) ────────────────────────────────
 
@@ -976,46 +978,6 @@ async function homeInit() {
     if (myFeedLink) myFeedLink.classList.add('active');
   }
 
-  // Load feed
-  const feedEl = document.getElementById('homepage-feed');
-  const feedNote = document.getElementById('feed-note');
-  if (feedEl) {
-    const feedData = await fetchJSON('data/nfl/feed.json');
-    if (feedData && feedData.items && feedData.items.length) {
-      let items = feedData.items;
-
-      // My Feed filter
-      if (isMyFeed && acc && window.fsFilterMyFeed) {
-        items = window.fsFilterMyFeed(items);
-        if (feedNote) feedNote.textContent = 'Your teams · every sport';
-      } else {
-        if (feedNote) feedNote.textContent = 'All teams · all types';
-      }
-
-      // Trending is drawn by the shared header script (current items only)
-
-      feedEl.innerHTML = items.length
-        ? items.map(buildCard).join('')
-        : '<div style="font-family: var(--font-body); font-size: 14px; color: var(--slate); padding: 20px 0;">No stories for your teams yet.</div>';
-    }
-  }
-
-  // Load rankings widget
-  const rankEl = document.getElementById('rankings-widget');
-  if (rankEl) {
-    const rankData = await fetchJSON('data/nfl/power-rankings.json');
-    rankEl.innerHTML = buildRankingsWidget(rankData);
-  }
-
-  // Load schedule widget
-  const schedEl = document.getElementById('schedule-widget');
-  if (schedEl) {
-    const personal = isMyFeed && acc && window.fsRenderMySchedule && await window.fsRenderMySchedule(schedEl);
-    if (!personal) {
-      const schedData = await fetchJSON('data/nfl/schedule.json');
-      schedEl.innerHTML = buildScheduleWidget(schedData ? schedData.games : []);
-    }
-  }
 }
 
 document.addEventListener('DOMContentLoaded', homeInit);

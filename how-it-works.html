@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How It Works | Fodder Sports</title>
+  <meta name="description" content="Get out of your team's bubble. Fodder Sports reads what everyone is saying about your team, from your city, from the other side, and from the national outlets.">
+  <link rel="canonical" href="https://www.foddersports.com/how-it-works.html">
+  <meta property="og:site_name" content="Fodder Sports">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="How It Works | Fodder Sports">
+  <meta property="og:description" content="Get out of your team's bubble. See what everyone is saying about your team in one place.">
+  <meta property="og:url" content="https://www.foddersports.com/how-it-works.html">
+  <meta property="og:image" content="https://www.foddersports.com/img/share-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/feed-home.css">
+  <style>
+    .hiw { max-width: 1080px; margin: 0 auto; padding: 48px var(--gutter) 64px; display: flex; flex-direction: column; gap: 52px; }
+    .hiw h2 { font-family: var(--font-head); font-weight: 800; font-size: 34px; line-height: 1.05; margin-bottom: 18px; }
+    .hiw-eyebrow { font-family: var(--font-head); font-weight: 800; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #C2410C; }
+    .hiw-hero { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; }
+    .hiw-hero > div { flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+    .hiw-hero h1 { font-family: var(--font-head); font-weight: 900; font-size: 62px; line-height: .96; text-wrap: balance; }
+    .hiw-hero p { font-size: 19px; line-height: 1.55; color: #3E4248; }
+    .hiw-video { flex: 1 1 440px; min-width: 0; max-width: 100%; aspect-ratio: 16 / 9; background: var(--ink); border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 16px; }
+    .hiw-play { width: 64px; height: 64px; border-radius: 50%; background: var(--orange); display: flex; align-items: center; justify-content: center; }
+    .hiw-play::after { content: ""; border-left: 22px solid #fff; border-top: 14px solid transparent; border-bottom: 14px solid transparent; margin-left: 6px; }
+    .hiw-video b { font-family: var(--font-head); font-weight: 800; font-size: 18px; letter-spacing: .1em; text-transform: uppercase; color: var(--off-white); }
+    .hiw-video span { font-size: 14px; color: var(--slate-light); }
+    .hiw-why { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+    .hiw-why div { background: var(--card-bg); border: 1px solid var(--rule); border-top: 4px solid var(--orange); border-radius: 8px; padding: 20px 20px 22px; display: flex; flex-direction: column; gap: 8px; }
+    .hiw-why h3 { font-family: var(--font-head); font-weight: 800; font-size: 23px; line-height: 1.1; }
+    .hiw-why p, .hiw-more p { font-size: 15px; line-height: 1.55; color: #3E4248; }
+    .hiw-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-bottom: 20px; }
+    .hiw-steps div { display: flex; gap: 14px; }
+    .hiw-steps b { flex: none; font-family: var(--font-head); font-weight: 900; font-size: 40px; line-height: 1; color: var(--orange); }
+    .hiw-steps p { font-size: 16px; line-height: 1.55; color: #3E4248; }
+    .hiw-scale { max-width: 760px; display: flex; flex-direction: column; gap: 6px; margin-bottom: 24px; }
+    .hiw-scale > div:first-child { height: 14px; border-radius: 999px; background: linear-gradient(90deg, #7A1F10, #A93B22 18%, #F0C2AC 36%, #E2DED5 50%, #B9E0D1 64%, #1E7A5E 82%, #0C5240); }
+    .hiw-scale > div:last-child { display: flex; justify-content: space-between; gap: 6px; font-family: var(--font-head); font-weight: 700; font-size: 13px; color: var(--slate); }
+    .hiw-ex { display: flex; flex-direction: column; gap: 20px; }
+    .hiw-ex > div { min-width: 0; background: var(--card-bg); border: 1px solid var(--rule); border-radius: 10px; padding: 20px 22px; display: flex; flex-direction: column; gap: 14px; }
+    .hiw-ex h3 { font-family: var(--font-head); font-weight: 800; font-size: 24px; line-height: 1.1; }
+    .hiw-ex .lbl { font-family: var(--font-head); font-weight: 900; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--slate); }
+    .hiw-ex .lbl.rule { padding-top: 8px; border-top: 1px solid var(--rule); }
+    .hiw-ex .tag { font-family: var(--font-head); font-weight: 800; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--slate-light); }
+    .hiw-ex p { font-size: 14px; line-height: 1.5; color: #4A4E55; }
+    .hiw-bd { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 520px)); gap: 16px 40px; }
+    .hiw-bd h4 { display: flex; align-items: center; gap: 8px; font-family: var(--font-head); font-weight: 800; font-size: 17px; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 8px; }
+    .hiw-bd h4 img { width: 22px; height: 22px; object-fit: contain; }
+    .hiw-bd h4 span { border-bottom: 3px solid var(--c); line-height: 1.15; }
+    .hiw-br { display: grid; grid-template-columns: 82px minmax(0, 1fr) 108px; gap: 10px; align-items: center; margin-bottom: 8px; font-size: 13px; }
+    .hiw-br > span:first-child { color: var(--slate); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .hiw-br > span:last-child { text-align: right; font-weight: 600; color: #3E4248; white-space: nowrap; }
+    .hiw-br .fh-track { height: 12px; }
+    .hiw-ex .fh-tone, .hiw-ex p { max-width: 720px; }
+    .hiw-more { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    .hiw-more article { background: var(--card-bg); border: 1px solid var(--rule); border-radius: 10px; padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; }
+    .hiw-more h3 { font-family: var(--font-head); font-weight: 800; font-size: 25px; line-height: 1.08; }
+    .hiw-more span { margin-top: auto; padding-top: 4px; font-family: var(--font-head); font-weight: 800; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: #C2410C; }
+    .hiw-cta { border-top: 2px solid var(--ink); padding-top: 22px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; }
+    .hiw-cta p { flex: 1 1 420px; font-size: 17px; line-height: 1.55; color: #3E4248; }
+    .hiw-cta a { background: var(--orange); color: #fff; font-family: var(--font-head); font-weight: 800; font-size: 16px; letter-spacing: .1em; text-transform: uppercase; padding: 12px 22px; border-radius: 4px; }
+    @media (max-width: 640px) {
+      .hiw { padding-top: 28px; gap: 40px; }
+      .hiw-hero h1 { font-size: 44px; }
+      .hiw-hero p { font-size: 17px; }
+      .hiw h2 { font-size: 28px; }
+      .hiw-scale > div:last-child span:nth-child(even) { display: none; }
+      .hiw-br { grid-template-columns: 74px minmax(0, 1fr) 100px; }
+    }
+  </style>
+</head>
+<body>
+<header class="site-header"></header>
+
+<main class="hiw">
+  <section class="hiw-hero">
+    <div>
+      <span class="hiw-eyebrow">How It Works</span>
+      <h1>Get out of your team's bubble.</h1>
+      <p>Read only your own team's coverage and you get half the story. Fodder Sports reads what everyone is saying about your team, from your city, from the other side, and from the national outlets, and puts it in one place.</p>
+    </div>
+    <div class="hiw-video" role="img" aria-label="Video coming soon">
+      <div class="hiw-play"></div>
+      <b>Video coming soon</b>
+      <span>How Fodder Sports works, in about two minutes</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why we built it</h2>
+    <div class="hiw-why">
+      <div><h3>Hear the other side</h3><p>Is the other team scared to play you, or chomping at the bit? Their own media will tell you, and you would never see it reading only yours.</p></div>
+      <div><h3>Check the hype</h3><p>Your team's writers are giving them their flowers. Is anyone else buying it, or is it only the people you follow?</p></div>
+      <div><h3>Check the doom</h3><p>Or maybe your city is burying a team that everyone else thinks is fine. Is it everyone, or just your bubble?</p></div>
+      <div><h3>Skip the scroll</h3><p>No time to sift through dozens of articles? We read them, so you get the vibe around your team in one look.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How the tone bar works</h2>
+    <div class="hiw-steps">
+      <div><b>1</b><p>We grade every article on a scale from Harsh to Neutral to Glowing, with steps in between. Each grade carries a value.</p></div>
+      <div><b>2</b><p>We average those grades by side: the team's own local coverage, the other team's coverage when there is one, and national coverage.</p></div>
+      <div><b>3</b><p>The feed shows one bar per team: the average across every side. Open the story to see each side on its own.</p></div>
+    </div>
+    <div class="hiw-scale" aria-hidden="true">
+      <div></div>
+      <div><span>Harsh</span><span>Critical</span><span>Leaning critical</span><span>Neutral</span><span>Leaning positive</span><span>Positive</span><span>Glowing</span></div>
+    </div>
+
+    <div class="hiw-ex">
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="card-league"><img src="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" alt="">NBA</span><span class="tag">Example · a game</span></div>
+        <h3>Celtics 118, Knicks 104</h3>
+        <div class="lbl">On the feed: the average</div>
+        <div class="fh-tone sm">
+          <div class="fh-trow"><span class="fh-tname"><img src="https://a.espncdn.com/i/teamlogos/nba/500/bos.png" alt=""><span>Celtics</span></span><span class="fh-track"><span class="fh-fill" style="left:50%;width:15%;background:#007A33"></span></span><span class="fh-tword">Leaning positive</span></div>
+          <div class="fh-trow"><span class="fh-tname"><img src="https://a.espncdn.com/i/teamlogos/nba/500/ny.png" alt=""><span>Knicks</span></span><span class="fh-track"><span class="fh-fill" style="left:31.8%;width:18.2%;background:#006BB6"></span></span><span class="fh-tword">Leaning critical</span></div>
+        </div>
+        <div class="lbl rule">Inside the story: every side</div>
+        <div class="hiw-bd">
+          <div style="--c:#007A33">
+            <h4><img src="https://a.espncdn.com/i/teamlogos/nba/500/bos.png" alt=""><span>Celtics</span></h4>
+            <div class="hiw-br"><span>Boston</span><span class="fh-track"><span class="fh-fill" style="left:50%;width:25%;background:#007A33"></span></span><span>Positive</span></div>
+            <div class="hiw-br"><span>New York</span><span class="fh-track"><span class="fh-fill" style="left:40%;width:10%;background:#006BB6"></span></span><span>Leaning critical</span></div>
+            <div class="hiw-br"><span>National</span><span class="fh-track"><span class="fh-fill" style="left:50%;width:15%;background:#8A8E95"></span></span><span>Leaning positive</span></div>
+          </div>
+          <div style="--c:#006BB6">
+            <h4><img src="https://a.espncdn.com/i/teamlogos/nba/500/ny.png" alt=""><span>Knicks</span></h4>
+            <div class="hiw-br"><span>New York</span><span class="fh-track"><span class="fh-fill" style="left:32.5%;width:17.5%;background:#006BB6"></span></span><span>Leaning critical</span></div>
+            <div class="hiw-br"><span>Boston</span><span class="fh-track"><span class="fh-fill" style="left:17.5%;width:32.5%;background:#007A33"></span></span><span>Critical</span></div>
+            <div class="hiw-br"><span>National</span><span class="fh-track"><span class="fh-fill" style="left:40%;width:10%;background:#8A8E95"></span></span><span>Leaning critical</span></div>
+          </div>
+        </div>
+        <p>New York's own writers are down on the Knicks, but Boston's are even harder on them. A Knicks fan reading only New York media would miss how little Boston thinks of this team.</p>
+      </div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="card-league"><img src="https://a.espncdn.com/i/teamlogos/leagues/500/mlb.png" alt="">MLB</span><span class="tag">Example · one team</span></div>
+        <h3>Cubs Sign a Free-Agent Ace</h3>
+        <div class="lbl">On the feed: the average</div>
+        <div class="fh-tone sm">
+          <div class="fh-trow"><span class="fh-tname"><img src="https://a.espncdn.com/i/teamlogos/mlb/500/chc.png" alt=""><span>Cubs</span></span><span class="fh-track"><span class="fh-fill" style="left:50%;width:28.8%;background:#0E3386"></span></span><span class="fh-tword">Positive</span></div>
+        </div>
+        <div class="lbl rule">Inside the story: every side</div>
+        <div class="hiw-bd">
+          <div style="--c:#0E3386">
+            <h4><img src="https://a.espncdn.com/i/teamlogos/mlb/500/chc.png" alt=""><span>Cubs</span></h4>
+            <div class="hiw-br"><span>Chicago</span><span class="fh-track"><span class="fh-fill" style="left:50%;width:40%;background:#0E3386"></span></span><span>Glowing</span></div>
+            <div class="hiw-br"><span>National</span><span class="fh-track"><span class="fh-fill" style="left:50%;width:10%;background:#8A8E95"></span></span><span>Leaning positive</span></div>
+          </div>
+        </div>
+        <p>No opponent on a signing, so there are two sides instead of three. Chicago is glowing; the national outlets are only leaning positive. Is it everyone, or just your city?</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What else you get</h2>
+    <div class="hiw-more">
+      <article><h3>Consensus power rankings</h3><p>We don't rank teams ourselves. We average the national outlets' power rankings into one list and show each team's best and worst spot and what the writers are saying.</p><span>Weekly, for each league</span></article>
+      <article><h3>What each side is saying</h3><p>The home city's take, the other city's take, and the national take, each in its own section, so you hear the argument from both locker rooms.</p><span>Every preview, recap, and trade</span></article>
+      <article><h3>Who called it</h3><p>Before the game we log the published score predictions. After it, we check back on them and on what each side said would happen, so you know whose takes to trust.</p><span>Every recap</span></article>
+      <article><h3>Every source, listed</h3><p>Each story links the articles it was built from, and shows each article's tone before you click. Want the other side's case? Go find it on purpose.</p><span>Bottom of every story</span></article>
+      <article><h3>My Feed</h3><p>Follow your teams across every sport and My Feed shows their previews, recaps, trades, and rankings.</p><span>Pick your teams</span></article>
+    </div>
+  </section>
+
+  <section class="hiw-cta">
+    <p>Pick your teams and My Feed shows them, in every sport we cover.</p>
+    <a href="/signup.html">Pick your teams</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-label">Fodder Sports · Pilot</span>
+      <p class="footer-note">Summaries written from published coverage. Not affiliated with the NFL or any team.</p>
+    </div>
+  </div>
+</footer>
+<script src="/js/chrome.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

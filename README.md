@@ -22,3 +22,13 @@ Pick a photo on gettyimages.com, copy its page link, then run:
 `python scripts/add_getty_photo.py nfl/pages/<page>.html <getty photo link> ["optional caption"]`
 The script fetches the embed code and caption from Getty and logs the page in `data/getty-photos.json`.
 Getty's free Embed is for non-commercial sites only: before Fodder Sports earns money, every page in that log needs its photo replaced or licensed.
+
+## Home, My Feed, and the sport feed
+
+The home page, My Feed (`/?tab=myfeed`), and `/nfl/` share one layout from `js/feed-home.js` and `css/feed-home.css`: a top story, three "Also leading" cards, the latest list, and the top 10.
+
+- **Tone bars on cards** come from `data/<sport>/feed-extras.json`, which `scripts/build_feed_extras.py` builds by reading each page's coverage bars and Getty photo. A GitHub Action (`.github/workflows/feed-extras.yml`) reruns it after every push that changes a page or a feed, so page skills need no extra step. Each card shows one bar per team, the average across every side; the weighting lives only in `js/feed-home.js` and is never shown on the site.
+- **Recap headlines** get each team's rank going into the game automatically, from `data/nfl/power-rankings-history.json`.
+- **Top story** is the most-covered story of the latest few days. To pick one yourself, add `"lead": true` to its feed item (it holds for up to a week).
+- **Home** rolls each league's week of game previews into one card that opens that league's feed. My Feed and `/nfl/` list previews one by one.
+- **How It Works** lives at `/how-it-works.html`; the nav links to it from every page.

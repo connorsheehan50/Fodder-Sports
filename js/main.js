@@ -336,7 +336,17 @@ async function init() {
 
   // Load feed
   const feedEl = document.getElementById('nfl-feed') || document.getElementById('homepage-feed');
-  if (feedEl) {
+  const newLayout = !!(feedEl && window.fsFeedHome);
+  if (newLayout) {
+    // Home, My Feed, and the sport feed share one layout (js/feed-home.js); it also fills the top 10.
+    window.fsFeedHome({
+      mode: tabFilter === 'myfeed' ? 'mine' : (feedEl.id === 'nfl-feed' ? 'sport' : 'home'),
+      sport: 'NFL',
+      tab: tabFilter === 'myfeed' ? '' : tabFilter,
+      listEl: feedEl,
+      topBefore: feedEl.closest('.home-layout, .layout-main')
+    });
+  } else if (feedEl) {
     const feedData = await fetchJSON('data/nfl/feed.json');
     if (feedData && feedData.items && feedData.items.length) {
       let items = feedData.items;
@@ -353,7 +363,7 @@ async function init() {
 
   // Load power rankings widget
   const rankEl = document.getElementById('rankings-widget');
-  if (rankEl) {
+  if (rankEl && !newLayout) {
     const rankData = await fetchJSON('data/nfl/power-rankings.json');
     rankEl.innerHTML = buildRankingsWidget(rankData);
   }
