@@ -1,6 +1,50 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-car-tb-w12": {
+      "tone": [
+        {
+          "team": "CAR",
+          "short": "Panthers",
+          "color": "#007bbb",
+          "home": {
+            "city": "Carolina",
+            "s": 0.45,
+            "n": 25
+          },
+          "opp": {
+            "city": "Tampa Bay",
+            "s": 0.07,
+            "n": 42
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.32,
+            "n": 197
+          }
+        },
+        {
+          "team": "TB",
+          "short": "Buccaneers",
+          "color": "#D50A0A",
+          "home": {
+            "city": "Tampa Bay",
+            "s": -0.23,
+            "n": 42
+          },
+          "opp": {
+            "city": "Carolina",
+            "s": 0.09,
+            "n": 25
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.33,
+            "n": 197
+          }
+        }
+      ]
+    },
     "recap-ne-lac-w12": {
       "tone": [
         {
