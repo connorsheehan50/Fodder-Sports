@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-01T18:02:49Z",
+  "updated": "2026-12-02T14:19:10Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-car-tb-w12",
+      "type": "recap",
+      "date": "Nov. 30",
+      "teams": [
+        "CAR",
+        "TB"
+      ],
+      "teams_full": [
+        "Carolina Panthers",
+        "Tampa Bay Buccaneers"
+      ],
+      "title": "Panthers 38, Buccaneers 20: Panthers Run Over the Buccaneers to Take Control of the NFC South",
+      "desc": "Chuba Hubbard ran for 198 yards and three touchdowns, and Carolina sacked Baker Mayfield six times in a rout that left Tampa Bay at 3-8.",
+      "url": "/nfl/pages/panthers-at-buccaneers-recap-w12.html",
+      "because": null
+    },
     {
       "id": "rankings-w13",
       "type": "rankings",
