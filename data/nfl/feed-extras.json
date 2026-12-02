@@ -44,7 +44,7 @@
           }
         }
       ],
-      "published": "2026-12-02T21:38:12+00:00"
+      "published": "2026-12-02T21:38:12Z"
     },
     "recap-car-tb-w12": {
       "tone": [
@@ -89,10 +89,10 @@
           }
         }
       ],
-      "published": "2026-12-02T14:19:16+00:00"
+      "published": "2026-12-02T14:19:16Z"
     },
     "rankings-w13": {
-      "published": "2026-12-01T18:03:33+00:00"
+      "published": "2026-12-01T18:03:33Z"
     },
     "recap-ne-lac-w12": {
       "tone": [
@@ -145,7 +145,7 @@
         "items": "2307429955",
         "credit": "Ryan Sirius Sun"
       },
-      "published": "2026-11-30T22:25:52+00:00"
+      "published": "2026-11-30T22:25:52Z"
     },
     "recap-was-ari-w12": {
       "tone": [
@@ -198,7 +198,7 @@
         "items": "2307429039",
         "credit": "Christian Petersen"
       },
-      "published": "2026-11-30T22:25:52+00:00"
+      "published": "2026-11-30T22:25:52Z"
     },
     "recap-sea-sf-w12": {
       "tone": [
@@ -251,7 +251,7 @@
         "items": "2307549083",
         "credit": "Ezra Shaw"
       },
-      "published": "2026-11-30T22:25:52+00:00"
+      "published": "2026-11-30T22:25:52Z"
     },
     "recap-ten-jax-w12": {
       "tone": [
@@ -304,7 +304,7 @@
         "items": "2307545707",
         "credit": "Rich Storry"
       },
-      "published": "2026-11-30T22:25:52+00:00"
+      "published": "2026-11-30T22:25:52Z"
     },
     "recap-lv-cle-w12": {
       "tone": [
@@ -357,7 +357,7 @@
         "items": "2307451685",
         "credit": "Jason Miller"
       },
-      "published": "2026-11-30T22:25:52+00:00"
+      "published": "2026-11-30T22:25:52Z"
     },
     "recap-nyg-ind-w12": {
       "tone": [
@@ -410,7 +410,7 @@
         "items": "2307421152",
         "credit": "Michael Hickey"
       },
-      "published": "2026-11-30T22:25:52+00:00"
+      "published": "2026-11-30T22:25:52Z"
     },
     "recap-nyj-mia-w12": {
       "tone": [
@@ -463,7 +463,7 @@
         "items": "2307413497",
         "credit": "Megan Briggs"
       },
-      "published": "2026-11-30T22:25:52+00:00"
+      "published": "2026-11-30T22:25:52Z"
     },
     "recap-bal-hou-w12": {
       "tone": [
@@ -516,7 +516,7 @@
         "items": "2307423106",
         "credit": "Tim Warner"
       },
-      "published": "2026-11-30T22:25:52+00:00"
+      "published": "2026-11-30T22:25:52Z"
     },
     "recap-no-cin-w12": {
       "tone": [
@@ -569,7 +569,7 @@
         "items": "2307421019",
         "credit": "Caleb Bowlin"
       },
-      "published": "2026-11-30T22:25:52+00:00"
+      "published": "2026-11-30T22:25:52Z"
     },
     "recap-atl-min-w12": {
       "tone": [
@@ -622,10 +622,10 @@
         "items": "2306936253",
         "credit": "Stephen Maturen"
       },
-      "published": "2026-11-30T22:25:52+00:00"
+      "published": "2026-11-30T22:25:52Z"
     },
     "breaking-jamar-cain-20261130": {
-      "published": "2026-11-30T22:18:34+00:00"
+      "published": "2026-11-30T22:18:34Z"
     },
     "recap-den-pit-w12": {
       "tone": [
@@ -678,7 +678,7 @@
         "items": "2307166688",
         "credit": "Justin K. Aller"
       },
-      "published": "2026-11-29T21:28:51+00:00"
+      "published": "2026-11-29T21:28:51Z"
     },
     "recap-kc-buf-w12": {
       "tone": [
@@ -731,7 +731,7 @@
         "items": "2306504958",
         "credit": "Kathryn Riley"
       },
-      "published": "2026-11-29T21:28:51+00:00"
+      "published": "2026-11-29T21:28:51Z"
     },
     "recap-phi-dal-w12": {
       "tone": [
@@ -784,7 +784,7 @@
         "items": "2307059998",
         "credit": "Logan Bowles"
       },
-      "published": "2026-11-29T21:28:51+00:00"
+      "published": "2026-11-29T21:28:51Z"
     },
     "recap-chi-det-w12": {
       "tone": [
@@ -837,7 +837,7 @@
         "items": "2307039875",
         "credit": "Gregory Shamus"
       },
-      "published": "2026-11-29T21:28:51+00:00"
+      "published": "2026-11-29T21:28:51Z"
     },
     "preview-car-tb-w12": {
       "tone": [
@@ -882,7 +882,7 @@
           }
         }
       ],
-      "published": "2026-11-26T22:34:54+00:00"
+      "published": "2026-11-26T22:34:54Z"
     },
     "preview-ne-lac-w12": {
       "tone": [
@@ -927,7 +927,7 @@
           }
         }
       ],
-      "published": "2026-11-26T22:34:54+00:00"
+      "published": "2026-11-26T22:34:54Z"
     },
     "preview-was-ari-w12": {
       "tone": [
@@ -972,7 +972,7 @@
           }
         }
       ],
-      "published": "2026-11-26T22:34:54+00:00"
+      "published": "2026-11-26T22:34:54Z"
     },
     "preview-sea-sf-w12": {
       "tone": [
@@ -1017,7 +1017,7 @@
           }
         }
       ],
-      "published": "2026-11-26T22:34:54+00:00"
+      "published": "2026-11-26T22:34:54Z"
     },
     "preview-ten-jax-w12": {
       "tone": [
@@ -1062,7 +1062,7 @@
           }
         }
       ],
-      "published": "2026-11-26T22:34:54+00:00"
+      "published": "2026-11-26T22:34:54Z"
     },
     "preview-lv-cle-w12": {
       "tone": [
@@ -1107,7 +1107,7 @@
           }
         }
       ],
-      "published": "2026-11-26T22:34:54+00:00"
+      "published": "2026-11-26T22:34:54Z"
     },
     "preview-nyg-ind-w12": {
       "tone": [
@@ -1152,7 +1152,7 @@
           }
         }
       ],
-      "published": "2026-11-26T22:34:54+00:00"
+      "published": "2026-11-26T22:34:54Z"
     },
     "preview-nyj-mia-w12": {
       "tone": [
@@ -1197,7 +1197,7 @@
           }
         }
       ],
-      "published": "2026-11-26T22:34:54+00:00"
+      "published": "2026-11-26T22:34:54Z"
     },
     "preview-bal-hou-w12": {
       "tone": [
@@ -1242,7 +1242,7 @@
           }
         }
       ],
-      "published": "2026-11-26T22:34:54+00:00"
+      "published": "2026-11-26T22:34:54Z"
     },
     "preview-no-cin-w12": {
       "tone": [
@@ -1287,7 +1287,7 @@
           }
         }
       ],
-      "published": "2026-11-26T22:34:54+00:00"
+      "published": "2026-11-26T22:34:54Z"
     },
     "preview-atl-min-w12": {
       "tone": [
@@ -1332,7 +1332,7 @@
           }
         }
       ],
-      "published": "2026-11-26T22:34:54+00:00"
+      "published": "2026-11-26T22:34:54Z"
     },
     "recap-gb-lar-w12": {
       "tone": [
@@ -1385,7 +1385,7 @@
         "items": "2307583128",
         "credit": "Sean M. Haffey"
       },
-      "published": "2026-11-26T22:25:09+00:00"
+      "published": "2026-11-26T22:25:09Z"
     },
     "preview-den-pit-w12": {
       "tone": [
@@ -1430,7 +1430,7 @@
           }
         }
       ],
-      "published": "2026-11-26T21:50:54+00:00"
+      "published": "2026-11-26T21:50:54Z"
     },
     "preview-kc-buf-w12": {
       "tone": [
@@ -1475,7 +1475,7 @@
           }
         }
       ],
-      "published": "2026-11-26T21:50:54+00:00"
+      "published": "2026-11-26T21:50:54Z"
     },
     "preview-phi-dal-w12": {
       "tone": [
@@ -1520,7 +1520,7 @@
           }
         }
       ],
-      "published": "2026-11-26T21:50:54+00:00"
+      "published": "2026-11-26T21:50:54Z"
     },
     "preview-chi-det-w12": {
       "tone": [
@@ -1565,7 +1565,7 @@
           }
         }
       ],
-      "published": "2026-11-26T21:50:54+00:00"
+      "published": "2026-11-26T21:50:54Z"
     },
     "preview-gb-lar-w12": {
       "tone": [
@@ -1610,13 +1610,13 @@
           }
         }
       ],
-      "published": "2026-11-26T21:50:54+00:00"
+      "published": "2026-11-26T21:50:54Z"
     },
     "breaking-rodgers-steelers-20261125": {
-      "published": "2026-11-25T22:21:37+00:00"
+      "published": "2026-11-25T22:21:37Z"
     },
     "rankings-w12": {
-      "published": "2026-11-24T20:44:32+00:00"
+      "published": "2026-11-24T20:44:32Z"
     },
     "preview-no-chi-w11": {
       "tone": [
@@ -1661,124 +1661,124 @@
           }
         }
       ],
-      "published": "2026-11-21T23:39:36+00:00"
+      "published": "2026-11-21T23:39:36Z"
     },
     "rankings-w11": {
-      "published": "2026-11-21T23:39:36+00:00"
+      "published": "2026-11-21T23:39:36Z"
     },
     "rankings-w10": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-cousins-20261110": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-hooker-20261110": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-downs-20261110": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-allen-20261110": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-neuzil-20261110": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-henley-20261111": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-cisco-20261109": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-davis-20261109": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-bates-20261109": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-godchaux-20261109": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "preview-tb-chi-w9": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "preview-bal-buf-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "preview-ten-cin-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "preview-ari-dal-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "preview-min-det-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "preview-ind-jax-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "preview-lv-nyj-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "preview-atl-tb-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "preview-lac-lar-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "preview-kc-den-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "preview-ne-mia-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "recap-car-gb-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "preview-car-gb-w8-tnf": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "preview-cle-pit-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "preview-phi-was-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "rankings-w8": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "recap-chi-ne-w7": {
-      "published": "2026-11-13T18:51:40+00:00"
+      "published": "2026-11-13T18:51:40Z"
     },
     "rankings-w9": {
-      "published": "2026-11-09T18:12:57+00:00"
+      "published": "2026-11-09T18:12:57Z"
     },
     "trade-brissett-20261104": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-simmons-20261029": {
-      "published": "2026-11-09T18:12:57+00:00"
+      "published": "2026-11-09T18:12:57Z"
     },
     "trade-nelson-20261027": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-buckner-20261027": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "preview-chi-sea-w8": {
-      "published": "2026-11-09T18:12:57+00:00"
+      "published": "2026-11-09T18:12:57Z"
     },
     "trade-jurgens-20261007": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-harrison-20261011": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-porter-20260930": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     },
     "trade-mccarthy-20260928": {
-      "published": "2026-11-13T13:41:23+00:00"
+      "published": "2026-11-13T13:41:23Z"
     }
   }
 }
