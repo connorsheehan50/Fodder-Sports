@@ -162,11 +162,17 @@
   function mediaHtml(item, hist) {
     var ph = item.extras && item.extras.photo;
     if (item.kind === 'slate') return '<div class="fh-media">' + slateGfx(item.slate) + '</div>';
-    if (ph && item.type !== 'preview') return '<div class="fh-media fh-photo">' + photoHtml(ph) + '</div>';
+    // Getty photos stay inside the story pages: the free embed's credit bars can't be removed, so cards use our graphics.
+    if (ph && window.FS_CARD_PHOTOS) return '<div class="fh-media fh-photo">' + photoHtml(ph) + '</div>';
     var inner;
     if (item.type === 'rankings') inner = rankGfx(item, hist);
     else if (item.type === 'preview') inner = previewGfx(item);
-    else if (item.type === 'recap') inner = gameGfx(item, 'FINAL', scoreLine(item) || 'FINAL');
+    else if (item.type === 'recap') {
+      // logos in the same order as the score line (the winner first)
+      var g = item, f = item.teams_full || [];
+      if (f[1] && String(item.title || '').indexOf(nickname(f[1]) + ' ') === 0) g = Object.assign({}, item, { teams: (item.teams || []).slice().reverse() });
+      inner = gameGfx(g, 'FINAL', scoreLine(item) || 'FINAL');
+    }
     else inner = newsGfx(item);
     return '<div class="fh-media">' + inner + '</div>';
   }
