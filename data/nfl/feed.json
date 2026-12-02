@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "chiefs-at-rams-w13",
+      "type": "preview",
+      "date": "Thu, Dec. 3 · 8:15 PM ET",
+      "teams": [
+        "KC",
+        "LAR"
+      ],
+      "teams_full": [
+        "Kansas City Chiefs",
+        "Los Angeles Rams"
+      ],
+      "title": "#5 Kansas City at #10 Los Angeles",
+      "desc": "Rams bring a five-game streak into Thursday night as the Chiefs turn to Justin Tucker and a patched-up offensive line",
+      "url": "/nfl/pages/chiefs-at-rams-w13.html",
+      "because": null
+    },
+    {
       "id": "recap-car-tb-w12",
       "type": "recap",
       "date": "Nov. 30",
