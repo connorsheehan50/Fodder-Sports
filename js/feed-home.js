@@ -187,7 +187,8 @@
     var p; try { p = JSON.parse(el.getAttribute('data-getty')); } catch (e) { return; }
     var box = el.getBoundingClientRect();
     var ratio = p.w / p.h;
-    var w = Math.floor(Math.min(box.width || p.w, (box.height || p.h) * ratio, p.w));
+    // Getty adds its own 'Embed from Getty Images' line (about 16px) above the photo
+    var w = Math.floor(Math.min(box.width || p.w, ((box.height || p.h + 16) - 16) * ratio, p.w));
     var h = Math.round(w / ratio);
     el.innerHTML = '<div style="width:' + w + 'px;max-width:100%"><a id="' + esc(p.id) + '" class="gie-single" href="https://www.gettyimages.com/detail/' + esc(p.items) + '" target="_blank" rel="noopener" style="color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;">Embed from Getty Images</a></div>';
     loadGettyScript();
