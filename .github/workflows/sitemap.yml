@@ -1,0 +1,41 @@
+# Whenever a page is added or changed: adds any missing link-preview tags to the pages, and
+# rebuilds sitemap.xml (the page list Google crawls from). Commits only if something changed.
+name: Sitemap and link previews
+
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'scripts/build_sitemap.py', 'scripts/add_share_meta.py']
+  workflow_dispatch:
+
+concurrency:
+  group: sitemap
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # lastmod dates come from the git history
+      - name: Build
+        run: |
+          python3 scripts/add_share_meta.py
+          python3 scripts/build_sitemap.py
+      - name: Commit if it changed
+        run: |
+          if [ -n "$(git status --porcelain -- sitemap.xml '*.html')" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add sitemap.xml '*.html'
+            git commit -m "Sitemap and link previews: update"
+            for i in 1 2 3; do
+              git pull --rebase -q origin main && git push -q origin HEAD:main && break
+              sleep 5
+            done
+          fi

@@ -1,0 +1,2 @@
+# Cloudflare adds its managed rules above this line.
+Sitemap: https://www.foddersports.com/sitemap.xml
