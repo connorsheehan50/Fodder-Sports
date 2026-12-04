@@ -4,6 +4,227 @@
   "season": 2026,
   "items": [
     {
+      "id": "lions-at-falcons-w13",
+      "type": "preview",
+      "date": "Sun, Dec. 6 · 1:00 PM ET",
+      "teams": [
+        "DET",
+        "ATL"
+      ],
+      "teams_full": [
+        "Detroit Lions",
+        "Atlanta Falcons"
+      ],
+      "title": "#7 Detroit at #26 Atlanta",
+      "desc": "Penix Hurt, Dalton on Standby as Gibbs and the Lions Visit the Falcons",
+      "url": "/nfl/pages/lions-at-falcons-w13.html",
+      "because": null
+    },
+    {
+      "id": "jaguars-at-bears-w13",
+      "type": "preview",
+      "date": "Sun, Dec. 6 · 1:00 PM ET",
+      "teams": [
+        "JAX",
+        "CHI"
+      ],
+      "teams_full": [
+        "Jacksonville Jaguars",
+        "Chicago Bears"
+      ],
+      "title": "#4 Jacksonville at #3 Chicago",
+      "desc": "Short-Handed Jaguars Test the Bears' Six-Game Win Streak at Soldier Field",
+      "url": "/nfl/pages/jaguars-at-bears-w13.html",
+      "because": null
+    },
+    {
+      "id": "chargers-at-buccaneers-w13",
+      "type": "preview",
+      "date": "Sun, Dec. 6 · 1:00 PM ET",
+      "teams": [
+        "LAC",
+        "TB"
+      ],
+      "teams_full": [
+        "Los Angeles Chargers",
+        "Tampa Bay Buccaneers"
+      ],
+      "title": "#32 Chargers at #22 Tampa Bay",
+      "desc": "Hot Seats in Tampa: Herbert Nears a Return as the Chargers Visit Reeling Bucs",
+      "url": "/nfl/pages/chargers-at-buccaneers-w13.html",
+      "because": null
+    },
+    {
+      "id": "49ers-at-giants-w13",
+      "type": "preview",
+      "date": "Sun, Dec. 6 · 1:00 PM ET",
+      "teams": [
+        "SF",
+        "NYG"
+      ],
+      "teams_full": [
+        "San Francisco 49ers",
+        "New York Giants"
+      ],
+      "title": "#1 San Francisco at #11 Giants",
+      "desc": "Giants Face Their Biggest Test as the 49ers Wait on Brock Purdy's Ankle",
+      "url": "/nfl/pages/49ers-at-giants-w13.html",
+      "because": null
+    },
+    {
+      "id": "packers-at-saints-w13",
+      "type": "preview",
+      "date": "Sun, Dec. 6 · 1:00 PM ET",
+      "teams": [
+        "GB",
+        "NO"
+      ],
+      "teams_full": [
+        "Green Bay Packers",
+        "New Orleans Saints"
+      ],
+      "title": "#13 Green Bay at #27 New Orleans",
+      "desc": "Packers Need a Spark in New Orleans as the Saints Turn to Spencer Rattler",
+      "url": "/nfl/pages/packers-at-saints-w13.html",
+      "because": null
+    },
+    {
+      "id": "commanders-at-titans-w13",
+      "type": "preview",
+      "date": "Sun, Dec. 6 · 1:00 PM ET",
+      "teams": [
+        "WAS",
+        "TEN"
+      ],
+      "teams_full": [
+        "Washington Commanders",
+        "Tennessee Titans"
+      ],
+      "title": "#17 Washington at #30 Tennessee",
+      "desc": "Washington's takeaway machine meets Cam Ward's surging offense in rainy Nashville, where the Titans' defense is still the story",
+      "url": "/nfl/pages/commanders-at-titans-w13.html",
+      "because": null
+    },
+    {
+      "id": "bengals-at-browns-w13",
+      "type": "preview",
+      "date": "Sun, Dec. 6 · 1:00 PM ET",
+      "teams": [
+        "CIN",
+        "CLE"
+      ],
+      "teams_full": [
+        "Cincinnati Bengals",
+        "Cleveland Browns"
+      ],
+      "title": "#6 Cincinnati at #18 Cleveland",
+      "desc": "Shedeur Sanders Steps In as the Bengals Chase a Firmer AFC North Grip",
+      "url": "/nfl/pages/bengals-at-browns-w13.html",
+      "because": null
+    },
+    {
+      "id": "eagles-at-cardinals-w13",
+      "type": "preview",
+      "date": "Sun, Dec. 6 · 4:05 PM ET",
+      "teams": [
+        "PHI",
+        "ARI"
+      ],
+      "teams_full": [
+        "Philadelphia Eagles",
+        "Arizona Cardinals"
+      ],
+      "title": "#23 Philadelphia at #29 Arizona",
+      "desc": "Joe Milton Rides a Two-Game Streak Into Arizona, Where QB No. 5 Awaits",
+      "url": "/nfl/pages/eagles-at-cardinals-w13.html",
+      "because": null
+    },
+    {
+      "id": "dolphins-at-broncos-w13",
+      "type": "preview",
+      "date": "Sun, Dec. 6 · 4:05 PM ET",
+      "teams": [
+        "MIA",
+        "DEN"
+      ],
+      "teams_full": [
+        "Miami Dolphins",
+        "Denver Broncos"
+      ],
+      "title": "#31 Miami at #9 Denver",
+      "desc": "Broncos Seek a Get-Right Game, and Maybe Payback, Against 1-10 Miami",
+      "url": "/nfl/pages/dolphins-at-broncos-w13.html",
+      "because": null
+    },
+    {
+      "id": "panthers-at-vikings-w13",
+      "type": "preview",
+      "date": "Sun, Dec. 6 · 4:25 PM ET",
+      "teams": [
+        "CAR",
+        "MIN"
+      ],
+      "teams_full": [
+        "Carolina Panthers",
+        "Minnesota Vikings"
+      ],
+      "title": "#15 Carolina at #8 Minnesota",
+      "desc": "Hubbard and the Surging Panthers Test Minnesota's Blitz-Happy Defense",
+      "url": "/nfl/pages/panthers-at-vikings-w13.html",
+      "because": null
+    },
+    {
+      "id": "bills-at-patriots-w13",
+      "type": "preview",
+      "date": "Sun, Dec. 6 · 4:25 PM ET",
+      "teams": [
+        "BUF",
+        "NE"
+      ],
+      "teams_full": [
+        "Buffalo Bills",
+        "New England Patriots"
+      ],
+      "title": "#2 Buffalo at #19 New England",
+      "desc": "Bills seek revenge in Foxborough as Allen tries to snap his slump",
+      "url": "/nfl/pages/bills-at-patriots-w13.html",
+      "because": null
+    },
+    {
+      "id": "texans-at-steelers-w13",
+      "type": "preview",
+      "date": "Sun, Dec. 6 · 8:20 PM ET",
+      "teams": [
+        "HOU",
+        "PIT"
+      ],
+      "teams_full": [
+        "Houston Texans",
+        "Pittsburgh Steelers"
+      ],
+      "title": "#16 Houston at #14 Pittsburgh",
+      "desc": "Texans Return to Pittsburgh for a Wild Card Rematch With Rudolph Now at QB",
+      "url": "/nfl/pages/texans-at-steelers-w13.html",
+      "because": null
+    },
+    {
+      "id": "cowboys-at-seahawks-w13",
+      "type": "preview",
+      "date": "Mon, Dec. 7 · 8:15 PM ET",
+      "teams": [
+        "DAL",
+        "SEA"
+      ],
+      "teams_full": [
+        "Dallas Cowboys",
+        "Seattle Seahawks"
+      ],
+      "title": "#21 Dallas at #11 Seattle",
+      "desc": "Both teams blew big leads last week; now Dallas' top-scoring offense meets Seattle's top-ranked defense with Darnold still at quarterback",
+      "url": "/nfl/pages/cowboys-at-seahawks-w13.html",
+      "because": null
+    },
+    {
       "id": "recap-kc-lar-w13",
       "type": "recap",
       "date": "Dec. 3",
