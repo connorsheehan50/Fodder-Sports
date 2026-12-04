@@ -1,6 +1,591 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "lions-at-falcons-w13": {
+      "tone": [
+        {
+          "team": "DET",
+          "short": "Lions",
+          "color": "#0076B6",
+          "home": {
+            "city": "Detroit",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Atlanta",
+            "s": 0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": null
+          }
+        },
+        {
+          "team": "ATL",
+          "short": "Falcons",
+          "color": "#A71930",
+          "home": {
+            "city": "Atlanta",
+            "s": -0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Detroit",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
+    "jaguars-at-bears-w13": {
+      "tone": [
+        {
+          "team": "JAX",
+          "short": "Jaguars",
+          "color": "#006778",
+          "home": {
+            "city": "Jacksonville",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Chicago",
+            "s": 0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "CHI",
+          "short": "Bears",
+          "color": "#C83803",
+          "home": {
+            "city": "Chicago",
+            "s": 0.5,
+            "n": null
+          },
+          "opp": {
+            "city": "Jacksonville",
+            "s": 0.5,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.4,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
+    "chargers-at-buccaneers-w13": {
+      "tone": [
+        {
+          "team": "LAC",
+          "short": "Chargers",
+          "color": "#0076b7",
+          "home": {
+            "city": "Chargers",
+            "s": -0.5,
+            "n": null
+          },
+          "opp": {
+            "city": "Tampa Bay",
+            "s": -0.5,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.6,
+            "n": null
+          }
+        },
+        {
+          "team": "TB",
+          "short": "Buccaneers",
+          "color": "#D50A0A",
+          "home": {
+            "city": "Tampa Bay",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Chargers",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
+    "49ers-at-giants-w13": {
+      "tone": [
+        {
+          "team": "SF",
+          "short": "49ers",
+          "color": "#AA0000",
+          "home": {
+            "city": "San Francisco",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Giants",
+            "s": 0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "NYG",
+          "short": "Giants",
+          "color": "#0B2265",
+          "home": {
+            "city": "Giants",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "San Francisco",
+            "s": 0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
+    "packers-at-saints-w13": {
+      "tone": [
+        {
+          "team": "GB",
+          "short": "Packers",
+          "color": "#203731",
+          "home": {
+            "city": "Green Bay",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "New Orleans",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.0,
+            "n": null
+          }
+        },
+        {
+          "team": "NO",
+          "short": "Saints",
+          "color": "#876c34",
+          "home": {
+            "city": "New Orleans",
+            "s": -0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "Green Bay",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.5,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
+    "commanders-at-titans-w13": {
+      "tone": [
+        {
+          "team": "WAS",
+          "short": "Commanders",
+          "color": "#5A1414",
+          "home": {
+            "city": "Washington",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Tennessee",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        },
+        {
+          "team": "TEN",
+          "short": "Titans",
+          "color": "#0C2340",
+          "home": {
+            "city": "Tennessee",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Washington",
+            "s": -0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
+    "bengals-at-browns-w13": {
+      "tone": [
+        {
+          "team": "CIN",
+          "short": "Bengals",
+          "color": "#cf3704",
+          "home": {
+            "city": "Cincinnati",
+            "s": 0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "Cleveland",
+            "s": 0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "CLE",
+          "short": "Browns",
+          "color": "#311D00",
+          "home": {
+            "city": "Cleveland",
+            "s": 0.0,
+            "n": null
+          },
+          "opp": {
+            "city": "Cincinnati",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
+    "eagles-at-cardinals-w13": {
+      "tone": [
+        {
+          "team": "PHI",
+          "short": "Eagles",
+          "color": "#004C54",
+          "home": {
+            "city": "Philadelphia",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Arizona",
+            "s": -0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "ARI",
+          "short": "Cardinals",
+          "color": "#97233F",
+          "home": {
+            "city": "Arizona",
+            "s": -0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": -0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.4,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
+    "dolphins-at-broncos-w13": {
+      "tone": [
+        {
+          "team": "MIA",
+          "short": "Dolphins",
+          "color": "#008088",
+          "home": {
+            "city": "Miami",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Denver",
+            "s": -0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "DEN",
+          "short": "Broncos",
+          "color": "#cf3704",
+          "home": {
+            "city": "Denver",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Miami",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
+    "panthers-at-vikings-w13": {
+      "tone": [
+        {
+          "team": "CAR",
+          "short": "Panthers",
+          "color": "#007bbb",
+          "home": {
+            "city": "Carolina",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Minnesota",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": null
+          }
+        },
+        {
+          "team": "MIN",
+          "short": "Vikings",
+          "color": "#4F2683",
+          "home": {
+            "city": "Minnesota",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Carolina",
+            "s": 0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
+    "bills-at-patriots-w13": {
+      "tone": [
+        {
+          "team": "BUF",
+          "short": "Bills",
+          "color": "#00338D",
+          "home": {
+            "city": "Buffalo",
+            "s": 0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "New England",
+            "s": 0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "NE",
+          "short": "Patriots",
+          "color": "#C60C30",
+          "home": {
+            "city": "New England",
+            "s": 0.0,
+            "n": null
+          },
+          "opp": {
+            "city": "Buffalo",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
+    "texans-at-steelers-w13": {
+      "tone": [
+        {
+          "team": "HOU",
+          "short": "Texans",
+          "color": "#03202F",
+          "home": {
+            "city": "Houston",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Pittsburgh",
+            "s": 0.0,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": null
+          }
+        },
+        {
+          "team": "PIT",
+          "short": "Steelers",
+          "color": "#996900",
+          "home": {
+            "city": "Pittsburgh",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Houston",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.1,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
+    "cowboys-at-seahawks-w13": {
+      "tone": [
+        {
+          "team": "DAL",
+          "short": "Cowboys",
+          "color": "#003594",
+          "home": {
+            "city": "Dallas",
+            "s": -0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Seattle",
+            "s": -0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.5,
+            "n": null
+          }
+        },
+        {
+          "team": "SEA",
+          "short": "Seahawks",
+          "color": "#467d19",
+          "home": {
+            "city": "Seattle",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": 0.0,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-04T22:10:51Z"
+    },
     "recap-kc-lar-w13": {
       "tone": [
         {
