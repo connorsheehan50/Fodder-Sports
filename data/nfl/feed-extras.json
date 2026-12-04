@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-kc-lar-w13": {
+      "tone": [
+        {
+          "team": "KC",
+          "short": "Chiefs",
+          "color": "#E31837",
+          "home": {
+            "city": "Kansas City",
+            "s": 0.29,
+            "n": 12
+          },
+          "opp": {
+            "city": "Rams",
+            "s": 0.07,
+            "n": 10
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.22,
+            "n": 177
+          }
+        },
+        {
+          "team": "LAR",
+          "short": "Rams",
+          "color": "#003594",
+          "home": {
+            "city": "Rams",
+            "s": -0.26,
+            "n": 10
+          },
+          "opp": {
+            "city": "Kansas City",
+            "s": 0.07,
+            "n": 12
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.27,
+            "n": 177
+          }
+        }
+      ],
+      "published": "2026-12-04T21:38:32Z"
+    },
     "chiefs-at-rams-w13": {
       "tone": [
         {
