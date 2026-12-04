@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-02T14:19:10Z",
+  "updated": "2026-12-04T21:38:32Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-kc-lar-w13",
+      "type": "recap",
+      "date": "Dec. 3",
+      "teams": [
+        "KC",
+        "LAR"
+      ],
+      "teams_full": [
+        "Kansas City Chiefs",
+        "Los Angeles Rams"
+      ],
+      "title": "Chiefs 17, Rams 10: Chris Jones and the Chiefs' Defense End the Rams' Win Streak",
+      "desc": "Kansas City held Los Angeles to 238 yards, drove 80 yards for the game's only fourth-quarter touchdown, and sacked Matthew Stafford on fourth down to close it out.",
+      "url": "/nfl/pages/chiefs-at-rams-recap-w13.html",
+      "because": null
+    },
     {
       "id": "chiefs-at-rams-w13",
       "type": "preview",
