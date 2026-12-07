@@ -1,8 +1,212 @@
 {
-  "updated": "2026-12-04T21:38:32Z",
+  "updated": "2026-12-07T21:47:27Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-jax-chi-w13",
+      "type": "recap",
+      "date": "Dec. 6",
+      "teams": [
+        "JAX",
+        "CHI"
+      ],
+      "teams_full": [
+        "Jacksonville Jaguars",
+        "Chicago Bears"
+      ],
+      "title": "Bears 27, Jaguars 9: Jaylon Johnson and Rome Odunze Flip a Rainy One",
+      "desc": "Chicago trailed 9-0 late in the first half, then scored 27 straight points behind four takeaways and two long Odunze touchdowns.",
+      "url": "/nfl/pages/jaguars-at-bears-recap-w13.html",
+      "because": null
+    },
+    {
+      "id": "recap-hou-pit-w13",
+      "type": "recap",
+      "date": "Dec. 6",
+      "teams": [
+        "HOU",
+        "PIT"
+      ],
+      "teams_full": [
+        "Houston Texans",
+        "Pittsburgh Steelers"
+      ],
+      "title": "Steelers 13, Texans 10: Boswell's Kick Lifts the Steelers Past the Texans in the Rain",
+      "desc": "Pittsburgh's defense held Houston scoreless over the final 21 minutes, and Chris Boswell won it with a 32-yard field goal as time expired.",
+      "url": "/nfl/pages/texans-at-steelers-recap-w13.html",
+      "because": null
+    },
+    {
+      "id": "recap-buf-ne-w13",
+      "type": "recap",
+      "date": "Dec. 6",
+      "teams": [
+        "BUF",
+        "NE"
+      ],
+      "teams_full": [
+        "Buffalo Bills",
+        "New England Patriots"
+      ],
+      "title": "Patriots 26, Bills 24: Patriots Stuff Allen at the Goal Line to Sweep the Bills",
+      "desc": "New England stopped Josh Allen on two quarterback sneaks inside the 2-yard line and ended Buffalo's seven-game winning streak.",
+      "url": "/nfl/pages/bills-at-patriots-recap-w13.html",
+      "because": null
+    },
+    {
+      "id": "recap-car-min-w13",
+      "type": "recap",
+      "date": "Dec. 6",
+      "teams": [
+        "CAR",
+        "MIN"
+      ],
+      "teams_full": [
+        "Carolina Panthers",
+        "Minnesota Vikings"
+      ],
+      "title": "Vikings 30, Panthers 17: Jefferson and Cousins Break Out as Vikings Beat Panthers",
+      "desc": "Justin Jefferson caught 13 passes for 219 yards, and Minnesota outgained Carolina 341-45 on the way to a 20-0 halftime lead.",
+      "url": "/nfl/pages/panthers-at-vikings-recap-w13.html",
+      "because": null
+    },
+    {
+      "id": "recap-mia-den-w13",
+      "type": "recap",
+      "date": "Dec. 6",
+      "teams": [
+        "MIA",
+        "DEN"
+      ],
+      "teams_full": [
+        "Miami Dolphins",
+        "Denver Broncos"
+      ],
+      "title": "Broncos 41, Dolphins 10: Nix and Bryant Power the Broncos' Rout of the Dolphins",
+      "desc": "Bo Nix completed 23 of 27 passes with three touchdowns, and Denver scored on every real possession he led.",
+      "url": "/nfl/pages/dolphins-at-broncos-recap-w13.html",
+      "because": null
+    },
+    {
+      "id": "recap-phi-ari-w13",
+      "type": "recap",
+      "date": "Dec. 6",
+      "teams": [
+        "PHI",
+        "ARI"
+      ],
+      "teams_full": [
+        "Philadelphia Eagles",
+        "Arizona Cardinals"
+      ],
+      "title": "Cardinals 39, Eagles 38: Slovis and Wilson Rally the Cardinals Past the Eagles",
+      "desc": "Kedon Slovis threw for 309 yards in his first NFL start, and Mack Wilson Sr. intercepted Joe Milton III twice in the final minutes.",
+      "url": "/nfl/pages/eagles-at-cardinals-recap-w13.html",
+      "because": null
+    },
+    {
+      "id": "recap-cin-cle-w13",
+      "type": "recap",
+      "date": "Dec. 6",
+      "teams": [
+        "CIN",
+        "CLE"
+      ],
+      "teams_full": [
+        "Cincinnati Bengals",
+        "Cleveland Browns"
+      ],
+      "title": "Browns 27, Bengals 10: Sanders and the Browns' Pass Rush Knock Off the Bengals",
+      "desc": "Shedeur Sanders threw two touchdown passes and ran for 75 yards while Cleveland hit Joe Burrow 18 times.",
+      "url": "/nfl/pages/bengals-at-browns-recap-w13.html",
+      "because": null
+    },
+    {
+      "id": "recap-was-ten-w13",
+      "type": "recap",
+      "date": "Dec. 6",
+      "teams": [
+        "WAS",
+        "TEN"
+      ],
+      "teams_full": [
+        "Washington Commanders",
+        "Tennessee Titans"
+      ],
+      "title": "Titans 27, Commanders 20: Ward and Tate Stun a Washington Team That Lost Daniels Early",
+      "desc": "Carnell Tate scored on the first snap and finished with 187 yards as Tennessee won for the second time all season.",
+      "url": "/nfl/pages/commanders-at-titans-recap-w13.html",
+      "because": null
+    },
+    {
+      "id": "recap-gb-no-w13",
+      "type": "recap",
+      "date": "Dec. 6",
+      "teams": [
+        "GB",
+        "NO"
+      ],
+      "teams_full": [
+        "Green Bay Packers",
+        "New Orleans Saints"
+      ],
+      "title": "Packers 33, Saints 20: Watson and Golden Go Deep as the Packers Stop the Slide",
+      "desc": "Green Bay overcame 246 Saints rushing yards with long throws from Jordan Love and three takeaways.",
+      "url": "/nfl/pages/packers-at-saints-recap-w13.html",
+      "because": null
+    },
+    {
+      "id": "recap-sf-nyg-w13",
+      "type": "recap",
+      "date": "Dec. 6",
+      "teams": [
+        "SF",
+        "NYG"
+      ],
+      "teams_full": [
+        "San Francisco 49ers",
+        "New York Giants"
+      ],
+      "title": "49ers 33, Giants 23: Purdy Returns With Four Touchdowns to Hold Off the Giants",
+      "desc": "San Francisco answered every New York push and pulled away late behind Brock Purdy, Keenan Allen, and George Kittle.",
+      "url": "/nfl/pages/49ers-at-giants-recap-w13.html",
+      "because": null
+    },
+    {
+      "id": "recap-lac-tb-w13",
+      "type": "recap",
+      "date": "Dec. 6",
+      "teams": [
+        "LAC",
+        "TB"
+      ],
+      "teams_full": [
+        "Los Angeles Chargers",
+        "Tampa Bay Buccaneers"
+      ],
+      "title": "Buccaneers 20, Chargers 12: Mayfield Steadies the Bucs and the Chargers Fire McDaniel",
+      "desc": "Tampa Bay turned two Justin Herbert interceptions into 10 points and held Los Angeles to four field goals.",
+      "url": "/nfl/pages/chargers-at-buccaneers-recap-w13.html",
+      "because": null
+    },
+    {
+      "id": "recap-det-atl-w13",
+      "type": "recap",
+      "date": "Dec. 6",
+      "teams": [
+        "DET",
+        "ATL"
+      ],
+      "teams_full": [
+        "Detroit Lions",
+        "Atlanta Falcons"
+      ],
+      "title": "Lions 20, Falcons 12: Lions' Defense Smothers Falcons but Sewell Goes Down",
+      "desc": "Detroit held Atlanta to 29 rushing yards and intercepted Andy Dalton twice on a day when its own offense sputtered.",
+      "url": "/nfl/pages/lions-at-falcons-recap-w13.html",
+      "because": null
+    },
     {
       "id": "lions-at-falcons-w13",
       "type": "preview",
