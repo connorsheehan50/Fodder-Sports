@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-08T18:00:00Z",
+  "updated": "2026-12-08T21:38:25Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-dal-sea-w13",
+      "type": "recap",
+      "date": "Dec. 7",
+      "teams": [
+        "DAL",
+        "SEA"
+      ],
+      "teams_full": [
+        "Dallas Cowboys",
+        "Seattle Seahawks"
+      ],
+      "title": "Seahawks 36, Cowboys 10: Seattle's Run Game Buries Dallas",
+      "desc": "Seattle ran for 208 yards and four first-half touchdowns, then took the ball away three times and kept Dallas off the board after the first quarter.",
+      "url": "/nfl/pages/cowboys-at-seahawks-recap-w13.html",
+      "because": null
+    },
     {
       "id": "rankings-w14",
       "type": "rankings",
