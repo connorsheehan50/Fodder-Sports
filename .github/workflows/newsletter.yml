@@ -1,0 +1,51 @@
+# Test-mode newsletter: after the feed data is rebuilt, email ONE test recipient (the
+# NEWSLETTER_TEST_TO secret) if their teams have new stories. Not connected to any subscriber list.
+# Secrets needed: RESEND_API_KEY, NEWSLETTER_TEST_TO.
+name: Newsletter (test mode)
+
+on:
+  workflow_run:
+    workflows: ['Feed extras']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Build only, send nothing'
+        type: boolean
+        default: false
+
+concurrency:
+  group: newsletter
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  send:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Send
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          NEWSLETTER_TEST_TO: ${{ secrets.NEWSLETTER_TEST_TO }}
+          DRY: ${{ github.event.inputs.dry_run }}
+        run: |
+          if [ "$DRY" = "true" ]; then python3 scripts/send_newsletter.py --dry-run; else python3 scripts/send_newsletter.py; fi
+      - name: Save the send time
+        run: |
+          if git status --porcelain data/newsletter-state.json | grep -q .; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/newsletter-state.json
+            git commit -m "Newsletter test: record last send"
+            for i in 1 2 3; do
+              git pull --rebase -q origin main && git push -q origin HEAD:main && break
+              sleep 5
+            done
+          fi
