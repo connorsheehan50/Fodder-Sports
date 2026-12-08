@@ -1,7 +1,9 @@
-# Test-mode newsletter: after the feed data is rebuilt, email ONE test recipient (the
-# NEWSLETTER_TEST_TO secret) if their teams have new stories. Not connected to any subscriber list.
-# Secrets needed: RESEND_API_KEY, NEWSLETTER_TEST_TO.
-name: Newsletter (test mode)
+# After the feed data is rebuilt, email readers whose teams have new stories. See scripts/send_newsletter.py.
+# Test mode (default): one recipient, the NEWSLETTER_TEST_TO secret.
+# Live mode: only when the repository variable NEWSLETTER_LIVE is 'true'. NEWSLETTER_ONLY (variable) limits live
+# sends to a comma-separated list of emails for a staged rollout; leave it empty to send to everyone subscribed.
+# Secrets: RESEND_API_KEY, NEWSLETTER_TEST_TO, NEWSLETTER_SECRET.
+name: Newsletter
 
 on:
   workflow_run:
@@ -34,6 +36,9 @@ jobs:
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           NEWSLETTER_TEST_TO: ${{ secrets.NEWSLETTER_TEST_TO }}
+          NEWSLETTER_SECRET: ${{ secrets.NEWSLETTER_SECRET }}
+          NEWSLETTER_LIVE: ${{ vars.NEWSLETTER_LIVE }}
+          NEWSLETTER_ONLY: ${{ vars.NEWSLETTER_ONLY }}
           DRY: ${{ github.event.inputs.dry_run }}
         run: |
           if [ "$DRY" = "true" ]; then python3 scripts/send_newsletter.py --dry-run; else python3 scripts/send_newsletter.py; fi

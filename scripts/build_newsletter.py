@@ -174,7 +174,7 @@ def small_row(item, ranks, img, label=None, color=None):
         '</td></tr></table></td></tr>')
 
 
-def build(follow, since, inline=None, now=None):
+def build(follow, since, inline=None, now=None, unsub_url=None, address=None):
     colors, img = team_colors(), Images(inline)
     since_t = datetime.datetime.fromisoformat(since.replace('Z', '+00:00'))
     mine, major, sports_used, names = [], [], [], []
@@ -257,9 +257,9 @@ def build(follow, since, inline=None, now=None):
         + yours + also +
         '<tr><td style="padding:22px 0 0;border-top:1px solid #E0DDD5;font-family:' + FONT + ';font-size:12px;line-height:1.6;color:#6B6F76">'
         'You get this email because you follow the ' + esc(following) + ' on Fodder Sports. '
-        '<a href="' + SITE + '/account" style="color:#C2410C">Change your teams</a> &middot; <a href="' + SITE + '/account?unsubscribe=1" style="color:#C2410C">Unsubscribe</a><br>'
+        '<a href="' + SITE + '/account" style="color:#C2410C">Change your teams</a> &middot; <a href="' + esc(unsub_url or SITE + '/account') + '" style="color:#C2410C">Unsubscribe</a><br>'
         'Written with AI from published coverage. <a href="' + SITE + '/how-it-works" style="color:#C2410C">How it works</a><br>'
-        'Fodder Sports &middot; [mailing address required before launch]'
+        'Fodder Sports &middot; ' + esc(address or '[mailing address required before launch]') +
         '</td></tr></table></td></tr></table></body></html>')
     return subject, body
 
