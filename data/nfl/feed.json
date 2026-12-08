@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-07T21:47:27Z",
+  "updated": "2026-12-08T18:00:00Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "rankings-w14",
+      "type": "rankings",
+      "date": "Dec. 8",
+      "teams": [],
+      "teams_full": [],
+      "title": "Week 14 Power Rankings: Bears Pass Bills for No. 2, Vikings Surge",
+      "desc": "The 49ers are the unanimous No. 1, and the Bears move past the Bills to No. 2. The Jaguars and Bengals each fall four spots after lopsided losses.",
+      "url": "/nfl/power-rankings.html",
+      "because": null
+    },
     {
       "id": "recap-jax-chi-w13",
       "type": "recap",
@@ -487,7 +498,7 @@
       "teams_full": [],
       "title": "Week 13 Power Rankings: Bills Dethrone Chiefs on Thanksgiving, Bears Rise to No. 3",
       "desc": "San Francisco stays at the top after Mac Jones fills in for Brock Purdy. Buffalo climbs to No. 2 after beating Kansas City. Chicago surges to No. 3 after a Thanksgiving win over Detroit.",
-      "url": "/nfl/power-rankings.html",
+      "url": "/nfl/power-rankings-w13.html",
       "because": null
     },
     {
