@@ -194,6 +194,12 @@ def build(follow, since, inline=None, now=None):
                 continue
             i = dict(i, sport=sport, extras=e)
             fresh.append(i)
+        # a preview is stale once the game's recap is out; skip it
+        def gk(i):
+            m = re.search(r'-w(\d+)', i.get('id', ''))
+            return (frozenset(t.upper() for t in (i.get('teams') or [])), m.group(1) if m else None)
+        played = {gk(i) for i in fresh if i.get('type') == 'recap'}
+        fresh = [i for i in fresh if not (i.get('type') == 'preview' and gk(i) in played)]
         def ranks_for(item):
             m = re.search(r'-w(\d+)', item.get('id', ''))
             wk = (hist.get('weeks') or {}).get(m.group(1)) if m else None
