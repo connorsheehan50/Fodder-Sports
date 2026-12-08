@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-dal-sea-w13": {
+      "tone": [
+        {
+          "team": "SEA",
+          "short": "Seahawks",
+          "color": "#467d19",
+          "home": {
+            "city": "Seattle",
+            "s": 0.7,
+            "n": 37
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": 0.25,
+            "n": 82
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.55,
+            "n": 256
+          }
+        },
+        {
+          "team": "DAL",
+          "short": "Cowboys",
+          "color": "#003594",
+          "home": {
+            "city": "Dallas",
+            "s": -0.95,
+            "n": 82
+          },
+          "opp": {
+            "city": "Seattle",
+            "s": -0.75,
+            "n": 37
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.7,
+            "n": 256
+          }
+        }
+      ],
+      "published": "2026-12-08T21:38:46Z"
+    },
     "rankings-w14": {
       "published": "2026-12-08T17:45:51Z"
     },
