@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "vikings-at-patriots-w14",
+      "type": "preview",
+      "date": "Thu, Dec. 10 · 8:15 PM ET",
+      "teams": [
+        "MIN",
+        "NE"
+      ],
+      "teams_full": [
+        "Minnesota Vikings",
+        "New England Patriots"
+      ],
+      "title": "#5 Minnesota at #16 New England",
+      "desc": "Tommy DeVito draws Brian Flores's blitz on a short week as the Vikings play without Andrew Van Ginkel",
+      "url": "/nfl/pages/vikings-at-patriots-w14.html",
+      "because": null
+    },
+    {
       "id": "recap-dal-sea-w13",
       "type": "recap",
       "date": "Dec. 7",
