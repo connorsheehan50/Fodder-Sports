@@ -1,4 +1,50 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
-  "items": {}
+  "items": {
+    "preview-sa-bos-20261211": {
+      "tone": [
+        {
+          "team": "SA",
+          "short": "Spurs",
+          "color": "#111111",
+          "home": {
+            "city": "San Antonio",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Boston",
+            "s": null,
+            "n": 2
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.5,
+            "n": 13
+          }
+        },
+        {
+          "team": "BOS",
+          "short": "Celtics",
+          "color": "#007A33",
+          "home": {
+            "city": "Boston",
+            "s": 0.85,
+            "n": 2
+          },
+          "opp": {
+            "city": "San Antonio",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": 13
+          }
+        }
+      ],
+      "published": "2026-12-10T21:00:55Z"
+    }
+  }
 }
