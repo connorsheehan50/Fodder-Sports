@@ -1,4 +1,22 @@
 {
-  "updated": null,
-  "items": []
+  "updated": "2026-12-10T21:00:54Z",
+  "items": [
+    {
+      "id": "preview-sa-bos-20261211",
+      "type": "preview",
+      "date": "Dec. 11",
+      "teams": [
+        "SA",
+        "BOS"
+      ],
+      "teams_full": [
+        "San Antonio Spurs",
+        "Boston Celtics"
+      ],
+      "title": "Spurs vs. Celtics: The NBA Cup Final",
+      "desc": "The Spurs bring the NBA's best record and Victor Wembanyama in as 2.5-point favorites, while the Celtics have won four straight behind a healthy Jayson Tatum.",
+      "url": "/nba/pages/spurs-vs-celtics-20261211.html",
+      "because": null
+    }
+  ]
 }
