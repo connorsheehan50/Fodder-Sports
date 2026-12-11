@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-min-ne-w14": {
+      "tone": [
+        {
+          "team": "MIN",
+          "short": "Vikings",
+          "color": "#4F2683",
+          "home": {
+            "city": "Minnesota",
+            "s": 0.29,
+            "n": 12
+          },
+          "opp": {
+            "city": "New England",
+            "s": -0.02,
+            "n": 24
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.16,
+            "n": 117
+          }
+        },
+        {
+          "team": "NE",
+          "short": "Patriots",
+          "color": "#002244",
+          "home": {
+            "city": "New England",
+            "s": -0.19,
+            "n": 24
+          },
+          "opp": {
+            "city": "Minnesota",
+            "s": -0.08,
+            "n": 12
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.22,
+            "n": 117
+          }
+        }
+      ],
+      "published": "2026-12-11T21:45:07Z"
+    },
     "colts-at-eagles-w14": {
       "tone": [
         {
