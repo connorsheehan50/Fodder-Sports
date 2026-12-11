@@ -4,6 +4,40 @@
   "season": 2026,
   "items": [
     {
+      "id": "bears-at-dolphins-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 1 PM ET",
+      "teams": [
+        "CHI",
+        "MIA"
+      ],
+      "teams_full": [
+        "Chicago Bears",
+        "Miami Dolphins"
+      ],
+      "title": "#2 Chicago at #31 Miami",
+      "desc": "Chicago's seven-game winning streak meets a 1-11 Miami team that may get its quarterback back, in the largest Bears spread since 1987",
+      "url": "/nfl/pages/bears-at-dolphins-w14.html",
+      "because": null
+    },
+    {
+      "id": "broncos-at-jets-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 1 PM ET",
+      "teams": [
+        "DEN",
+        "NYJ"
+      ],
+      "teams_full": [
+        "Denver Broncos",
+        "New York Jets"
+      ],
+      "title": "#7 Denver at #23 Jets",
+      "desc": "Denver's AFC West lead meets a Jets team coming off its bye with two straight road wins and a rookie pass rusher on a tear",
+      "url": "/nfl/pages/broncos-at-jets-w14.html",
+      "because": null
+    },
+    {
       "id": "recap-min-ne-w14",
       "type": "recap",
       "date": "Dec. 10",
