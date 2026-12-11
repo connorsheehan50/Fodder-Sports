@@ -1,6 +1,96 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "falcons-at-browns-w14": {
+      "tone": [
+        {
+          "team": "ATL",
+          "short": "Falcons",
+          "color": "#A71930",
+          "home": {
+            "city": "Atlanta",
+            "s": -0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Cleveland",
+            "s": 0.0,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "CLE",
+          "short": "Browns",
+          "color": "#d23000",
+          "home": {
+            "city": "Cleveland",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Atlanta",
+            "s": 0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-11T21:50:20Z"
+    },
+    "titans-at-lions-w14": {
+      "tone": [
+        {
+          "team": "TEN",
+          "short": "Titans",
+          "color": "#0C2340",
+          "home": {
+            "city": "Tennessee",
+            "s": 0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Detroit",
+            "s": -0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        },
+        {
+          "team": "DET",
+          "short": "Lions",
+          "color": "#0076B6",
+          "home": {
+            "city": "Detroit",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Tennessee",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.1,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-11T21:50:20Z"
+    },
     "bears-at-dolphins-w14": {
       "tone": [
         {
