@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-08T21:38:25Z",
+  "updated": "2026-12-11T21:45:03Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-min-ne-w14",
+      "type": "recap",
+      "date": "Dec. 10",
+      "teams": [
+        "MIN",
+        "NE"
+      ],
+      "teams_full": [
+        "Minnesota Vikings",
+        "New England Patriots"
+      ],
+      "title": "Vikings 10, Patriots 9: Vikings Survive Three Turnovers as Patriots Stall",
+      "desc": "Brian Flores's blitz-heavy defense held New England without a touchdown, and a Byron Murphy tip became a Jacob Thomas interception in the final minute.",
+      "url": "/nfl/pages/vikings-at-patriots-recap-w14.html",
+      "because": null
+    },
     {
       "id": "colts-at-eagles-w14",
       "type": "preview",
