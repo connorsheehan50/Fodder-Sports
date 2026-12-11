@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:00:54Z",
+  "updated": "2026-12-11T09:20:24Z",
   "items": [
     {
       "id": "preview-sa-bos-20261211",
@@ -16,6 +16,227 @@
       "title": "Spurs vs. Celtics: The NBA Cup Final",
       "desc": "The Spurs bring the NBA's best record to the final with Victor Wembanyama and Dylan Harper both questionable, while the Celtics arrive on a four-game win streak behind a red-hot Jayson Tatum.",
       "url": "/nba/pages/spurs-vs-celtics-20261211.html",
+      "because": null
+    },
+    {
+      "id": "preview-chi-orl-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "CHI",
+        "ORL"
+      ],
+      "teams_full": [
+        "Chicago Bulls",
+        "Orlando Magic"
+      ],
+      "title": "Bulls at Magic",
+      "desc": "The Bulls get Norman Powell and likely Josh Giddey back as they try to stop a two-game slide, while the Magic bring a four-game road winning streak home and try to fix a 1-6 record at the Kia Center.",
+      "url": "/nba/pages/bulls-at-magic-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-cle-mia-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "CLE",
+        "MIA"
+      ],
+      "teams_full": [
+        "Cleveland Cavaliers",
+        "Miami Heat"
+      ],
+      "title": "Cavaliers at Heat",
+      "desc": "The Heat look to bounce back from a blowout loss in Indiana and finish a season sweep of Cleveland, while the Cavaliers get Evan Mobley back and try to stop a slide of five losses in six games.",
+      "url": "/nba/pages/cavaliers-at-heat-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-utah-lal-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "UTAH",
+        "LAL"
+      ],
+      "teams_full": [
+        "Utah Jazz",
+        "Los Angeles Lakers"
+      ],
+      "title": "Jazz at Lakers",
+      "desc": "The Lakers try to stretch their win streak to three without Luka Doncic, while the Jazz bring Lauri Markkanen back and chase a split of the season series.",
+      "url": "/nba/pages/jazz-at-lakers-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-ny-cha-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "NY",
+        "CHA"
+      ],
+      "teams_full": [
+        "New York Knicks",
+        "Charlotte Hornets"
+      ],
+      "title": "Knicks at Hornets",
+      "desc": "The defending champion Knicks bring a five-game losing streak and no OG Anunoby to Charlotte, where the 5-16 Hornets try to score enough to beat a team they should, on paper, be overmatched by.",
+      "url": "/nba/pages/knicks-at-hornets-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-den-gs-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "DEN",
+        "GS"
+      ],
+      "teams_full": [
+        "Denver Nuggets",
+        "Golden State Warriors"
+      ],
+      "title": "Nuggets at Warriors",
+      "desc": "The Nuggets open a three-game road trip trying to quiet growing questions about their coach and supporting cast, while the Warriors bring Stephen Curry home after his 47-point return and chase back-to-back wins for the first time since November.",
+      "url": "/nba/pages/nuggets-at-warriors-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-ind-wsh-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "IND",
+        "WSH"
+      ],
+      "teams_full": [
+        "Indiana Pacers",
+        "Washington Wizards"
+      ],
+      "title": "Pacers at Wizards",
+      "desc": "The Pacers bring a three-game winning streak and a healthy Tyrese Haliburton to Washington, while the Wizards try to build on their upset of the Knicks and climb past Indiana into the final play-in spot.",
+      "url": "/nba/pages/pacers-at-wizards-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-no-bkn-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "NO",
+        "BKN"
+      ],
+      "teams_full": [
+        "New Orleans Pelicans",
+        "Brooklyn Nets"
+      ],
+      "title": "Pelicans at Nets",
+      "desc": "The Nets go for their first three-game winning streak of the season and a step toward the play-in, while the Pelicans try to stop a two-game skid with trade talk swirling around nearly every veteran but Zion Williamson.",
+      "url": "/nba/pages/pelicans-at-nets-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-det-phi-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "DET",
+        "PHI"
+      ],
+      "teams_full": [
+        "Detroit Pistons",
+        "Philadelphia 76ers"
+      ],
+      "title": "Pistons at 76ers",
+      "desc": "A depleted Pistons team without Cade Cunningham, Jalen Duren, and three other regulars tests its elite defense at Philadelphia, while the East-leading 76ers try to shake off their Cup exit and win the rubber match of the season series without Jaylen Brown.",
+      "url": "/nba/pages/pistons-at-76ers-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-tor-mil-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "TOR",
+        "MIL"
+      ],
+      "teams_full": [
+        "Toronto Raptors",
+        "Milwaukee Bucks"
+      ],
+      "title": "Raptors at Bucks",
+      "desc": "The Raptors ride Scottie Barnes and a returning RJ Barrett into Milwaukee chasing a rare winning streak, while the 5-19 Bucks try to protect a home floor where they have won four of their five games.",
+      "url": "/nba/pages/raptors-at-bucks-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-hou-lac-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "HOU",
+        "LAC"
+      ],
+      "teams_full": [
+        "Houston Rockets",
+        "LA Clippers"
+      ],
+      "title": "Rockets at Clippers",
+      "desc": "The 18-5 Rockets open a road trip riding a six-game winning streak and the league's top offense, while the 5-17 Clippers try to snap a 1-5 slide as the trade deadline market for their veterans heats up.",
+      "url": "/nba/pages/rockets-at-clippers-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-okc-phx-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "OKC",
+        "PHX"
+      ],
+      "teams_full": [
+        "Oklahoma City Thunder",
+        "Phoenix Suns"
+      ],
+      "title": "Thunder at Suns",
+      "desc": "The Thunder try to climb back to .500 after falling below it for the first time since 2022-23, while the Suns are expected to debut new point guard Dejounte Murray in Phoenix.",
+      "url": "/nba/pages/thunder-at-suns-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-min-sac-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "MIN",
+        "SAC"
+      ],
+      "teams_full": [
+        "Minnesota Timberwolves",
+        "Sacramento Kings"
+      ],
+      "title": "Timberwolves at Kings",
+      "desc": "The Timberwolves chase a fifth straight win without Anthony Edwards and LaMelo Ball, while the Kings play their first home game under interim coach Mike Woodson in search of a spark.",
+      "url": "/nba/pages/timberwolves-at-kings-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-por-dal-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "POR",
+        "DAL"
+      ],
+      "teams_full": [
+        "Portland Trail Blazers",
+        "Dallas Mavericks"
+      ],
+      "title": "Trail Blazers at Mavericks",
+      "desc": "The Trail Blazers try to hold their spot near the top of the West without Damian Lillard and Jrue Holiday, while the Mavericks lean on Cooper Flagg to snap a three-game losing streak at home.",
+      "url": "/nba/pages/trail-blazers-at-mavericks-20261210.html",
       "because": null
     }
   ]

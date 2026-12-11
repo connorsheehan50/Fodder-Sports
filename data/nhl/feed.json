@@ -1,4 +1,311 @@
 {
-  "updated": null,
-  "items": []
+  "updated": "2026-12-11T09:20:24Z",
+  "items": [
+    {
+      "id": "preview-chi-wpg-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "CHI",
+        "WPG"
+      ],
+      "teams_full": [
+        "Chicago Blackhawks",
+        "Winnipeg Jets"
+      ],
+      "title": "Blackhawks at Jets",
+      "desc": "The Blackhawks try to stop a four-game slide in their final meeting with Winnipeg, while the Jets look to build on the win that snapped their own five-game skid.",
+      "url": "/nhl/pages/blackhawks-at-jets-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-stl-utah-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "STL",
+        "UTA"
+      ],
+      "teams_full": [
+        "St. Louis Blues",
+        "Utah Mammoth"
+      ],
+      "title": "Blues at Mammoth",
+      "desc": "The red-hot Blues bring Joel Hofer and a three-game winning streak into a wild-card showdown with a Mammoth team that gets Nick Schmaltz and John Marino back but still needs answers in goal.",
+      "url": "/nhl/pages/blues-at-mammoth-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-bos-tb-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "BOS",
+        "TB"
+      ],
+      "teams_full": [
+        "Boston Bruins",
+        "Tampa Bay Lightning"
+      ],
+      "title": "Bruins at Lightning",
+      "desc": "The Bruins try to steady themselves without David Pastrnak after a 7-3 loss in Sunrise, while the Lightning look to end a scoring drought with Nikita Kucherov, Anthony Cirelli, and Brandon Hagel still sidelined.",
+      "url": "/nhl/pages/bruins-at-lightning-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-wsh-sea-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "WSH",
+        "SEA"
+      ],
+      "teams_full": [
+        "Washington Capitals",
+        "Seattle Kraken"
+      ],
+      "title": "Capitals at Kraken",
+      "desc": "The Washington Capitals ride rookie Cole Hutson and a revamped power play into Seattle on Alex Ovechkin's final visit, while the Seattle Kraken try to protect third place in the Pacific after blowing a three-goal lead in San Jose.",
+      "url": "/nhl/pages/capitals-at-kraken-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-ana-mtl-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "ANA",
+        "MTL"
+      ],
+      "teams_full": [
+        "Anaheim Ducks",
+        "Montreal Canadiens"
+      ],
+      "title": "Ducks at Canadiens",
+      "desc": "The Ducks try to snap a six-game road losing streak and climb back into the Pacific playoff race, while the Canadiens close a rough homestand needing a win to hold the East's second wild-card spot.",
+      "url": "/nhl/pages/ducks-at-canadiens-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-cgy-phi-20261211",
+      "type": "preview",
+      "date": "Dec. 11",
+      "teams": [
+        "CGY",
+        "PHI"
+      ],
+      "teams_full": [
+        "Calgary Flames",
+        "Philadelphia Flyers"
+      ],
+      "title": "Flames at Flyers",
+      "desc": "The Flames bring a two-game winning streak into the second night of a back-to-back, while the Flyers open a four-game homestand trying to snap a five-game skid of one-goal losses without top goalie Dan Vladar.",
+      "url": "/nhl/pages/flames-at-flyers-20261211.html",
+      "because": null
+    },
+    {
+      "id": "preview-cgy-nyi-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "CGY",
+        "NYI"
+      ],
+      "teams_full": [
+        "Calgary Flames",
+        "New York Islanders"
+      ],
+      "title": "Flames at Islanders",
+      "desc": "The Calgary Flames open a six-game road trip chasing their first back-to-back wins since October, while the goal-starved New York Islanders try to protect a Metropolitan Division playoff spot in their last home game until Dec. 20.",
+      "url": "/nhl/pages/flames-at-islanders-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-vgk-ott-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "VGK",
+        "OTT"
+      ],
+      "teams_full": [
+        "Vegas Golden Knights",
+        "Ottawa Senators"
+      ],
+      "title": "Golden Knights at Senators",
+      "desc": "The Golden Knights chase a fourth straight win behind the league's busiest penalty kill, while the Atlantic-leading Senators look to split the season series and prove they belong with the West's elite.",
+      "url": "/nhl/pages/golden-knights-at-senators-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-nyi-car-20261211",
+      "type": "preview",
+      "date": "Dec. 11",
+      "teams": [
+        "NYI",
+        "CAR"
+      ],
+      "teams_full": [
+        "New York Islanders",
+        "Carolina Hurricanes"
+      ],
+      "title": "Islanders at Hurricanes",
+      "desc": "The slumping Islanders, on the second night of a back-to-back and without a win in three games, open a four-game road gauntlet against the league-leading Hurricanes, who are fresh off a 6-0 rout of the Rangers and chasing the Devils for first in the Metro.",
+      "url": "/nhl/pages/islanders-at-hurricanes-20261211.html",
+      "because": null
+    },
+    {
+      "id": "preview-la-sj-20261211",
+      "type": "preview",
+      "date": "Dec. 11",
+      "teams": [
+        "LA",
+        "SJ"
+      ],
+      "teams_full": [
+        "Los Angeles Kings",
+        "San Jose Sharks"
+      ],
+      "title": "Kings at Sharks",
+      "desc": "The red-hot Kings, winners of six of their last seven, look to sweep a home-and-home after a 6-3 win Wednesday, while the Sharks need to stop digging early holes and answer a chippy finish to stay in the Pacific's third-place race.",
+      "url": "/nhl/pages/kings-at-sharks-20261211.html",
+      "because": null
+    },
+    {
+      "id": "recap-tor-dal-20261209",
+      "type": "recap",
+      "date": "Dec. 9",
+      "teams": [
+        "TOR",
+        "DAL"
+      ],
+      "teams_full": [
+        "Toronto Maple Leafs",
+        "Dallas Stars"
+      ],
+      "title": "Stars 3, Maple Leafs 0: Oettinger Posts NHL-Best Sixth Shutout",
+      "desc": "Jake Oettinger stopped all 30 shots as the Stars won for the fourth time in five games, while the Maple Leafs stretched their winless run to three and watched Sergei Bobrovsky's losing streak reach nine starts.",
+      "url": "/nhl/pages/maple-leafs-at-stars-recap-20261209.html",
+      "because": null
+    },
+    {
+      "id": "preview-edm-buf-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "EDM",
+        "BUF"
+      ],
+      "teams_full": [
+        "Edmonton Oilers",
+        "Buffalo Sabres"
+      ],
+      "title": "Oilers at Sabres",
+      "desc": "The Oilers carry a five-game winning streak and a West-leading record into a building where they have won once in six visits, while the Sabres try to turn a .500 start into a playoff push without top defenseman Mattias Samuelsson.",
+      "url": "/nhl/pages/oilers-at-sabres-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-pit-fla-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "PIT",
+        "FLA"
+      ],
+      "teams_full": [
+        "Pittsburgh Penguins",
+        "Florida Panthers"
+      ],
+      "title": "Penguins at Panthers",
+      "desc": "The Penguins bring a five-wins-in-seven surge driven by their young players to Sunrise, while the Panthers, healthy and riding Brady Tkachuk's latest hat trick, try to avenge an October shutout loss.",
+      "url": "/nhl/pages/penguins-at-panthers-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-nsh-van-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "NSH",
+        "VAN"
+      ],
+      "teams_full": [
+        "Nashville Predators",
+        "Vancouver Canucks"
+      ],
+      "title": "Predators at Canucks",
+      "desc": "The Nashville Predators try to stop a three-game slide and hold their wild-card footing, while the injury-riddled Vancouver Canucks try to end an eight-game winless run at home.",
+      "url": "/nhl/pages/predators-at-canucks-20261210.html",
+      "because": null
+    },
+    {
+      "id": "preview-nyr-det-20261211",
+      "type": "preview",
+      "date": "Dec. 11",
+      "teams": [
+        "NYR",
+        "DET"
+      ],
+      "teams_full": [
+        "New York Rangers",
+        "Detroit Red Wings"
+      ],
+      "title": "Rangers at Red Wings",
+      "desc": "The injury-ravaged Rangers try to stop the bleeding after being outscored 15-2 in two nights, while the last-place Red Wings come home on a five-game skid and searching for the defense that once carried them.",
+      "url": "/nhl/pages/rangers-at-red-wings-20261211.html",
+      "because": null
+    },
+    {
+      "id": "recap-det-nj-20261209",
+      "type": "recap",
+      "date": "Dec. 9",
+      "teams": [
+        "DET",
+        "NJ"
+      ],
+      "teams_full": [
+        "Detroit Red Wings",
+        "New Jersey Devils"
+      ],
+      "title": "Devils 7, Red Wings 1: Hischier Hat Trick Pushes New Jersey to Nine Straight",
+      "desc": "The Devils stretched their winning streak to nine games behind Nico Hischier's hat trick, while the Red Wings lost their fifth straight and spoiled Simon Edvinsson's season debut.",
+      "url": "/nhl/pages/red-wings-at-devils-recap-20261209.html",
+      "because": null
+    },
+    {
+      "id": "recap-sj-la-20261209",
+      "type": "recap",
+      "date": "Dec. 9",
+      "teams": [
+        "SJ",
+        "LA"
+      ],
+      "teams_full": [
+        "San Jose Sharks",
+        "Los Angeles Kings"
+      ],
+      "title": "Kings 6, Sharks 3: Byfield and Laferriere Bury San Jose Early",
+      "desc": "The Kings scored four times in the first period to win for the eighth time in 10 games, while the Sharks fell behind early again and dropped further back in the Pacific race.",
+      "url": "/nhl/pages/sharks-at-kings-recap-20261209.html",
+      "because": null
+    },
+    {
+      "id": "preview-min-cbj-20261210",
+      "type": "preview",
+      "date": "Dec. 10",
+      "teams": [
+        "MIN",
+        "CBJ"
+      ],
+      "teams_full": [
+        "Minnesota Wild",
+        "Columbus Blue Jackets"
+      ],
+      "title": "Wild at Blue Jackets",
+      "desc": "The Central-leading Minnesota Wild try to shake off a 5-1 thumping in Edmonton, while the Columbus Blue Jackets bring a four-game winning streak home and try to snap a five-game losing skid at Nationwide Arena.",
+      "url": "/nhl/pages/wild-at-blue-jackets-20261210.html",
+      "because": null
+    }
+  ]
 }
