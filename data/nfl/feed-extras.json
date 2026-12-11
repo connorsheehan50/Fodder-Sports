@@ -1,6 +1,96 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "bears-at-dolphins-w14": {
+      "tone": [
+        {
+          "team": "CHI",
+          "short": "Bears",
+          "color": "#C83803",
+          "home": {
+            "city": "Chicago",
+            "s": 0.5,
+            "n": null
+          },
+          "opp": {
+            "city": "Miami",
+            "s": 0.5,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.4,
+            "n": null
+          }
+        },
+        {
+          "team": "MIA",
+          "short": "Dolphins",
+          "color": "#008088",
+          "home": {
+            "city": "Miami",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Chicago",
+            "s": -0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-11T21:48:02Z"
+    },
+    "broncos-at-jets-w14": {
+      "tone": [
+        {
+          "team": "DEN",
+          "short": "Broncos",
+          "color": "#cf3704",
+          "home": {
+            "city": "Denver",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Jets",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.1,
+            "n": null
+          }
+        },
+        {
+          "team": "NYJ",
+          "short": "Jets",
+          "color": "#125740",
+          "home": {
+            "city": "Jets",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Denver",
+            "s": 0.0,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.0,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-11T21:48:02Z"
+    },
     "recap-min-ne-w14": {
       "tone": [
         {
