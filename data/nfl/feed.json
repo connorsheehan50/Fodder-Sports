@@ -4,6 +4,40 @@
   "season": 2026,
   "items": [
     {
+      "id": "falcons-at-browns-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 1 PM ET",
+      "teams": [
+        "ATL",
+        "CLE"
+      ],
+      "teams_full": [
+        "Atlanta Falcons",
+        "Cleveland Browns"
+      ],
+      "title": "#27 Atlanta at #15 Cleveland",
+      "desc": "Kevin Stefanski returns to Cleveland with a 3-9 Falcons team, Andy Dalton at quarterback, and a Browns defense that has been stopping the run",
+      "url": "/nfl/pages/falcons-at-browns-w14.html",
+      "because": null
+    },
+    {
+      "id": "titans-at-lions-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 1 PM ET",
+      "teams": [
+        "TEN",
+        "DET"
+      ],
+      "teams_full": [
+        "Tennessee Titans",
+        "Detroit Lions"
+      ],
+      "title": "#29 Tennessee at #6 Detroit",
+      "desc": "Detroit, short-handed without Penei Sewell and possibly Jahmyr Gibbs, hosts a 2-10 Titans team whose rookie receiver and second-year quarterback have been on a tear",
+      "url": "/nfl/pages/titans-at-lions-w14.html",
+      "because": null
+    },
+    {
       "id": "bears-at-dolphins-w14",
       "type": "preview",
       "date": "Sun, Dec. 13 · 1 PM ET",
