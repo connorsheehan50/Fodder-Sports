@@ -4,6 +4,74 @@
   "season": 2026,
   "items": [
     {
+      "id": "colts-at-eagles-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 1 PM ET",
+      "teams": [
+        "IND",
+        "PHI"
+      ],
+      "teams_full": [
+        "Indianapolis Colts",
+        "Philadelphia Eagles"
+      ],
+      "title": "#30 Indianapolis at #24 Philadelphia",
+      "desc": "Anthony Richardson and Joe Milton, two strong-armed quarterbacks, meet in a matchup of losing teams with coaches facing questions",
+      "url": "/nfl/pages/colts-at-eagles-w14.html",
+      "because": null
+    },
+    {
+      "id": "texans-at-commanders-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 1 PM ET",
+      "teams": [
+        "HOU",
+        "WAS"
+      ],
+      "teams_full": [
+        "Houston Texans",
+        "Washington Commanders"
+      ],
+      "title": "#18 Houston at #20 Washington",
+      "desc": "Two seasons on life support meet in Landover as the Texans try to survive a run of injuries and Washington looks for answers on offense",
+      "url": "/nfl/pages/texans-at-commanders-w14.html",
+      "because": null
+    },
+    {
+      "id": "saints-at-panthers-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 1 PM ET",
+      "teams": [
+        "NO",
+        "CAR"
+      ],
+      "teams_full": [
+        "New Orleans Saints",
+        "Carolina Panthers"
+      ],
+      "title": "#28 New Orleans at #17 Carolina",
+      "desc": "A desperate Saints team on its fourth straight loss, with Spencer Rattler at quarterback, visits a Panthers team trying to bounce back and protect a two-game NFC South lead",
+      "url": "/nfl/pages/saints-at-panthers-w14.html",
+      "because": null
+    },
+    {
+      "id": "buccaneers-at-ravens-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 1 PM ET",
+      "teams": [
+        "TB",
+        "BAL"
+      ],
+      "teams_full": [
+        "Tampa Bay Buccaneers",
+        "Baltimore Ravens"
+      ],
+      "title": "#21 Tampa Bay at #25 Baltimore",
+      "desc": "Two 4-8 teams meet in Baltimore, with the Bucs running the ball and chasing the NFC South while the Ravens try to end a seven-game skid",
+      "url": "/nfl/pages/buccaneers-at-ravens-w14.html",
+      "because": null
+    },
+    {
       "id": "vikings-at-patriots-w14",
       "type": "preview",
       "date": "Thu, Dec. 10 · 8:15 PM ET",
