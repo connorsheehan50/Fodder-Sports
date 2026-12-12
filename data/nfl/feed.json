@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "chargers-at-raiders-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 4:05 PM ET",
+      "teams": [
+        "LAC",
+        "LV"
+      ],
+      "teams_full": [
+        "Los Angeles Chargers",
+        "Las Vegas Raiders"
+      ],
+      "title": "#32 Chargers at #19 Las Vegas",
+      "desc": "A 1-11 Chargers team and its first-time play-caller visit a Raiders team that has to win out behind rookie quarterback Fernando Mendoza",
+      "url": "/nfl/pages/chargers-at-raiders-w14.html",
+      "because": null
+    },
+    {
       "id": "falcons-at-browns-w14",
       "type": "preview",
       "date": "Sun, Dec. 13 · 1 PM ET",
