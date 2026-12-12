@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "chiefs-at-bengals-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 1 PM ET",
+      "teams": [
+        "KC",
+        "CIN"
+      ],
+      "teams_full": [
+        "Kansas City Chiefs",
+        "Cincinnati Bengals"
+      ],
+      "title": "#4 Kansas City at #10 Cincinnati",
+      "desc": "Mahomes and Burrow meet again, with the league's stingiest defense facing its top passing offense",
+      "url": "/nfl/pages/chiefs-at-bengals-w14.html",
+      "because": null
+    },
+    {
       "id": "rams-at-49ers-w14",
       "type": "preview",
       "date": "Sun, Dec. 13 · 4:25 PM ET",
