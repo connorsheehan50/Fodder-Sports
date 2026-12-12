@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "rams-at-49ers-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 4:25 PM ET",
+      "teams": [
+        "LAR",
+        "SF"
+      ],
+      "teams_full": [
+        "Los Angeles Rams",
+        "San Francisco 49ers"
+      ],
+      "title": "#11 Rams at #1 San Francisco",
+      "desc": "49ers can clinch the NFC West against a Rams team that needs the win to stay alive",
+      "url": "/nfl/pages/rams-at-49ers-w14.html",
+      "because": null
+    },
+    {
       "id": "giants-at-seahawks-w14",
       "type": "preview",
       "date": "Sun, Dec. 13 · 4:25 PM ET",
