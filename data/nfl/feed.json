@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "giants-at-seahawks-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 4:25 PM ET",
+      "teams": [
+        "NYG",
+        "SEA"
+      ],
+      "teams_full": [
+        "New York Giants",
+        "Seattle Seahawks"
+      ],
+      "title": "#13 Giants at #9 Seattle",
+      "desc": "John Harbaugh brings the NFC East leaders to face his former assistant Mike Macdonald and the league's top-ranked defense, with Seattle a 9.5-point favorite",
+      "url": "/nfl/pages/giants-at-seahawks-w14.html",
+      "because": null
+    },
+    {
       "id": "chargers-at-raiders-w14",
       "type": "preview",
       "date": "Sun, Dec. 13 · 4:05 PM ET",
