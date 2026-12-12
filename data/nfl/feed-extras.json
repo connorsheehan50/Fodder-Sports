@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "steelers-at-jaguars-w14": {
+      "tone": [
+        {
+          "team": "PIT",
+          "short": "Steelers",
+          "color": "#996900",
+          "home": {
+            "city": "Pittsburgh",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Jacksonville",
+            "s": 0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": null
+          }
+        },
+        {
+          "team": "JAX",
+          "short": "Jaguars",
+          "color": "#006778",
+          "home": {
+            "city": "Jacksonville",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Pittsburgh",
+            "s": 0.5,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-12T21:46:28Z"
+    },
     "bills-at-packers-w14": {
       "tone": [
         {
