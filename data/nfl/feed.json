@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "steelers-at-jaguars-w14",
+      "type": "preview",
+      "date": "Mon, Dec. 14 · 8:15 PM ET",
+      "teams": [
+        "PIT",
+        "JAX"
+      ],
+      "teams_full": [
+        "Pittsburgh Steelers",
+        "Jacksonville Jaguars"
+      ],
+      "title": "#12 Pittsburgh at #8 Jacksonville",
+      "desc": "Two 8-4 division leaders meet on Monday night, with Mason Rudolph's Steelers facing a Jaguars team that needs to bounce back",
+      "url": "/nfl/pages/steelers-at-jaguars-w14.html",
+      "because": null
+    },
+    {
       "id": "bills-at-packers-w14",
       "type": "preview",
       "date": "Sun, Dec. 13 · 8:20 PM ET",
