@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "bills-at-packers-w14",
+      "type": "preview",
+      "date": "Sun, Dec. 13 · 8:20 PM ET",
+      "teams": [
+        "BUF",
+        "GB"
+      ],
+      "teams_full": [
+        "Buffalo Bills",
+        "Green Bay Packers"
+      ],
+      "title": "#3 Buffalo at #14 Green Bay",
+      "desc": "Buffalo's slumping offense meets Green Bay's big-play passing attack in a Sunday night test for both teams",
+      "url": "/nfl/pages/bills-at-packers-w14.html",
+      "because": null
+    },
+    {
       "id": "chiefs-at-bengals-w14",
       "type": "preview",
       "date": "Sun, Dec. 13 · 1 PM ET",
