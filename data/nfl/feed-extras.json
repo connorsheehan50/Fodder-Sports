@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "rams-at-49ers-w14": {
+      "tone": [
+        {
+          "team": "LAR",
+          "short": "Rams",
+          "color": "#003594",
+          "home": {
+            "city": "Rams",
+            "s": 0.0,
+            "n": null
+          },
+          "opp": {
+            "city": "San Francisco",
+            "s": 0.0,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        },
+        {
+          "team": "SF",
+          "short": "49ers",
+          "color": "#AA0000",
+          "home": {
+            "city": "San Francisco",
+            "s": 0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "Rams",
+            "s": 0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.4,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-12T21:42:27Z"
+    },
     "giants-at-seahawks-w14": {
       "tone": [
         {
