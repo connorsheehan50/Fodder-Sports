@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-14T21:56:31Z",
+  "updated": "2026-12-14T21:58:35Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-lac-lv-w14",
+      "type": "recap",
+      "date": "Dec. 13",
+      "teams": [
+        "LAC",
+        "LV"
+      ],
+      "teams_full": [
+        "Los Angeles Chargers",
+        "Las Vegas Raiders"
+      ],
+      "title": "Chargers 41, Raiders 18: Shane Day Debuts With a 41-Point Chargers Romp Over the Raiders",
+      "desc": "Justin Herbert threw three touchdown passes and ran for another in the first game after Los Angeles fired Mike McDaniel, and Las Vegas fell apart at home coming off its bye.",
+      "url": "/nfl/pages/chargers-at-raiders-recap-w14.html",
+      "because": null
+    },
     {
       "id": "recap-atl-cle-w14",
       "type": "recap",
