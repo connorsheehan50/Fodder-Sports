@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-14T21:58:35Z",
+  "updated": "2026-12-14T22:00:47Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-nyg-sea-w14",
+      "type": "recap",
+      "date": "Dec. 13",
+      "teams": [
+        "NYG",
+        "SEA"
+      ],
+      "teams_full": [
+        "New York Giants",
+        "Seattle Seahawks"
+      ],
+      "title": "Seahawks 38, Giants 10: Sam Darnold's Perfect Day and Special Teams Bury the Giants",
+      "desc": "Seattle's special teams set up three first-half scores, then Darnold and Jaxon Smith-Njigba scored 21 unanswered points in the second half.",
+      "url": "/nfl/pages/giants-at-seahawks-recap-w14.html",
+      "because": null
+    },
     {
       "id": "recap-lac-lv-w14",
       "type": "recap",
