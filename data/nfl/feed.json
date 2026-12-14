@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-14T21:54:27Z",
+  "updated": "2026-12-14T21:56:31Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-atl-cle-w14",
+      "type": "recap",
+      "date": "Dec. 13",
+      "teams": [
+        "ATL",
+        "CLE"
+      ],
+      "teams_full": [
+        "Atlanta Falcons",
+        "Cleveland Browns"
+      ],
+      "title": "Browns 27, Falcons 13: Shedeur Sanders Starts 16-for-16 as Browns Send Stefanski Home Beaten",
+      "desc": "Cleveland converted 10 of 16 third downs, ran for 175 yards, and led wire-to-wire against a Falcons team that was eliminated from the playoffs.",
+      "url": "/nfl/pages/falcons-at-browns-recap-w14.html",
+      "because": null
+    },
     {
       "id": "recap-ten-det-w14",
       "type": "recap",
