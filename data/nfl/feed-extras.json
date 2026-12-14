@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-hou-was-w14": {
+      "tone": [
+        {
+          "team": "WAS",
+          "short": "Commanders",
+          "color": "#5A1414",
+          "home": {
+            "city": "Washington",
+            "s": 0.05,
+            "n": 23
+          },
+          "opp": {
+            "city": "Houston",
+            "s": -0.23,
+            "n": 6
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.06,
+            "n": 102
+          }
+        },
+        {
+          "team": "HOU",
+          "short": "Texans",
+          "color": "#03202F",
+          "home": {
+            "city": "Houston",
+            "s": -0.58,
+            "n": 6
+          },
+          "opp": {
+            "city": "Washington",
+            "s": -0.17,
+            "n": 23
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.58,
+            "n": 102
+          }
+        }
+      ],
+      "published": "2026-12-14T21:43:40Z"
+    },
     "recap-no-car-w14": {
       "tone": [
         {
