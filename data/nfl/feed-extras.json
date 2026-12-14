@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-nyg-sea-w14": {
+      "tone": [
+        {
+          "team": "SEA",
+          "short": "Seahawks",
+          "color": "#467d19",
+          "home": {
+            "city": "Seattle",
+            "s": 0.33,
+            "n": 39
+          },
+          "opp": {
+            "city": "Giants",
+            "s": 0.16,
+            "n": 11
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.15,
+            "n": 160
+          }
+        },
+        {
+          "team": "NYG",
+          "short": "Giants",
+          "color": "#0B2265",
+          "home": {
+            "city": "Giants",
+            "s": -0.08,
+            "n": 11
+          },
+          "opp": {
+            "city": "Seattle",
+            "s": 0.05,
+            "n": 39
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.13,
+            "n": 160
+          }
+        }
+      ],
+      "published": "2026-12-14T22:00:48Z"
+    },
     "recap-lac-lv-w14": {
       "tone": [
         {
