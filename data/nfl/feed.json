@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-14T22:01:09Z",
+  "updated": "2026-12-14T22:03:04Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-lar-sf-w14",
+      "type": "recap",
+      "date": "Dec. 13",
+      "teams": [
+        "LAR",
+        "SF"
+      ],
+      "teams_full": [
+        "Los Angeles Rams",
+        "San Francisco 49ers"
+      ],
+      "title": "49ers 27, Rams 12: 49ers Clinch the NFC West as Rams Settle for Field Goals",
+      "desc": "San Francisco answered both early Rams red-zone field goals with touchdowns and pulled away to clinch the division with four games left.",
+      "url": "/nfl/pages/rams-at-49ers-recap-w14.html",
+      "because": null
+    },
     {
       "id": "recap-nyg-sea-w14",
       "type": "recap",
