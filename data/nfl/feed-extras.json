@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-lac-lv-w14": {
+      "tone": [
+        {
+          "team": "LAC",
+          "short": "Chargers",
+          "color": "#0076b7",
+          "home": {
+            "city": "Chargers",
+            "s": -0.2,
+            "n": 12
+          },
+          "opp": {
+            "city": "Las Vegas",
+            "s": -0.3,
+            "n": 15
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.34,
+            "n": 119
+          }
+        },
+        {
+          "team": "LV",
+          "short": "Raiders",
+          "color": "#000000",
+          "home": {
+            "city": "Las Vegas",
+            "s": -0.48,
+            "n": 15
+          },
+          "opp": {
+            "city": "Chargers",
+            "s": -0.18,
+            "n": 12
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.4,
+            "n": 119
+          }
+        }
+      ],
+      "published": "2026-12-14T21:58:36Z"
+    },
     "recap-atl-cle-w14": {
       "tone": [
         {
