@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-atl-cle-w14": {
+      "tone": [
+        {
+          "team": "CLE",
+          "short": "Browns",
+          "color": "#d23000",
+          "home": {
+            "city": "Cleveland",
+            "s": 0.42,
+            "n": 39
+          },
+          "opp": {
+            "city": "Atlanta",
+            "s": 0.0,
+            "n": 13
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.3,
+            "n": 180
+          }
+        },
+        {
+          "team": "ATL",
+          "short": "Falcons",
+          "color": "#A71930",
+          "home": {
+            "city": "Atlanta",
+            "s": -0.54,
+            "n": 13
+          },
+          "opp": {
+            "city": "Cleveland",
+            "s": -0.07,
+            "n": 39
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.34,
+            "n": 180
+          }
+        }
+      ],
+      "published": "2026-12-14T21:56:31Z"
+    },
     "recap-ten-det-w14": {
       "tone": [
         {
