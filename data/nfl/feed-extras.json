@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-kc-cin-w14": {
+      "tone": [
+        {
+          "team": "CIN",
+          "short": "Bengals",
+          "color": "#cf3704",
+          "home": {
+            "city": "Cincinnati",
+            "s": 0.6,
+            "n": 15
+          },
+          "opp": {
+            "city": "Kansas City",
+            "s": 0.11,
+            "n": 14
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.4,
+            "n": 224
+          }
+        },
+        {
+          "team": "KC",
+          "short": "Chiefs",
+          "color": "#E31837",
+          "home": {
+            "city": "Kansas City",
+            "s": -0.26,
+            "n": 14
+          },
+          "opp": {
+            "city": "Cincinnati",
+            "s": 0.27,
+            "n": 15
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.14,
+            "n": 224
+          }
+        }
+      ],
+      "published": "2026-12-14T22:05:27Z"
+    },
     "recap-lar-sf-w14": {
       "tone": [
         {
