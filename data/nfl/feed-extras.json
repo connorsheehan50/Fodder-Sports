@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-buf-gb-w14": {
+      "tone": [
+        {
+          "team": "BUF",
+          "short": "Bills",
+          "color": "#00338D",
+          "home": {
+            "city": "Buffalo",
+            "s": 0.36,
+            "n": 13
+          },
+          "opp": {
+            "city": "Green Bay",
+            "s": 0.19,
+            "n": 23
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.25,
+            "n": 236
+          }
+        },
+        {
+          "team": "GB",
+          "short": "Packers",
+          "color": "#203731",
+          "home": {
+            "city": "Green Bay",
+            "s": -0.08,
+            "n": 23
+          },
+          "opp": {
+            "city": "Buffalo",
+            "s": 0.42,
+            "n": 13
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.18,
+            "n": 236
+          }
+        }
+      ],
+      "published": "2026-12-14T22:07:26Z"
+    },
     "recap-kc-cin-w14": {
       "tone": [
         {
