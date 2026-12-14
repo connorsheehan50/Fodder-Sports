@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-11T21:45:03Z",
+  "updated": "2026-12-14T17:39:15Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-tb-bal-w14",
+      "type": "recap",
+      "date": "Dec. 13",
+      "teams": [
+        "TB",
+        "BAL"
+      ],
+      "teams_full": [
+        "Tampa Bay Buccaneers",
+        "Baltimore Ravens"
+      ],
+      "title": "Buccaneers 33, Ravens 32: Bucs Win on the Final Play as Ravens Lose an Eighth Straight",
+      "desc": "Tampa Bay trailed by nine with 10 minutes left and won when Baker Mayfield found Cade Otton on fourth-and-goal as time expired.",
+      "url": "/nfl/pages/buccaneers-at-ravens-recap-w14.html",
+      "because": null
+    },
     {
       "id": "steelers-at-jaguars-w14",
       "type": "preview",
