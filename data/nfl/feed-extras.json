@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-ten-det-w14": {
+      "tone": [
+        {
+          "team": "DET",
+          "short": "Lions",
+          "color": "#0076B6",
+          "home": {
+            "city": "Detroit",
+            "s": 0.24,
+            "n": 21
+          },
+          "opp": {
+            "city": "Tennessee",
+            "s": -0.26,
+            "n": 15
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.05,
+            "n": 143
+          }
+        },
+        {
+          "team": "TEN",
+          "short": "Titans",
+          "color": "#0C2340",
+          "home": {
+            "city": "Tennessee",
+            "s": -0.22,
+            "n": 15
+          },
+          "opp": {
+            "city": "Detroit",
+            "s": -0.21,
+            "n": 21
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.19,
+            "n": 143
+          }
+        }
+      ],
+      "published": "2026-12-14T21:54:28Z"
+    },
     "recap-chi-mia-w14": {
       "tone": [
         {
