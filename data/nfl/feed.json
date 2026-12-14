@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-14T21:50:43Z",
+  "updated": "2026-12-14T21:54:27Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-ten-det-w14",
+      "type": "recap",
+      "date": "Dec. 13",
+      "teams": [
+        "TEN",
+        "DET"
+      ],
+      "teams_full": [
+        "Tennessee Titans",
+        "Detroit Lions"
+      ],
+      "title": "Lions 31, Titans 24: Jameson Williams Shakes Off an Early Drop as Lions Pull Away",
+      "desc": "Detroit scored two touchdowns early in the third quarter to turn a 17-10 halftime lead into 31-10, and a late Tennessee rally finished seven points short.",
+      "url": "/nfl/pages/titans-at-lions-recap-w14.html",
+      "because": null
+    },
     {
       "id": "recap-chi-mia-w14",
       "type": "recap",
