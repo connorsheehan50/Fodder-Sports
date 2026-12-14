@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-14T17:39:15Z",
+  "updated": "2026-12-14T21:38:39Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-no-car-w14",
+      "type": "recap",
+      "date": "Dec. 13",
+      "teams": [
+        "NO",
+        "CAR"
+      ],
+      "teams_full": [
+        "New Orleans Saints",
+        "Carolina Panthers"
+      ],
+      "title": "Panthers 52, Saints 35: Panthers Tie Franchise Record With 52 as Saints Are Eliminated",
+      "desc": "Bryce Young threw four touchdown passes and Chuba Hubbard ran for three scores as Carolina answered every Saints push in a shootout that ended New Orleans' playoff hopes.",
+      "url": "/nfl/pages/saints-at-panthers-recap-w14.html",
+      "because": null
+    },
     {
       "id": "recap-tb-bal-w14",
       "type": "recap",
