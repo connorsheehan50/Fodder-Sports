@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-14T21:48:40Z",
+  "updated": "2026-12-14T21:50:43Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-chi-mia-w14",
+      "type": "recap",
+      "date": "Dec. 13",
+      "teams": [
+        "CHI",
+        "MIA"
+      ],
+      "teams_full": [
+        "Chicago Bears",
+        "Miami Dolphins"
+      ],
+      "title": "Bears 29, Dolphins 23: Bears Survive Dolphins Scare as Burden Turns Williams's Prayer Into a Touchdown",
+      "desc": "Chicago won its eighth straight despite getting outgained by the one-win Dolphins, and a 58-yard Caleb Williams-to-Luther Burden III touchdown on a broken play was the difference.",
+      "url": "/nfl/pages/bears-at-dolphins-recap-w14.html",
+      "because": null
+    },
     {
       "id": "recap-den-nyj-w14",
       "type": "recap",
