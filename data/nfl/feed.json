@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-14T21:38:39Z",
+  "updated": "2026-12-14T21:43:25Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-hou-was-w14",
+      "type": "recap",
+      "date": "Dec. 13",
+      "teams": [
+        "HOU",
+        "WAS"
+      ],
+      "teams_full": [
+        "Houston Texans",
+        "Washington Commanders"
+      ],
+      "title": "Commanders 22, Texans 19 (OT): Commanders Run Past Texans in Overtime to Stay in the NFC East Race",
+      "desc": "Washington ran for a season-high 252 yards, and a Sonny Styles interception and Drew Stevens's 35-yard field goal turned a game Houston led late into another Texans collapse.",
+      "url": "/nfl/pages/texans-at-commanders-recap-w14.html",
+      "because": null
+    },
     {
       "id": "recap-no-car-w14",
       "type": "recap",
