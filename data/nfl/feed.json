@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-14T21:46:10Z",
+  "updated": "2026-12-14T21:48:40Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-den-nyj-w14",
+      "type": "recap",
+      "date": "Dec. 13",
+      "teams": [
+        "DEN",
+        "NYJ"
+      ],
+      "teams_full": [
+        "Denver Broncos",
+        "New York Jets"
+      ],
+      "title": "Broncos 24, Jets 22: Broncos Escape Jets on Lutz Field Goal After Late Blitz Backfires",
+      "desc": "Bo Nix beat a Cover 0 blitz with a 37-yard pass to Troy Franklin with 24 seconds left, and Wil Lutz's 39-yard kick as time expired gave Denver a record 17th straight one-score win.",
+      "url": "/nfl/pages/broncos-at-jets-recap-w14.html",
+      "because": null
+    },
     {
       "id": "recap-ind-phi-w14",
       "type": "recap",
