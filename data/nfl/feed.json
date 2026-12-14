@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-14T21:43:25Z",
+  "updated": "2026-12-14T21:46:10Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-ind-phi-w14",
+      "type": "recap",
+      "date": "Dec. 13",
+      "teams": [
+        "IND",
+        "PHI"
+      ],
+      "teams_full": [
+        "Indianapolis Colts",
+        "Philadelphia Eagles"
+      ],
+      "title": "Colts 27, Eagles 0: Colts Shut Out Eagles as Richardson Throws Three Touchdowns",
+      "desc": "Anthony Richardson's career-high three touchdown passes and a defense that held Philadelphia to 168 yards ended a 10-game road losing streak and deepened the questions around Nick Sirianni.",
+      "url": "/nfl/pages/colts-at-eagles-recap-w14.html",
+      "because": null
+    },
     {
       "id": "recap-hou-was-w14",
       "type": "recap",
