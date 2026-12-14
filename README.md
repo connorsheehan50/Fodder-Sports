@@ -35,3 +35,7 @@ The home page, My Feed (`/?tab=myfeed`), and `/nfl/` share one layout from `js/f
 - **Home's latest list** shows a preview once its game is within two days; the week's slate card links to all of them.
 - **Home** has one card per league for the week's game previews, opening that league's feed. My Feed and `/nfl/` list every preview.
 - **How It Works** lives at `/how-it-works.html`; the nav links to it from every page.
+
+## Tab icon
+
+The browser tab icon is the logo emblem (shield and pin, cropped from `img/fodder-logo.png`): `favicon.ico`, `favicon-32.png`, `favicon-192.png`, `favicon-512.png`, and `apple-touch-icon.png` at the site root. Every page links them in its `<head>`, `js/chrome.js` adds them to any page that lacks the tags, and browsers also find `/favicon.ico` on their own. New pages need nothing.
