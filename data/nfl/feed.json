@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-14T22:05:26Z",
+  "updated": "2026-12-14T22:07:25Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-buf-gb-w14",
+      "type": "recap",
+      "date": "Dec. 13",
+      "teams": [
+        "BUF",
+        "GB"
+      ],
+      "teams_full": [
+        "Buffalo Bills",
+        "Green Bay Packers"
+      ],
+      "title": "Bills 40, Packers 37: Bills Rally From 17 Down as LaFleur's 59-Yard Field Goal Backfires",
+      "desc": "Buffalo scored a touchdown on its last five possessions, and Green Bay's decision to attempt a long field goal while up 10 turned the game.",
+      "url": "/nfl/pages/bills-at-packers-recap-w14.html",
+      "because": null
+    },
     {
       "id": "recap-kc-cin-w14",
       "type": "recap",
