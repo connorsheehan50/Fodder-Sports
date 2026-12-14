@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-den-nyj-w14": {
+      "tone": [
+        {
+          "team": "DEN",
+          "short": "Broncos",
+          "color": "#cf3704",
+          "home": {
+            "city": "Denver",
+            "s": 0.23,
+            "n": 27
+          },
+          "opp": {
+            "city": "Jets",
+            "s": -0.01,
+            "n": 12
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.12,
+            "n": 139
+          }
+        },
+        {
+          "team": "NYJ",
+          "short": "Jets",
+          "color": "#125740",
+          "home": {
+            "city": "Jets",
+            "s": -0.18,
+            "n": 12
+          },
+          "opp": {
+            "city": "Denver",
+            "s": -0.07,
+            "n": 27
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.29,
+            "n": 139
+          }
+        }
+      ],
+      "published": "2026-12-14T21:48:40Z"
+    },
     "recap-ind-phi-w14": {
       "tone": [
         {
