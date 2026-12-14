@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-chi-mia-w14": {
+      "tone": [
+        {
+          "team": "CHI",
+          "short": "Bears",
+          "color": "#C83803",
+          "home": {
+            "city": "Chicago",
+            "s": 0.21,
+            "n": 57
+          },
+          "opp": {
+            "city": "Miami",
+            "s": 0.38,
+            "n": 18
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.14,
+            "n": 179
+          }
+        },
+        {
+          "team": "MIA",
+          "short": "Dolphins",
+          "color": "#008088",
+          "home": {
+            "city": "Miami",
+            "s": -0.1,
+            "n": 18
+          },
+          "opp": {
+            "city": "Chicago",
+            "s": 0.11,
+            "n": 57
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.05,
+            "n": 179
+          }
+        }
+      ],
+      "published": "2026-12-14T21:50:44Z"
+    },
     "recap-den-nyj-w14": {
       "tone": [
         {
