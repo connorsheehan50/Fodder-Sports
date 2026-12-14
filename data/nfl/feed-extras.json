@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-tb-bal-w14": {
+      "tone": [
+        {
+          "team": "TB",
+          "short": "Buccaneers",
+          "color": "#D50A0A",
+          "home": {
+            "city": "Tampa Bay",
+            "s": 0.1,
+            "n": 30
+          },
+          "opp": {
+            "city": "Baltimore",
+            "s": -0.08,
+            "n": 16
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.04,
+            "n": 81
+          }
+        },
+        {
+          "team": "BAL",
+          "short": "Ravens",
+          "color": "#241773",
+          "home": {
+            "city": "Baltimore",
+            "s": -0.58,
+            "n": 16
+          },
+          "opp": {
+            "city": "Tampa Bay",
+            "s": -0.2,
+            "n": 30
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.48,
+            "n": 81
+          }
+        }
+      ],
+      "published": "2026-12-14T17:40:03Z"
+    },
     "steelers-at-jaguars-w14": {
       "tone": [
         {
