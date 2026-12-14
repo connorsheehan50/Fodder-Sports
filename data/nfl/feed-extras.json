@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-lar-sf-w14": {
+      "tone": [
+        {
+          "team": "SF",
+          "short": "49ers",
+          "color": "#AA0000",
+          "home": {
+            "city": "San Francisco",
+            "s": 0.63,
+            "n": 24
+          },
+          "opp": {
+            "city": "Rams",
+            "s": 0.42,
+            "n": 9
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.49,
+            "n": 181
+          }
+        },
+        {
+          "team": "LAR",
+          "short": "Rams",
+          "color": "#003594",
+          "home": {
+            "city": "Rams",
+            "s": -0.14,
+            "n": 9
+          },
+          "opp": {
+            "city": "San Francisco",
+            "s": 0.06,
+            "n": 24
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.25,
+            "n": 181
+          }
+        }
+      ],
+      "published": "2026-12-14T22:03:04Z"
+    },
     "recap-nyg-sea-w14": {
       "tone": [
         {
