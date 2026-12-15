@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-15T16:19:59Z",
+  "updated": "2026-12-15T16:21:30Z",
   "items": [
+    {
+      "id": "preview-sa-cle-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "SA",
+        "CLE"
+      ],
+      "teams_full": [
+        "San Antonio Spurs",
+        "Cleveland Cavaliers"
+      ],
+      "title": "Spurs at Cavaliers",
+      "desc": "The best team in the NBA, San Antonio, tries to end a seven-game losing streak to Cleveland without De’Aaron Fox, while the slumping Cavaliers look for any sign of a turnaround.",
+      "url": "/nba/pages/spurs-at-cavaliers-20261215.html",
+      "because": null
+    },
+    {
+      "id": "preview-den-por-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "DEN",
+        "POR"
+      ],
+      "teams_full": [
+        "Denver Nuggets",
+        "Portland Trail Blazers"
+      ],
+      "title": "Nuggets at Trail Blazers",
+      "desc": "Denver tries to prove its Utah win was a turning point against a Portland team that has lost three straight and may again be without Damian Lillard.",
+      "url": "/nba/pages/nuggets-at-trail-blazers-20261215.html",
+      "because": null
+    },
     {
       "id": "recap-phi-orl-20261214",
       "type": "recap",

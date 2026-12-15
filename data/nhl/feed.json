@@ -1,6 +1,193 @@
 {
-  "updated": "2026-12-15T16:19:59Z",
+  "updated": "2026-12-15T16:21:30Z",
   "items": [
+    {
+      "id": "preview-nyr-nj-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "NYR",
+        "NJ"
+      ],
+      "teams_full": [
+        "New York Rangers",
+        "New Jersey Devils"
+      ],
+      "title": "Rangers at Devils",
+      "desc": "The red-hot Devils bring a 10-game winning streak and a 16-3 season-series edge into Newark, while the injury-stricken Rangers try to grab a third straight win and prove the first two meetings were not the whole story.",
+      "url": "/nhl/pages/rangers-at-devils-20261215.html",
+      "because": null
+    },
+    {
+      "id": "preview-fla-bos-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "FLA",
+        "BOS"
+      ],
+      "teams_full": [
+        "Florida Panthers",
+        "Boston Bruins"
+      ],
+      "title": "Panthers at Bruins",
+      "desc": "Florida (20-10-4) closes a back-to-back in Boston without Matthew Tkachuk and looks to follow its 7-3 win last week, while the Bruins (18-13-1) are short on defense and scoring after two weekend losses and need to protect their wild-card spot.",
+      "url": "/nhl/pages/panthers-at-bruins-20261215.html",
+      "because": null
+    },
+    {
+      "id": "preview-tor-min-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "TOR",
+        "MIN"
+      ],
+      "teams_full": [
+        "Toronto Maple Leafs",
+        "Minnesota Wild"
+      ],
+      "title": "Maple Leafs at Wild",
+      "desc": "A slumping Maple Leafs team, 12-17-5 and under fire behind coach Jim Hiller and goalie Sergei Bobrovsky, visits a first-place Wild team that will be without star Kirill Kaprizov.",
+      "url": "/nhl/pages/maple-leafs-at-wild-20261215.html",
+      "because": null
+    },
+    {
+      "id": "preview-tb-pit-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "TB",
+        "PIT"
+      ],
+      "teams_full": [
+        "Tampa Bay Lightning",
+        "Pittsburgh Penguins"
+      ],
+      "title": "Lightning at Penguins",
+      "desc": "Tampa Bay (18-10-4) tries to prove its 7-2 win in St. Louis ended a slump with its forward group still thin, while Pittsburgh (13-18-2) looks to beat the Lightning twice in four days with trade talk swirling around Evgeni Malkin.",
+      "url": "/nhl/pages/lightning-at-penguins-20261215.html",
+      "because": null
+    },
+    {
+      "id": "preview-sea-nsh-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "SEA",
+        "NSH"
+      ],
+      "teams_full": [
+        "Seattle Kraken",
+        "Nashville Predators"
+      ],
+      "title": "Kraken at Predators",
+      "desc": "The Kraken, three straight losses deep and shorthanded up front, try to avenge Saturday's overtime heartbreak in Nashville, where the surging Predators want a third straight win and a firmer grip on a wild-card spot.",
+      "url": "/nhl/pages/kraken-at-predators-20261215.html",
+      "because": null
+    },
+    {
+      "id": "preview-la-det-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "LA",
+        "DET"
+      ],
+      "teams_full": [
+        "Los Angeles Kings",
+        "Detroit Red Wings"
+      ],
+      "title": "Kings at Red Wings",
+      "desc": "The Kings open a five-game trip looking to snap a two-game skid and find scoring beyond their top line, while the Red Wings try to end a seven-game losing streak with their goaltending in question.",
+      "url": "/nhl/pages/kings-at-red-wings-20261215.html",
+      "because": null
+    },
+    {
+      "id": "preview-wpg-stl-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "WPG",
+        "STL"
+      ],
+      "teams_full": [
+        "Winnipeg Jets",
+        "St. Louis Blues"
+      ],
+      "title": "Jets at Blues",
+      "desc": "Winnipeg and St. Louis meet in a Central Division race for the last Western wild card, with the Jets chasing a bounce-back from Saturday's loss and the Blues trying to recover from two blowouts and the uncertainty around captain Robert Thomas.",
+      "url": "/nhl/pages/jets-at-blues-20261215.html",
+      "because": null
+    },
+    {
+      "id": "preview-nyi-utah-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "NYI",
+        "UTA"
+      ],
+      "teams_full": [
+        "New York Islanders",
+        "Utah Mammoth"
+      ],
+      "title": "Islanders at Mammoth",
+      "desc": "The Islanders bring a franchise-record 10-game road point streak to Utah, while the Mammoth, winners of three straight, chase a wild-card spot and meet former Islanders captain Anders Lee's old team.",
+      "url": "/nhl/pages/islanders-at-mammoth-20261215.html",
+      "because": null
+    },
+    {
+      "id": "preview-car-cbj-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "CAR",
+        "CBJ"
+      ],
+      "teams_full": [
+        "Carolina Hurricanes",
+        "Columbus Blue Jackets"
+      ],
+      "title": "Hurricanes at Blue Jackets",
+      "desc": "The Hurricanes, 25-4-3 and chased by a 10-game winning streak in New Jersey, look to avenge their Dec. 3 upset loss to a Blue Jackets team trying to hold its midseason turnaround together.",
+      "url": "/nhl/pages/hurricanes-at-blue-jackets-20261215.html",
+      "because": null
+    },
+    {
+      "id": "preview-cgy-buf-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "CGY",
+        "BUF"
+      ],
+      "teams_full": [
+        "Calgary Flames",
+        "Buffalo Sabres"
+      ],
+      "title": "Flames at Sabres",
+      "desc": "The Flames try to keep a thin offence and a hot goalie afloat on a six-game road trip, while the Sabres chase another overtime rescue on the second night of a back-to-back with a power play that keeps sinking them.",
+      "url": "/nhl/pages/flames-at-sabres-20261215.html",
+      "because": null
+    },
+    {
+      "id": "preview-wsh-dal-20261215",
+      "type": "preview",
+      "date": "Dec. 15",
+      "teams": [
+        "WSH",
+        "DAL"
+      ],
+      "teams_full": [
+        "Washington Capitals",
+        "Dallas Stars"
+      ],
+      "title": "Capitals at Stars",
+      "desc": "The Capitals, riding a four-game win streak and rookie Cole Hutson's point streak, close a six-game road trip against a Stars team that has Jake Oettinger's league-leading six shutouts and a three-game win streak of its own.",
+      "url": "/nhl/pages/capitals-at-stars-20261215.html",
+      "because": null
+    },
     {
       "id": "recap-van-sj-20261214",
       "type": "recap",
