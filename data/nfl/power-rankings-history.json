@@ -28501,7 +28501,7 @@
       ]
     },
     "15": {
-      "title": "49ers, Bears, Bills Hold Top Three as Bengals Catch Chiefs at No. 7",
+      "title": "49ers, Bears, Bills Hold Top Three as Bengals Pass Chiefs",
       "updated": "2026-12-15T12:00:00Z",
       "teams": [
         {
@@ -28510,11 +28510,17 @@
           "rank": 26,
           "prev": 26,
           "move": 0,
-          "average": 27.1,
+          "average": 27.2,
           "range_best": 23,
           "range_worst": 29,
           "desc": "Arizona was off this week, and writers say a winning streak is possible with the Jets coming to town. That matchup once looked like it might decide who picks first in next year's draft, but how times change. It is still unclear who the Cardinals' quarterback will be in 2027.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 28,
+              "prev": 27,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 29,
@@ -28571,11 +28577,17 @@
           "rank": 27,
           "prev": 27,
           "move": 0,
-          "average": 27.4,
+          "average": 27.8,
           "range_best": 24,
           "range_worst": 31,
           "desc": "Atlanta lost 27-13 at Cleveland and was officially eliminated from playoff contention. Writers call it a hugely disappointing season, and some say it is time to give quarterback Daniel Jones a test drive. Next is a game at Washington.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 31,
+              "prev": 29,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 24,
@@ -28632,11 +28644,17 @@
           "rank": 24,
           "prev": 25,
           "move": 1,
-          "average": 25.0,
+          "average": 25.4,
           "range_best": 22,
-          "range_worst": 27,
+          "range_worst": 29,
           "desc": "Baltimore lost 33-32 at Tampa Bay after squandering a nine-point lead late in the fourth quarter, and writers call it a quintessential Ravens loss. Fumbles by receiver Zay Flowers and tight end Mark Andrews hurt, as did 15 touches for running back Derrick Henry. The Ravens' only hope is to spoil things for the Steelers, whom they visit next.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 29,
+              "prev": 30,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 25,
@@ -28699,6 +28717,12 @@
           "desc": "Buffalo rallied to beat Green Bay 40-37, and writers say quarterback Josh Allen is back to being Josh Allen. Rookie head coach Joe Brady earns praise for his game management and the way the offense finished, and the Bills hold their spot atop the AFC standings. The test comes right away, with the Bears visiting.",
           "outlets": [
             {
+              "name": "NFL.com",
+              "rank": 2,
+              "prev": 5,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
+            {
               "name": "CBS Sports",
               "rank": 3,
               "prev": 3,
@@ -28754,11 +28778,17 @@
           "rank": 15,
           "prev": 17,
           "move": 2,
-          "average": 14.5,
+          "average": 14.4,
           "range_best": 11,
           "range_worst": 17,
           "desc": "Carolina beat the Saints 52-35 and is on track to win the NFC South and host a playoff game. The knock is inconsistency, since the Panthers are allowing 37 points per game at home even as they score 31.7. Cincinnati visits next.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 14,
+              "prev": 17,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 17,
@@ -28821,6 +28851,12 @@
           "desc": "Chicago beat the Dolphins 29-23 and remains firmly in the mix for home-field advantage in the NFC. The knock is the road ahead, since the remaining opponents carry a .731 winning percentage, the toughest slate in the league. It starts with a game at Buffalo, where the Bears could become the first NFC North team to beat the Bills.",
           "outlets": [
             {
+              "name": "NFL.com",
+              "rank": 3,
+              "prev": 2,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
+            {
               "name": "CBS Sports",
               "rank": 2,
               "prev": 2,
@@ -28876,11 +28912,17 @@
           "rank": 7,
           "prev": 10,
           "move": 3,
-          "average": 7.2,
+          "average": 7.6,
           "range_best": 5,
           "range_worst": 10,
           "desc": "Cincinnati beat the Chiefs 30-20, even with quarterback Joe Burrow not at his sharpest, and the Bengals climbed three spots. The knock is inconsistency, since a run of four straight games with at least 34 points has given way to uneven football. Writers still see a dangerous playoff team and trust Burrow this time of year, and next is a game at the Panthers.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 10,
+              "prev": 13,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 7,
@@ -28937,11 +28979,17 @@
           "rank": 11,
           "prev": 15,
           "move": 4,
-          "average": 12.2,
-          "range_best": 11,
+          "average": 11.9,
+          "range_best": 9,
           "range_worst": 13,
           "desc": "Cleveland beat the Falcons 27-13, and writers are thrilled by quarterback Shedeur Sanders, who is completing nearly 75 percent of his passes without an interception. The Browns jumped four spots, though some analysts call the surge a bit of a mirage. Next is a game at the Giants.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 9,
+              "prev": 12,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 11,
@@ -28995,14 +29043,20 @@
         {
           "abbr": "DAL",
           "name": "Dallas Cowboys",
-          "rank": 21,
+          "rank": 22,
           "prev": 22,
-          "move": 1,
-          "average": 21.4,
+          "move": 0,
+          "average": 22.0,
           "range_best": 19,
-          "range_worst": 26,
+          "range_worst": 27,
           "desc": "Dallas did not play in Week 14, and writers say the Cowboys still have a chance to pull an inside straight in the NFC East. The sting of being routed by Seattle lingers. Next is a game at the Rams.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 27,
+              "prev": 25,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 19,
@@ -29059,11 +29113,17 @@
           "rank": 6,
           "prev": 7,
           "move": 1,
-          "average": 6.5,
+          "average": 6.6,
           "range_best": 4,
           "range_worst": 10,
           "desc": "Denver beat the Jets 24-22, extending its league-record streak to 17 straight one-score wins in the regular season. Writers say quarterback Bo Nix has a little Tim Tebow in him, though others wonder whether the Broncos would be better with someone else under center. Next is a game at the Raiders.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 7,
+              "prev": 7,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 4,
@@ -29126,6 +29186,12 @@
           "desc": "Detroit beat the Titans 31-24, and the wins keep piling up for the Lions. The shared worry is a limping offense and a growing injury list, plus one suspension, after a game that was closer than the score. Next is a visit to Minnesota, where the Lions have lost six of eight.",
           "outlets": [
             {
+              "name": "NFL.com",
+              "rank": 5,
+              "prev": 6,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
+            {
               "name": "CBS Sports",
               "rank": 5,
               "prev": 6,
@@ -29181,11 +29247,17 @@
           "rank": 14,
           "prev": 14,
           "move": 0,
-          "average": 13.8,
+          "average": 14.0,
           "range_best": 11,
           "range_worst": 18,
           "desc": "Green Bay lost 40-37 to Buffalo after a 59-yard field goal attempt while up 10 backfired, and writers say coach Matt LaFleur may be on borrowed time. The offense is leaning hard on big plays, with receivers Christian Watson and Matthew Golden accounting for 51 percent of its production. Miami visits next.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 16,
+              "prev": 16,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 14,
@@ -29248,6 +29320,12 @@
           "desc": "Houston lost 22-19 in overtime at Washington, and writers call the Texans one of the AFC's biggest disappointments. The defense has allowed more than 360 yards six times this season after doing it zero times last year. Jacksonville visits next, and a big contract for quarterback C.J. Stroud looms in the offseason.",
           "outlets": [
             {
+              "name": "NFL.com",
+              "rank": 20,
+              "prev": 18,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
+            {
               "name": "CBS Sports",
               "rank": 21,
               "prev": 18,
@@ -29303,11 +29381,17 @@
           "rank": 25,
           "prev": 30,
           "move": 5,
-          "average": 26.0,
-          "range_best": 23,
+          "average": 25.6,
+          "range_best": 22,
           "range_worst": 28,
           "desc": "Indianapolis beat Philadelphia 27-0 and jumped five spots. The Colts have scored at least 27 points in both games since firing quarterback Daniel Jones, and writers say coach Shane Steichen may have saved his job. Next is a game at the Titans.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 22,
+              "prev": 22,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 27,
@@ -29364,11 +29448,17 @@
           "rank": 9,
           "prev": 8,
           "move": -1,
-          "average": 8.1,
+          "average": 7.9,
           "range_best": 4,
           "range_worst": 10,
           "desc": "Jacksonville beat the Steelers 27-9, and the AFC South is effectively wrapped up. Quarterback Trevor Lawrence is the latest name on a growing injury list, and the chance to climb past the No. 3 seed is shrinking. Writers say the Jaguars need as many home playoff games as they can get, and next is a game at the Texans.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 6,
+              "prev": 8,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 8,
@@ -29422,14 +29512,20 @@
         {
           "abbr": "KC",
           "name": "Kansas City Chiefs",
-          "rank": 7,
+          "rank": 8,
           "prev": 4,
-          "move": -3,
-          "average": 7.2,
+          "move": -4,
+          "average": 7.7,
           "range_best": 5,
-          "range_worst": 9,
+          "range_worst": 11,
           "desc": "Kansas City lost 30-20 at Cincinnati, and writers say the Chiefs found a way to lose the kind of game they usually win. Quarterback Patrick Mahomes had a poor showing, and running back Kenneth Walker III has been held under 85 yards in three of his past five games, all losses. Writers still say they trust Mahomes this time of year, and the Patriots visit next.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 11,
+              "prev": 3,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 9,
@@ -29486,11 +29582,17 @@
           "rank": 30,
           "prev": 32,
           "move": 2,
-          "average": 28.5,
+          "average": 28.1,
           "range_best": 24,
           "range_worst": 31,
           "desc": "Los Angeles beat the Raiders 41-18 and climbed two spots, and writers say something seems different about the Chargers. Quarterback Justin Herbert threw four touchdowns. Coach Jim Harbaugh now has a chance to complicate his former team's push for the No. 1 seed when San Francisco visits.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 25,
+              "prev": 31,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 30,
@@ -29544,14 +29646,20 @@
         {
           "abbr": "LAR",
           "name": "Los Angeles Rams",
-          "rank": 12,
+          "rank": 13,
           "prev": 11,
-          "move": -1,
-          "average": 13.2,
+          "move": -2,
+          "average": 13.9,
           "range_best": 11,
-          "range_worst": 16,
-          "desc": "Los Angeles lost 27-12 at San Francisco and went an entire game without a touchdown for the first time in two years. Writers say it feels like the end may be near for the Rams, who fell a spot to No. 12. Dallas visits next, and the question is what state this team is in six weeks from now.",
+          "range_worst": 19,
+          "desc": "Los Angeles lost 27-12 at San Francisco and went an entire game without a touchdown for the first time in two years. Writers say it feels like the end may be near for the Rams, who fell two spots to No. 13. Dallas visits next, and the question is what state this team is in six weeks from now.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 19,
+              "prev": 15,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 13,
@@ -29605,14 +29713,20 @@
         {
           "abbr": "LV",
           "name": "Las Vegas Raiders",
-          "rank": 22,
+          "rank": 21,
           "prev": 19,
-          "move": -3,
-          "average": 21.6,
+          "move": -2,
+          "average": 21.8,
           "range_best": 20,
           "range_worst": 23,
-          "desc": "Las Vegas lost 41-18 to the Chargers, and the offense has averaged just 17.8 points per game since rookie Fernando Mendoza took over at quarterback. The Raiders fell three spots, and writers see few bright spots at 5-8. Denver visits next.",
+          "desc": "Las Vegas lost 41-18 to the Chargers, and the offense has averaged just 17.8 points per game since rookie Fernando Mendoza took over at quarterback. The Raiders fell two spots, and writers see few bright spots at 5-8. Denver visits next.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 23,
+              "prev": 19,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 23,
@@ -29669,11 +29783,17 @@
           "rank": 32,
           "prev": 31,
           "move": -1,
-          "average": 31.9,
-          "range_best": 31,
+          "average": 31.7,
+          "range_best": 30,
           "range_worst": 32,
           "desc": "Miami lost 29-23 at Chicago and is now in line to pick first in the 2027 draft. The debate is whether the Dolphins should target a quarterback or Heisman Trophy-winning receiver Jeremiah Smith, since Malik Willis has hardly had a chance. Next is a trip to Green Bay.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 30,
+              "prev": 32,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 32,
@@ -29730,11 +29850,17 @@
           "rank": 5,
           "prev": 5,
           "move": 0,
-          "average": 6.0,
-          "range_best": 5,
+          "average": 5.8,
+          "range_best": 4,
           "range_worst": 7,
           "desc": "Minnesota edged New England 10-9, and several writers call the Vikings the dark horse to win the Super Bowl. Trust in quarterback Kirk Cousins this time of year is the open question, though he has been better at home. The Vikings play in Minneapolis in three of their next four games, starting with the Lions.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 4,
+              "prev": 4,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 6,
@@ -29791,11 +29917,17 @@
           "rank": 17,
           "prev": 16,
           "move": -1,
-          "average": 16.5,
+          "average": 16.3,
           "range_best": 15,
           "range_worst": 18,
           "desc": "New England lost 10-9 to Minnesota on a Thursday night, and writers say the Patriots would be a contender if they could play Buffalo every week. The shared concern is turnovers, with 23 on the season, more than any team currently above .500. Next is a game at Kansas City.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 15,
+              "prev": 14,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 16,
@@ -29852,11 +29984,17 @@
           "rank": 29,
           "prev": 28,
           "move": -1,
-          "average": 28.2,
+          "average": 28.0,
           "range_best": 23,
           "range_worst": 31,
           "desc": "New Orleans lost 52-35 at Carolina and was officially eliminated from playoff contention. Writers say the noise around the Saints keeps getting louder at 3-10. Next is a game at Tampa Bay.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 26,
+              "prev": 24,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 26,
@@ -29913,11 +30051,17 @@
           "rank": 16,
           "prev": 13,
           "move": -3,
-          "average": 15.0,
+          "average": 14.8,
           "range_best": 13,
           "range_worst": 19,
           "desc": "New York lost 38-10 to Seattle and has allowed 101 points over the past three games. Writers say the Giants are not ready to compete with the best teams in the conference, and edge rusher Kayvon Thibodeaux and others have lashed out at the criticism. Cleveland visits next.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 13,
+              "prev": 11,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 15,
@@ -29974,11 +30118,17 @@
           "rank": 23,
           "prev": 23,
           "move": 0,
-          "average": 23.0,
-          "range_best": 22,
+          "average": 22.8,
+          "range_best": 21,
           "range_worst": 24,
           "desc": "New York lost 24-22 to Denver in another close one, and writers say it is hard to imagine a coaching change not happening. A visit to Arizona once looked like it might decide who drafts Texas quarterback Arch Manning, and it is still unclear who the Jets' quarterback will be in 2027. That trip is next.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 21,
+              "prev": 21,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 22,
@@ -30032,14 +30182,20 @@
         {
           "abbr": "PHI",
           "name": "Philadelphia Eagles",
-          "rank": 27,
+          "rank": 28,
           "prev": 24,
-          "move": -3,
-          "average": 27.4,
+          "move": -4,
+          "average": 27.9,
           "range_best": 24,
           "range_worst": 32,
           "desc": "Philadelphia was shut out 27-0 by Indianapolis, which writers call about as bad a loss as you will see. They say the Eagles have fallen apart two years after winning the Super Bowl, and the debate over the medical treatment of quarterback Jalen Hurts earlier this season is gaining steam. Next is a game at Seattle.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 32,
+              "prev": 28,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 28,
@@ -30093,14 +30249,20 @@
         {
           "abbr": "PIT",
           "name": "Pittsburgh Steelers",
-          "rank": 13,
+          "rank": 12,
           "prev": 12,
-          "move": -1,
-          "average": 13.4,
+          "move": 0,
+          "average": 13.2,
           "range_best": 11,
           "range_worst": 15,
           "desc": "Pittsburgh lost 27-9 at Jacksonville, and writers keep pointing to how different the Steelers look on the road than at home. The offense has scored 35 points in the three games since quarterback Aaron Rodgers departed. Next is a home game against a Ravens team looking to spoil their season.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 12,
+              "prev": 10,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 12,
@@ -30163,6 +30325,12 @@
           "desc": "Seattle has beaten the Cowboys and Giants by a combined 74-20 over the past week, and quarterback Sam Darnold posted a perfect 158.3 passer rating against Dallas. Writers say the Seahawks are earning back trust, with the lingering question being whether they can win on the road in the playoffs. They visit the struggling Eagles next.",
           "outlets": [
             {
+              "name": "NFL.com",
+              "rank": 8,
+              "prev": 9,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
+            {
               "name": "CBS Sports",
               "rank": 10,
               "prev": 10,
@@ -30224,6 +30392,12 @@
           "desc": "San Francisco beat the Rams 27-12 and has already clinched the NFC West, and writers say the 49ers are starting to feel like a team of destiny. Three of their final four opponents have four or fewer wins, a setup that favors the top seed and a big finish for running back Christian McCaffrey, who needs six more touchdowns to break his career high of 21. Next is a trip to face the Chargers.",
           "outlets": [
             {
+              "name": "NFL.com",
+              "rank": 1,
+              "prev": 1,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
+            {
               "name": "CBS Sports",
               "rank": 1,
               "prev": 1,
@@ -30279,11 +30453,17 @@
           "rank": 19,
           "prev": 21,
           "move": 2,
-          "average": 19.2,
-          "range_best": 18,
+          "average": 19.0,
+          "range_best": 17,
           "range_worst": 20,
           "desc": "Tampa Bay beat Baltimore 33-32 in a thriller, and the Buccaneers climbed two spots. They have the league's easiest remaining schedule, though they still have only about a 10 percent chance to win the NFC South. Writers say the Bucs need more magic, and New Orleans visits next.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 17,
+              "prev": 20,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 20,
@@ -30340,11 +30520,17 @@
           "rank": 31,
           "prev": 29,
           "move": -2,
-          "average": 29.5,
-          "range_best": 27,
+          "average": 28.9,
+          "range_best": 24,
           "range_worst": 31,
           "desc": "Tennessee lost 31-24 to Detroit in a game that was closer than the score suggests, and the Titans earned credit for a marked offensive improvement over the past two months. Writers still see a 2-11 team near the bottom. Indianapolis visits next.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 24,
+              "prev": 23,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 31,
@@ -30401,11 +30587,17 @@
           "rank": 18,
           "prev": 20,
           "move": 2,
-          "average": 17.5,
+          "average": 17.6,
           "range_best": 16,
           "range_worst": 18,
           "desc": "Washington beat Houston 22-19 in overtime, and writers say coach Dan Quinn still has a chance to save his job. The overtime mistake against the Giants in Week 5 looms large, since a win there would have the Commanders atop the NFC East. Atlanta visits next.",
           "outlets": [
+            {
+              "name": "NFL.com",
+              "rank": 18,
+              "prev": 26,
+              "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
+            },
             {
               "name": "CBS Sports",
               "rank": 18,
