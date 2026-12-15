@@ -1,6 +1,96 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "preview-sa-cle-20261215": {
+      "tone": [
+        {
+          "team": "SA",
+          "short": "Spurs",
+          "color": "#000000",
+          "home": {
+            "city": "San Antonio",
+            "s": -0.03,
+            "n": null
+          },
+          "opp": {
+            "city": "Cleveland",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.0,
+            "n": 325
+          }
+        },
+        {
+          "team": "CLE",
+          "short": "Cavaliers",
+          "color": "#860038",
+          "home": {
+            "city": "Cleveland",
+            "s": -0.61,
+            "n": null
+          },
+          "opp": {
+            "city": "San Antonio",
+            "s": -0.37,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.58,
+            "n": 325
+          }
+        }
+      ],
+      "published": "2026-12-15T16:21:30Z"
+    },
+    "preview-den-por-20261215": {
+      "tone": [
+        {
+          "team": "DEN",
+          "short": "Nuggets",
+          "color": "#0e2240",
+          "home": {
+            "city": "Denver",
+            "s": -0.19,
+            "n": null
+          },
+          "opp": {
+            "city": "Portland",
+            "s": -0.21,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.17,
+            "n": 58
+          }
+        },
+        {
+          "team": "POR",
+          "short": "Trail Blazers",
+          "color": "#de2d31",
+          "home": {
+            "city": "Portland",
+            "s": -0.14,
+            "n": null
+          },
+          "opp": {
+            "city": "Denver",
+            "s": -0.35,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.24,
+            "n": 58
+          }
+        }
+      ],
+      "published": "2026-12-15T16:21:30Z"
+    },
     "recap-phi-orl-20261214": {
       "tone": [
         {
