@@ -1,6 +1,231 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-van-sj-20261214": {
+      "tone": [
+        {
+          "team": "VAN",
+          "short": "Canucks",
+          "color": "#003e7e",
+          "home": {
+            "city": "Vancouver",
+            "s": -0.17,
+            "n": null
+          },
+          "opp": {
+            "city": "San Jose",
+            "s": -0.94,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.28,
+            "n": 10
+          }
+        },
+        {
+          "team": "SJ",
+          "short": "Sharks",
+          "color": "#00788a",
+          "home": {
+            "city": "San Jose",
+            "s": 0.15,
+            "n": null
+          },
+          "opp": {
+            "city": "Vancouver",
+            "s": -0.15,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.1,
+            "n": 10
+          }
+        }
+      ],
+      "published": "2026-12-15T16:20:16Z"
+    },
+    "recap-utah-col-20261214": {
+      "tone": [
+        {
+          "team": "UTA",
+          "short": "Mammoth",
+          "color": "#000000",
+          "home": {
+            "city": "Utah",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Colorado",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.1,
+            "n": 12
+          }
+        },
+        {
+          "team": "COL",
+          "short": "Avalanche",
+          "color": "#860038",
+          "home": {
+            "city": "Colorado",
+            "s": -0.25,
+            "n": null
+          },
+          "opp": {
+            "city": "Utah",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.16,
+            "n": 12
+          }
+        }
+      ],
+      "published": "2026-12-15T16:20:16Z"
+    },
+    "recap-edm-mtl-20261214": {
+      "tone": [
+        {
+          "team": "EDM",
+          "short": "Oilers",
+          "color": "#00205b",
+          "home": {
+            "city": "Edmonton",
+            "s": -0.26,
+            "n": null
+          },
+          "opp": {
+            "city": "Montreal",
+            "s": -0.09,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.11,
+            "n": 13
+          }
+        },
+        {
+          "team": "MTL",
+          "short": "Canadiens",
+          "color": "#c41230",
+          "home": {
+            "city": "Montreal",
+            "s": 0.56,
+            "n": null
+          },
+          "opp": {
+            "city": "Edmonton",
+            "s": -0.16,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.21,
+            "n": 13
+          }
+        }
+      ],
+      "published": "2026-12-15T16:20:16Z"
+    },
+    "recap-fla-phi-20261214": {
+      "tone": [
+        {
+          "team": "FLA",
+          "short": "Panthers",
+          "color": "#e51937",
+          "home": {
+            "city": "Florida",
+            "s": 0.21,
+            "n": null
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.09,
+            "n": 16
+          }
+        },
+        {
+          "team": "PHI",
+          "short": "Flyers",
+          "color": "#d53201",
+          "home": {
+            "city": "Philadelphia",
+            "s": 0.27,
+            "n": null
+          },
+          "opp": {
+            "city": "Florida",
+            "s": 0.27,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.07,
+            "n": 16
+          }
+        }
+      ],
+      "published": "2026-12-15T16:20:16Z"
+    },
+    "recap-buf-ott-20261214": {
+      "tone": [
+        {
+          "team": "BUF",
+          "short": "Sabres",
+          "color": "#00468b",
+          "home": {
+            "city": "Buffalo",
+            "s": 0.43,
+            "n": null
+          },
+          "opp": {
+            "city": "Ottawa",
+            "s": -0.09,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.17,
+            "n": 9
+          }
+        },
+        {
+          "team": "OTT",
+          "short": "Senators",
+          "color": "#dd1a32",
+          "home": {
+            "city": "Ottawa",
+            "s": -0.19,
+            "n": null
+          },
+          "opp": {
+            "city": "Buffalo",
+            "s": -0.05,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.01,
+            "n": 9
+          }
+        }
+      ],
+      "published": "2026-12-15T16:20:16Z"
+    },
     "preview-chi-wpg-20261210": {
       "tone": [
         {
