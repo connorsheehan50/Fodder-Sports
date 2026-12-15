@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-15T16:30:00Z",
+  "updated": "2026-12-15T21:37:15Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-pit-jax-w14",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "PIT",
+        "JAX"
+      ],
+      "teams_full": [
+        "Pittsburgh Steelers",
+        "Jacksonville Jaguars"
+      ],
+      "title": "Jaguars 27, Steelers 9: Jaguars Run Over the Steelers' Top Run Defense",
+      "desc": "Jacksonville ran for 128 yards against the league's best run defense and kept Pittsburgh out of the end zone in the rain.",
+      "url": "/nfl/pages/steelers-at-jaguars-recap-w14.html",
+      "because": null
+    },
     {
       "id": "rankings-w15",
       "type": "rankings",
