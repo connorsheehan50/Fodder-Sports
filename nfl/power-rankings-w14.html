@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bears Pass Bills for No. 2, Vikings Surge — NFL Power Rankings, Week 14 — Fodder Sports</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .chart-container {
+      margin: 32px 0;
+      padding: 20px;
+      background: var(--card-bg);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius-lg);
+    }
+    .chart-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .chart-title-block { flex: 1; min-width: 180px; }
+    .chart-title {
+      font-family: var(--font-head);
+      font-size: 16px;
+      font-weight: 900;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .chart-subtitle {
+      font-family: var(--font-body);
+      font-size: 13px;
+      color: var(--slate);
+    }
+    .team-selectors {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .select-label {
+      font-family: var(--font-head);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--slate);
+      white-space: nowrap;
+      margin-right: 4px;
+    }
+    .team-slot {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .team-slot-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .team-slot select {
+      font-family: var(--font-head);
+      font-size: 14px;
+      font-weight: 700;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      padding: 4px 6px;
+      cursor: pointer;
+    }
+    .chart-canvas-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+    canvas#rankChart {
+      display: block;
+      width: 100%;
+      height: 300px;
+    }
+    .chart-tooltip {
+      position: absolute;
+      pointer-events: none;
+      background: var(--ink);
+      color: var(--off-white);
+      font-family: var(--font-head);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+      opacity: 0;
+      transition: opacity .1s;
+      z-index: 10;
+    }
+    .chart-canvas-wrap { position: relative; }
+
+    /* ── Rankings table ── */
+    .rankings-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+    }
+    .rankings-table {
+      position: relative;
+    }
+    .rankings-table thead {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: var(--card-bg);
+    }
+    .rankings-table th {
+      font-family: var(--font-head);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--slate);
+      padding: 10px 16px;
+      text-align: left;
+      border-bottom: 2px solid var(--rule);
+      white-space: nowrap;
+    }
+    .rankings-table th.num { text-align: right; }
+    .rankings-table th.avg { text-align: right; width: 70px; }
+    .rankings-table th.range { text-align: right; width: 100px; }
+    .rankings-table td {
+      font-family: var(--font-head);
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .rankings-table tr.team-row {
+      cursor: pointer;
+    }
+    .rankings-table tr.team-row:hover td {
+      background: var(--page-bg);
+    }
+    .rankings-table tr:last-child td { border-bottom: none; }
+    .rankings-table td.rank-col {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--slate);
+      text-align: right;
+      width: 48px;
+      padding-right: 4px;
+      white-space: nowrap;
+    }
+    .rankings-table td.move-col {
+      width: 56px;
+      text-align: left;
+      padding-left: 6px;
+      padding-right: 4px;
+      white-space: nowrap;
+    }
+    .move-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      font-family: var(--font-head);
+      font-size: 13px;
+      font-weight: 900;
+      border-radius: 4px;
+      padding: 2px 6px;
+    }
+    .move-badge.up { color: #0D5C2F; background: #D1FAE5; }
+    .move-badge.dn { color: #7F1D1D; background: #FEE2E2; }
+    .move-badge.flat { color: var(--slate); background: transparent; font-size: 11px; }
+    @media (prefers-color-scheme: dark) {
+      .move-badge.up { color: #6EE7B7; background: rgba(16,185,129,.15); }
+      .move-badge.dn { color: #FCA5A5; background: rgba(239,68,68,.15); }
+    }
+    .rankings-table td.team-col {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .team-cell {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .team-row-logo {
+      width: 28px;
+      height: 28px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    .row-arrow {
+      font-size: 10px;
+      color: var(--slate-light);
+      transition: transform .2s;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+    tr.row-expanded .row-arrow {
+      transform: rotate(90deg);
+    }
+    .rankings-table td.avg-col {
+      text-align: right;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      width: 70px;
+    }
+    .rankings-table td.range-col {
+      text-align: right;
+      font-size: 14px;
+      color: var(--slate);
+      width: 100px;
+      white-space: nowrap;
+    }
+
+    /* ── Expandable detail row ── */
+    .detail-row td {
+      padding: 0;
+      border-bottom: 2px solid var(--orange);
+    }
+    .detail-row.hidden { display: none; }
+    .team-detail {
+      padding: 16px 20px 20px;
+      background: var(--page-bg);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .team-detail-logo {
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    .team-detail-body {
+      flex: 1;
+      min-width: 200px;
+    }
+    .team-desc-text {
+      font-family: var(--font-body);
+      font-size: 13px;
+      color: var(--slate);
+      line-height: 1.6;
+      margin-bottom: 14px;
+    }
+    .outlet-section-label {
+      font-family: var(--font-head);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--slate-light);
+      margin-bottom: 8px;
+    }
+    .outlet-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .outlet-pill {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 8px 12px;
+      background: var(--card-bg);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      text-decoration: none;
+      min-width: 72px;
+      transition: border-color .15s, box-shadow .15s;
+    }
+    .outlet-pill:hover {
+      border-color: var(--orange);
+      box-shadow: 0 2px 6px rgba(0,0,0,.08);
+    }
+    .outlet-pill-rank {
+      font-family: var(--font-head);
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--orange);
+      line-height: 1;
+    }
+    .outlet-pill-name {
+      font-family: var(--font-head);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-top: 3px;
+      text-align: center;
+    }
+    .outlet-pill-prev {
+      font-family: var(--font-body);
+      font-size: 11px;
+      color: var(--slate-light);
+      margin-top: 2px;
+    }
+
+    /* ── Week nav ── */
+    .week-nav {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--rule);
+    }
+    .week-nav-label {
+      font-family: var(--font-head);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--slate);
+      margin-bottom: 10px;
+    }
+    .week-nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .week-nav-links a {
+      font-family: var(--font-head);
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--orange);
+      text-decoration: none;
+      padding: 4px 10px;
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+    }
+    .week-nav-links a:hover { background: var(--card-bg); }
+    .week-nav-links a.current {
+      background: var(--orange);
+      color: #fff;
+      border-color: var(--orange);
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <span class="logo-word">FODDER<span>.</span></span>
+        <span class="logo-sub">Sports</span>
+      </a>
+      <span class="header-tagline">Every Side of the Story</span>
+    </div>
+  </div>
+</header>
+
+<div class="container" style="padding-top:28px;">
+  <a href="index.html" class="back-link">← Back to NFL</a>
+  <p style="font-family:var(--font-head);font-size:17px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);margin-bottom:6px;">Fodder Sports · NFL Power Rankings · Week 14</p>
+  <h1 style="font-family:var(--font-head);font-size:clamp(24px,4vw,36px);font-weight:700;line-height:1.2;margin-bottom:8px;color:var(--ink);">Bears Pass Bills for No. 2, Vikings Surge</h1>
+  <p class="article-lead">One ranking from the whole national conversation: the consensus of major national power rankings.</p>
+
+  <!-- Season chart -->
+  <div class="chart-container">
+    <div class="chart-header">
+      <div class="chart-title-block">
+        <div class="chart-title">Season Movement</div>
+        <div class="chart-subtitle">Consensus rank by week</div>
+      </div>
+      <div class="team-selectors" id="team-selectors"></div>
+    </div>
+    <div class="chart-canvas-wrap">
+      <canvas id="rankChart"></canvas>
+      <div id="chartTooltip" class="chart-tooltip"></div>
+    </div>
+  </div>
+
+  <!-- Full rankings list -->
+  <div id="rankings-full" style="margin-top:20px;">
+    <div style="font-family:var(--font-body);font-size:13px;color:var(--slate);padding:16px 0;">Loading rankings...</div>
+  </div>
+
+  <!-- Week navigation -->
+  <div class="week-nav">
+    <div class="week-nav-label">Previous weeks</div>
+    <div class="week-nav-links">
+      <a href="power-rankings-w1.html">Week 1</a>
+      <a href="power-rankings-w2.html">Week 2</a>
+      <a href="power-rankings-w3.html">Week 3</a>
+      <a href="power-rankings-w4.html">Week 4</a>
+      <a href="power-rankings-w5.html">Week 5</a>
+      <a href="power-rankings-w6.html">Week 6</a>
+      <a href="power-rankings-w7.html">Week 7</a>
+      <a href="power-rankings-w8.html">Week 8</a>
+      <a href="power-rankings-w9.html">Week 9</a>
+      <a href="power-rankings-w10.html">Week 10</a>
+      <a href="power-rankings-w11.html">Week 11</a>
+      <a href="power-rankings-w12.html">Week 12</a>
+      <a href="power-rankings-w13.html">Week 13</a>
+      <a href="power-rankings-w14.html" class="current">Week 14</a>
+      <a href="power-rankings.html">Week 15</a>
+    </div>
+  </div>
+
+  <p style="font-family:var(--font-body);font-size:12px;color:var(--slate-light);margin-top:16px;padding-top:16px;border-top:1px solid var(--rule);">Fodder Sports · Pilot · Rankings are a consensus of published national rankings from NFL.com, CBS Sports, PFT, USA Today, Fox Sports, ESPN, Bleacher Report, Sports Illustrated, Pro Football Network, and Kalshi. Not affiliated with the NFL.</p>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-label">Fodder Sports · Pilot</span>
+      <p class="footer-note">Summaries written from published coverage. Not affiliated with the NFL or any team.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+// ── Chart data ──────────────────────────────────────────────────
+const RANK_HISTORY = {"ARI": {"1": 30, "2": 23, "3": 28, "4": 28, "5": 27, "6": 29, "7": 25, "8": 29, "9": 24, "10": 26, "11": 26, "12": 29, "13": 29, "14": 26}, "ATL": {"1": 26, "2": 29, "3": 31, "4": 24, "5": 19, "6": 18, "7": 20, "8": 17, "9": 20, "10": 22, "11": 23, "12": 24, "13": 26, "14": 27}, "BAL": {"1": 6, "2": 3, "3": 10, "4": 9, "5": 10, "6": 7, "7": 10, "8": 16, "9": 21, "10": 23, "11": 24, "12": 23, "13": 25, "14": 25}, "BUF": {"1": 4, "2": 2, "3": 2, "4": 1, "5": 5, "6": 4, "7": 4, "8": 3, "9": 1, "10": 1, "11": 1, "12": 2, "13": 2, "14": 3}, "CAR": {"1": 22, "2": 26, "3": 19, "4": 22, "5": 13, "6": 14, "7": 13, "8": 19, "9": 19, "10": 19, "11": 17, "12": 15, "13": 15, "14": 17}, "CHI": {"1": 10, "2": 5, "3": 12, "4": 10, "5": 6, "6": 11, "7": 9, "8": 7, "9": 4, "10": 4, "11": 4, "12": 4, "13": 3, "14": 2}, "CIN": {"1": 8, "2": 10, "3": 6, "4": 11, "5": 14, "6": 12, "7": 11, "8": 9, "9": 9, "10": 7, "11": 5, "12": 8, "13": 6, "14": 10}, "CLE": {"1": 30, "2": 32, "3": 26, "4": 20, "5": 15, "6": 20, "7": 15, "8": 14, "9": 16, "10": 17, "11": 14, "12": 14, "13": 18, "14": 15}, "DAL": {"1": 12, "2": 18, "3": 17, "4": 16, "5": 15, "6": 21, "7": 22, "8": 20, "9": 23, "10": 21, "11": 20, "12": 18, "13": 21, "14": 22}, "DEN": {"1": 3, "2": 12, "3": 7, "4": 5, "5": 9, "6": 8, "7": 7, "8": 8, "9": 5, "10": 5, "11": 7, "12": 5, "13": 9, "14": 7}, "DET": {"1": 14, "2": 13, "3": 14, "4": 12, "5": 18, "6": 13, "7": 14, "8": 11, "9": 8, "10": 8, "11": 9, "12": 7, "13": 7, "14": 6}, "GB": {"1": 16, "2": 16, "3": 18, "4": 26, "5": 24, "6": 15, "7": 12, "8": 13, "9": 13, "10": 9, "11": 12, "12": 12, "13": 13, "14": 14}, "HOU": {"1": 5, "2": 10, "3": 15, "4": 23, "5": 25, "6": 24, "7": 17, "8": 23, "9": 22, "10": 18, "11": 18, "12": 17, "13": 16, "14": 18}, "IND": {"1": 21, "2": 25, "3": 22, "4": 19, "5": 22, "6": 23, "7": 27, "8": 27, "9": 29, "10": 28, "11": 27, "12": 28, "13": 28, "14": 30}, "JAX": {"1": 7, "2": 7, "3": 9, "4": 6, "5": 4, "6": 3, "7": 5, "8": 6, "9": 3, "10": 3, "11": 3, "12": 6, "13": 4, "14": 8}, "KC": {"1": 17, "2": 8, "3": 4, "4": 3, "5": 2, "6": 2, "7": 2, "8": 4, "9": 7, "10": 6, "11": 6, "12": 3, "13": 5, "14": 4}, "LAC": {"1": 15, "2": 19, "3": 25, "4": 29, "5": 29, "6": 30, "7": 31, "8": 32, "9": 32, "10": 32, "11": 31, "12": 32, "13": 32, "14": 32}, "LAR": {"1": 1, "2": 5, "3": 5, "4": 8, "5": 8, "6": 10, "7": 18, "8": 15, "9": 14, "10": 13, "11": 11, "12": 11, "13": 10, "14": 11}, "LV": {"1": 29, "2": 28, "3": 21, "4": 13, "5": 11, "6": 17, "7": 19, "8": 21, "9": 18, "10": 20, "11": 22, "12": 21, "13": 20, "14": 19}, "MIA": {"1": 32, "2": 31, "3": 32, "4": 32, "5": 32, "6": 31, "7": 32, "8": 30, "9": 30, "10": 28, "11": 32, "12": 31, "13": 31, "14": 31}, "MIN": {"1": 18, "2": 15, "3": 11, "4": 7, "5": 7, "6": 6, "7": 3, "8": 1, "9": 6, "10": 10, "11": 8, "12": 9, "13": 8, "14": 5}, "NE": {"1": 9, "2": 13, "3": 12, "4": 18, "5": 12, "6": 9, "7": 8, "8": 10, "9": 11, "10": 13, "11": 19, "12": 21, "13": 19, "14": 16}, "NO": {"1": 23, "2": 22, "3": 16, "4": 16, "5": 23, "6": 26, "7": 23, "8": 24, "9": 26, "10": 24, "11": 25, "12": 25, "13": 27, "14": 28}, "NYG": {"1": 24, "2": 17, "3": 20, "4": 21, "5": 20, "6": 19, "7": 21, "8": 18, "9": 15, "10": 15, "11": 15, "12": 13, "13": 11, "14": 13}, "NYJ": {"1": 28, "2": 27, "3": 27, "4": 27, "5": 28, "6": 25, "7": 25, "8": 28, "9": 27, "10": 27, "11": 28, "12": 26, "13": 24, "14": 23}, "PHI": {"1": 11, "2": 9, "3": 8, "4": 14, "5": 17, "6": 22, "7": 24, "8": 25, "9": 28, "10": 30, "11": 29, "12": 26, "13": 23, "14": 24}, "PIT": {"1": 20, "2": 21, "3": 23, "4": 15, "5": 21, "6": 16, "7": 16, "8": 12, "9": 12, "10": 12, "11": 13, "12": 15, "13": 14, "14": 12}, "SEA": {"1": 2, "2": 1, "3": 1, "4": 4, "5": 3, "6": 5, "7": 6, "8": 5, "9": 10, "10": 11, "11": 10, "12": 10, "13": 11, "14": 9}, "SF": {"1": 12, "2": 4, "3": 3, "4": 2, "5": 1, "6": 1, "7": 1, "8": 2, "9": 2, "10": 2, "11": 2, "12": 1, "13": 1, "14": 1}, "TB": {"1": 19, "2": 20, "3": 24, "4": 30, "5": 30, "6": 27, "7": 29, "8": 21, "9": 17, "10": 16, "11": 16, "12": 20, "13": 22, "14": 21}, "TEN": {"1": 27, "2": 30, "3": 30, "4": 31, "5": 31, "6": 31, "7": 30, "8": 31, "9": 31, "10": 31, "11": 30, "12": 30, "13": 30, "14": 29}, "WAS": {"1": 25, "2": 24, "3": 29, "4": 25, "5": 26, "6": 28, "7": 28, "8": 26, "9": 25, "10": 25, "11": 21, "12": 19, "13": 17, "14": 20}};
+
+const TEAM_ABBRS = ["ARI", "ATL", "BAL", "BUF", "CAR", "CHI", "CIN", "CLE", "DAL", "DEN", "DET", "GB", "HOU", "IND", "JAX", "KC", "LAC", "LAR", "LV", "MIA", "MIN", "NE", "NO", "NYG", "NYJ", "PHI", "PIT", "SEA", "SF", "TB", "TEN", "WAS"];
+const TEAM_NAMES_MAP = {"ARI": "Arizona Cardinals", "ATL": "Atlanta Falcons", "BAL": "Baltimore Ravens", "BUF": "Buffalo Bills", "CAR": "Carolina Panthers", "CHI": "Chicago Bears", "CIN": "Cincinnati Bengals", "CLE": "Cleveland Browns", "DAL": "Dallas Cowboys", "DEN": "Denver Broncos", "DET": "Detroit Lions", "GB": "Green Bay Packers", "HOU": "Houston Texans", "IND": "Indianapolis Colts", "JAX": "Jacksonville Jaguars", "KC": "Kansas City Chiefs", "LAC": "Los Angeles Chargers", "LAR": "Los Angeles Rams", "LV": "Las Vegas Raiders", "MIA": "Miami Dolphins", "MIN": "Minnesota Vikings", "NE": "New England Patriots", "NO": "New Orleans Saints", "NYG": "New York Giants", "NYJ": "New York Jets", "PHI": "Philadelphia Eagles", "PIT": "Pittsburgh Steelers", "SF": "San Francisco 49ers", "SEA": "Seattle Seahawks", "TB": "Tampa Bay Buccaneers", "TEN": "Tennessee Titans", "WAS": "Washington Commanders"};
+
+// Colors for up to 4 teams
+const SLOT_COLORS = ['#E84B2F','#1A6B3A','#2255CC','#C47000'];
+const MAX_TEAMS = 4;
+const WEEKS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14];
+
+// Default teams: top 4 current
+const DEFAULT_TEAMS = ["SF", "CHI", "BUF", "KC"];
+
+// This week's rankings, stored in the page so past weeks never change.
+const WEEK_DATA = {"updated": "2026-12-11T12:00:00Z", "week": 14, "teams": [{"abbr": "SF", "name": "San Francisco 49ers", "rank": 1, "prev": 1, "move": 0, "average": 1.0, "range_best": 1, "range_worst": 1, "desc": "Brock Purdy threw four touchdown passes in a 33-23 win at the Giants, and writers call San Francisco the deepest, most complete team in football. The loss of right tackle Colton McKivitz to a broken ankle is the new concern, and staying healthy remains the open question. A home date with the Rams starts a stretch that also brings the Chiefs.", "outlets": [{"name": "NFL.com", "rank": 1, "prev": 1, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 1, "prev": 2, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 1, "prev": 1, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 1, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 1, "prev": 2, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 1, "prev": 1, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 1, "prev": 1, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 1, "prev": 1, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 1, "prev": 1, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 1, "prev": 1, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "CHI", "name": "Chicago Bears", "rank": 2, "prev": 3, "move": 1, "average": 2.3, "range_best": 2, "range_worst": 4, "desc": "Chicago won its seventh straight, scoring 27 unanswered points in a rainy 27-9 rout of Jacksonville that writers praise for its physical edge. Caleb Williams and a takeaway-hungry defense are peaking together, though the defense still leans heavily on those turnovers. The Bears visit Miami next, then close against the Bills, Packers, Lions, and Vikings.", "outlets": [{"name": "NFL.com", "rank": 2, "prev": 4, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 2, "prev": 3, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 2, "prev": 3, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 2, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 2, "prev": 3, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 2, "prev": 3, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 2, "prev": 3, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 2, "prev": 3, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 4, "prev": 7, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 3, "prev": 4, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "BUF", "name": "Buffalo Bills", "rank": 3, "prev": 2, "move": -1, "average": 3.1, "range_best": 2, "range_worst": 5, "desc": "A 26-24 loss at New England, where the Patriots stopped Josh Allen on two straight sneaks at the 1-yard line, handed Buffalo a season sweep and its second defeat. Writers worry about Allen's recent accuracy and interceptions, but most still see a Super Bowl roster in control of the AFC East. Sunday night in Green Bay is the chance to answer.", "outlets": [{"name": "NFL.com", "rank": 5, "prev": 2, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 3, "prev": 1, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 3, "prev": 2, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 3, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 3, "prev": 1, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 4, "prev": 2, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 3, "prev": 2, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 3, "prev": 2, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 2, "prev": 2, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 2, "prev": 2, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "KC", "name": "Kansas City Chiefs", "rank": 4, "prev": 5, "move": 1, "average": 4.4, "range_best": 3, "range_worst": 8, "desc": "The Chiefs won 17-10 at the Rams behind a defense that has held five straight opponents to 13 points or fewer, and writers say Kansas City looks like a January problem again. Patrick Mahomes threw two ugly interceptions but sealed the game with a first-down scramble. A trip to Cincinnati comes next.", "outlets": [{"name": "NFL.com", "rank": 3, "prev": 3, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 5, "prev": 7, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 5, "prev": 7, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 8, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 4, "prev": 4, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 3, "prev": 4, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 4, "prev": 4, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 5, "prev": 6, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 3, "prev": 4, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 4, "prev": 5, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "MIN", "name": "Minnesota Vikings", "rank": 5, "prev": 8, "move": 3, "average": 6.0, "range_best": 4, "range_worst": 7, "desc": "Justin Jefferson erupted for 219 yards as Kirk Cousins and the Vikings piled up 499 yards in a 30-17 win over Carolina, and writers see an offense finally catching up to the defense. The bad news arrived Tuesday: edge rusher Andrew Van Ginkel needs season-ending shoulder surgery. Minnesota plays at New England on Thursday night.", "outlets": [{"name": "NFL.com", "rank": 4, "prev": 7, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 7, "prev": 9, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 7, "prev": 10, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 5, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 7, "prev": 8, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 6, "prev": 7, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 6, "prev": 9, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 4, "prev": 10, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 7, "prev": 6, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 7, "prev": 8, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "DET", "name": "Detroit Lions", "rank": 6, "prev": 7, "move": 1, "average": 6.2, "range_best": 5, "range_worst": 9, "desc": "Detroit ground out a 20-12 win in Atlanta with help from an improving defense, but the injuries are the story. Left tackle Penei Sewell sprained his MCL and is likely out for the rest of the regular season, and running back Jahmyr Gibbs left with an ankle injury he says is not serious. The Titans visit next.", "outlets": [{"name": "NFL.com", "rank": 6, "prev": 5, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 6, "prev": 8, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 6, "prev": 8, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 6, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 5, "prev": 5, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 5, "prev": 5, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 5, "prev": 7, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 6, "prev": 9, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 8, "prev": 9, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 9, "prev": 9, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "DEN", "name": "Denver Broncos", "rank": 7, "prev": 9, "move": 2, "average": 6.4, "range_best": 4, "range_worst": 10, "desc": "Bo Nix threw three touchdown passes as Denver answered its Black Friday flop with a 41-10 rout of Miami. Writers praise the defense and the unbeaten home record but caution that the opponent was weak and that road struggles and offensive inconsistency linger. A visit to the Jets comes next, with the AFC's top seed still in reach.", "outlets": [{"name": "NFL.com", "rank": 7, "prev": 10, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 4, "prev": 6, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 4, "prev": 6, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 4, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 6, "prev": 7, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 7, "prev": 9, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 7, "prev": 8, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 10, "prev": 13, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 9, "prev": 11, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 6, "prev": 7, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "JAX", "name": "Jacksonville Jaguars", "rank": 8, "prev": 4, "move": -4, "average": 7.8, "range_best": 5, "range_worst": 10, "desc": "The Jaguars faded in the Chicago rain, losing 27-9 as Trevor Lawrence threw three interceptions, their second loss in three games. Writers question whether Jacksonville can beat good teams, while noting that Parker Washington, Bhayshul Tuten, and Brenton Strange all missed the game. A Monday night visit from Pittsburgh is the next test.", "outlets": [{"name": "NFL.com", "rank": 8, "prev": 6, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 9, "prev": 5, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 8, "prev": 4, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 10, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 8, "prev": 6, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 8, "prev": 6, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 8, "prev": 5, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 9, "prev": 5, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 5, "prev": 3, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 5, "prev": 3, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "SEA", "name": "Seattle Seahawks", "rank": 9, "prev": 11, "move": 2, "average": 9.5, "range_best": 6, "range_worst": 15, "desc": "Seattle snapped out of its slump with a 36-10 Monday night rout of Dallas, scoring on the ground early and swarming Dak Prescott. Writers are encouraged, though the opponent was a mess and Sam Darnold still has doubters, now without injured backup Drew Lock behind him. The Giants visit next, and two games with the Rams loom large.", "outlets": [{"name": "NFL.com", "rank": 9, "prev": 14, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 10, "prev": 11, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 11, "prev": 12, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 7, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 9, "prev": 11, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 10, "prev": 11, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 10, "prev": 11, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 8, "prev": 7, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 6, "prev": 10, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 15, "prev": 14, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "CIN", "name": "Cincinnati Bengals", "rank": 10, "prev": 6, "move": -4, "average": 10.4, "range_best": 8, "range_worst": 14, "desc": "Cleveland sacked Joe Burrow five times in a 27-10 win that dropped the Bengals out of first place in the AFC North. Writers say the missing run game and Tee Higgins' absence have made the offense too predictable, even with Burrow and Ja'Marr Chase still producing. The Chiefs come to town with the division race tight.", "outlets": [{"name": "NFL.com", "rank": 13, "prev": 8, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 8, "prev": 4, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 9, "prev": 5, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 14, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 12, "prev": 9, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 9, "prev": 8, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 9, "prev": 6, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 12, "prev": 8, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 10, "prev": 5, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 8, "prev": 6, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "LAR", "name": "Los Angeles Rams", "rank": 11, "prev": 10, "move": -1, "average": 11.4, "range_best": 7, "range_worst": 15, "desc": "The Rams' five-game winning streak ended in a 17-10 loss to Kansas City that showed how limited the offense is without receivers Puka Nacua and Davante Adams. The defense remains stout and Blake Corum has carried the run game, but writers wonder if that is enough. A trip to San Francisco opens a demanding stretch.", "outlets": [{"name": "NFL.com", "rank": 15, "prev": 11, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 13, "prev": 10, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 10, "prev": 11, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 9, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 13, "prev": 12, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 11, "prev": 10, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 11, "prev": 10, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 7, "prev": 4, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 11, "prev": 8, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 14, "prev": 11, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "PIT", "name": "Pittsburgh Steelers", "rank": 12, "prev": 14, "move": 2, "average": 12.0, "range_best": 10, "range_worst": 14, "desc": "Chris Boswell's field goal beat Houston 13-10 and moved Pittsburgh into first place in the AFC North, its second straight win since moving on from Aaron Rodgers. Writers credit a stifling defense, Mike McCarthy's steady hand, and Mason Rudolph's downfield throwing, though the offense remains limited. A Monday night trip to Jacksonville is the next measuring stick.", "outlets": [{"name": "NFL.com", "rank": 10, "prev": 12, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 11, "prev": 14, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 12, "prev": 13, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 12, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 14, "prev": 15, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 13, "prev": 14, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 12, "prev": 14, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 14, "prev": 20, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 12, "prev": 12, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 10, "prev": 13, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "NYG", "name": "New York Giants", "rank": 13, "prev": 11, "move": -2, "average": 13.6, "range_best": 11, "range_worst": 19, "desc": "New York traded punches with the 49ers before falling 33-23, and writers say the Giants can hang with anyone but also showed their limits. The run game stalled without Cam Skattebo, the pass rush went quiet, and J.J. McCarthy mixed big plays with two interceptions. A trip to Seattle comes next as they try to protect their NFC East lead.", "outlets": [{"name": "NFL.com", "rank": 11, "prev": 9, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 15, "prev": 12, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 15, "prev": 9, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 19, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 11, "prev": 10, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 14, "prev": 13, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 14, "prev": 12, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 11, "prev": 11, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 15, "prev": 13, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 11, "prev": 12, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "GB", "name": "Green Bay Packers", "rank": 14, "prev": 13, "move": -1, "average": 13.8, "range_best": 10, "range_worst": 17, "desc": "Jordan Love threw for 344 yards and three touchdowns in a 33-20 win at New Orleans, with Christian Watson and Matthew Golden stretching the field. The worry is up front: the Saints ran for 246 yards, and the Packers still struggle to run the ball consistently. Buffalo visits Sunday night.", "outlets": [{"name": "NFL.com", "rank": 16, "prev": 15, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 14, "prev": 15, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 16, "prev": 14, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 11, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 10, "prev": 13, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 12, "prev": 12, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 13, "prev": 13, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 16, "prev": 12, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 13, "prev": 14, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 17, "prev": 17, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "CLE", "name": "Cleveland Browns", "rank": 15, "prev": 18, "move": 3, "average": 14.1, "range_best": 12, "range_worst": 16, "desc": "Shedeur Sanders threw two touchdown passes and led the team in rushing as Cleveland stunned Cincinnati 27-10, and the mood has flipped from doom to belief. The cost was steep, with linebacker Carson Schwesinger lost for the season to a leg injury. The Browns host Atlanta with the AFC North suddenly within reach.", "outlets": [{"name": "NFL.com", "rank": 12, "prev": 18, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 12, "prev": 13, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 13, "prev": 16, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 13, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 15, "prev": 18, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 15, "prev": 17, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 16, "prev": 20, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 13, "prev": 22, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 16, "prev": 20, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 16, "prev": 19, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "NE", "name": "New England Patriots", "rank": 16, "prev": 19, "move": 3, "average": 14.9, "range_best": 13, "range_worst": 16, "desc": "Tommy DeVito threw two touchdown passes in a 26-24 win over Buffalo, giving the Patriots a season sweep of the Bills while Drake Maye heals. Writers who had counted New England out are taking it seriously again, though the schedule turns tough. The Vikings visit Thursday night, followed by the Chiefs.", "outlets": [{"name": "NFL.com", "rank": 14, "prev": 21, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 16, "prev": 18, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 14, "prev": 18, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 16, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 16, "prev": 19, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 16, "prev": 19, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 15, "prev": 17, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 15, "prev": 25, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 14, "prev": 17, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 13, "prev": 16, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "CAR", "name": "Carolina Panthers", "rank": 17, "prev": 15, "move": -2, "average": 16.6, "range_best": 12, "range_worst": 18, "desc": "Minnesota overwhelmed the Panthers 30-17, and writers say Carolina flunked a chance to prove it is more than the best team in a weak division. Bryce Young and the offense have been bright spots, but the defense was porous. The Panthers still lead the NFC South by two games and host New Orleans next.", "outlets": [{"name": "NFL.com", "rank": 17, "prev": 13, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 17, "prev": 16, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 17, "prev": 15, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 15, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 17, "prev": 14, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 18, "prev": 16, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 17, "prev": 15, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 18, "prev": 16, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 18, "prev": 16, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 12, "prev": 10, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "HOU", "name": "Houston Texans", "rank": 18, "prev": 16, "move": -2, "average": 18.7, "range_best": 17, "range_worst": 23, "desc": "A 13-10 loss at Pittsburgh left the Texans' playoff hopes hanging by a thread, and the late defensive decisions drew heavy criticism. Writers say the climb back from an 0-4 start was impressive, but the offense and defense rarely click at the same time. Houston visits Washington next with almost no margin for error.", "outlets": [{"name": "NFL.com", "rank": 18, "prev": 16, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 18, "prev": 17, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 20, "prev": 19, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 20, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 18, "prev": 17, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 17, "prev": 15, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 18, "prev": 16, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 23, "prev": 14, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 17, "prev": 15, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 18, "prev": 15, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "LV", "name": "Las Vegas Raiders", "rank": 19, "prev": 20, "move": 1, "average": 19.6, "range_best": 17, "range_worst": 22, "desc": "The Raiders return from their bye still riding Fernando Mendoza's first win, and writers see a bright future with the rookie quarterback and coach Klint Kubiak. The playoff path is a long shot, and the run game and run defense remain real problems. A home date with the Chargers opens a friendlier stretch.", "outlets": [{"name": "NFL.com", "rank": 19, "prev": 17, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 22, "prev": 22, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 18, "prev": 20, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 17, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 21, "prev": 21, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 20, "prev": 21, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 19, "prev": 18, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 17, "prev": 17, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 21, "prev": 22, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 22, "prev": 20, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "WAS", "name": "Washington Commanders", "rank": 20, "prev": 17, "move": -3, "average": 20.1, "range_best": 18, "range_worst": 26, "desc": "The Commanders fell flat in a 27-20 loss at Tennessee and lost Jayden Daniels to another ankle injury, draining the momentum from their recent surge. Frustration spilled out in the locker room, and writers raise questions about Dan Quinn's future. Daniels' status is the story heading into Sunday's visit from Houston.", "outlets": [{"name": "NFL.com", "rank": 26, "prev": 19, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 19, "prev": 19, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 19, "prev": 17, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 18, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 20, "prev": 16, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 19, "prev": 18, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 21, "prev": 19, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 19, "prev": 15, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 20, "prev": 19, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 20, "prev": 18, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "TB", "name": "Tampa Bay Buccaneers", "rank": 21, "prev": 22, "move": 1, "average": 20.8, "range_best": 19, "range_worst": 23, "desc": "Bucky Irving carried a career-high 30 times as Tampa Bay beat the Chargers 20-12 and snapped a three-game losing streak. Writers like the run-first identity but stress that the win came against a struggling opponent and that the passing game has lagged. A trip to Baltimore starts a closing stretch that keeps a slim NFC South chance alive.", "outlets": [{"name": "NFL.com", "rank": 20, "prev": 20, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 21, "prev": 21, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 23, "prev": 24, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 21, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 19, "prev": 20, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 22, "prev": 22, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 22, "prev": 23, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 22, "prev": 23, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 19, "prev": 18, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 19, "prev": 21, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "DAL", "name": "Dallas Cowboys", "rank": 22, "prev": 21, "move": -1, "average": 22.5, "range_best": 20, "range_worst": 26, "desc": "A 36-10 loss in Seattle, marked by a rash of offsides penalties and another defensive collapse, has the mood around the Cowboys at rock bottom. Dak Prescott and the offense have been productive this season, but writers see the playoffs slipping away and question Brian Schottenheimer's job security. Dallas has a bye this week.", "outlets": [{"name": "NFL.com", "rank": 25, "prev": 24, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 20, "prev": 20, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 21, "prev": 22, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 26, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 23, "prev": 23, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 21, "prev": 20, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 20, "prev": 21, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 26, "prev": 18, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 22, "prev": 21, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 21, "prev": 22, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "NYJ", "name": "New York Jets", "rank": 23, "prev": 24, "move": 1, "average": 23.5, "range_best": 21, "range_worst": 26, "desc": "The Jets come out of their bye on a two-game winning streak, with rookie pass rusher David Bailey a clear bright spot. Writers are not buying a playoff run, since both wins came against one-win opponents and Aaron Glenn's future is still in question. Denver's visit will show how much progress is real.", "outlets": [{"name": "NFL.com", "rank": 21, "prev": 22, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 23, "prev": 23, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 22, "prev": 23, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 22, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 26, "prev": 26, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 25, "prev": 25, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 25, "prev": 25, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 24, "prev": 21, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 24, "prev": 24, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 23, "prev": 26, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "PHI", "name": "Philadelphia Eagles", "rank": 24, "prev": 23, "move": -1, "average": 24.5, "range_best": 21, "range_worst": 28, "desc": "Joe Milton III threw two fourth-quarter interceptions and the defense gave up 39 points in a one-point loss at Arizona, a collapse that cooled the buzz from a two-game winning streak. Writers now look ahead to big offseason questions about Nick Sirianni, Jalen Hurts, and the roster. The Colts visit next.", "outlets": [{"name": "NFL.com", "rank": 28, "prev": 23, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 24, "prev": 24, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 26, "prev": 21, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 24, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 22, "prev": 22, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 23, "prev": 23, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 24, "prev": 22, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 21, "prev": 19, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 27, "prev": 26, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 26, "prev": 25, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "BAL", "name": "Baltimore Ravens", "rank": 25, "prev": 25, "move": 0, "average": 25.6, "range_best": 23, "range_worst": 30, "desc": "The Ravens return from their bye on a seven-game losing streak, and writers describe a lost season for a team that opened with Super Bowl hopes. Lamar Jackson's injuries and future hang over everything, and the defense has underachieved. A home game against Tampa Bay is the first chance for Jesse Minter to stop the slide.", "outlets": [{"name": "NFL.com", "rank": 30, "prev": 27, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 26, "prev": 26, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 24, "prev": 25, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 25, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 27, "prev": 27, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 26, "prev": 26, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 23, "prev": 24, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 25, "prev": 24, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 23, "prev": 23, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 27, "prev": 27, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "ARI", "name": "Arizona Cardinals", "rank": 26, "prev": 29, "move": 3, "average": 26.1, "range_best": 20, "range_worst": 29, "desc": "Kedon Slovis, the team's fifth starting quarterback this season, threw for 309 yards and three touchdowns in a wild 39-38 comeback over Philadelphia. Rookie receivers Reggie Virgil and Harrison Wallace III each topped 100 yards, giving writers a glimpse of a fun future in an otherwise rough year. The Cardinals now head into a late bye.", "outlets": [{"name": "NFL.com", "rank": 27, "prev": 31, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 28, "prev": 28, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 25, "prev": 29, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 23, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 29, "prev": 30, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 27, "prev": 28, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 26, "prev": 28, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 20, "prev": 31, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 28, "prev": 29, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 28, "prev": 29, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "ATL", "name": "Atlanta Falcons", "rank": 27, "prev": 26, "move": -1, "average": 26.5, "range_best": 24, "range_worst": 30, "desc": "Michael Penix Jr. hurt his throwing shoulder early in a 20-12 loss to Detroit, and the Falcons have now dropped five straight. Andy Dalton kept them competitive, but writers say the offense has a very low ceiling and the quarterback picture is unsettled. A trip to Cleveland comes next.", "outlets": [{"name": "NFL.com", "rank": 29, "prev": 28, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 25, "prev": 25, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 30, "prev": 28, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 28, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 25, "prev": 25, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 24, "prev": 24, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 27, "prev": 26, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 27, "prev": 29, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 25, "prev": 25, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 25, "prev": 24, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "NO", "name": "New Orleans Saints", "rank": 28, "prev": 27, "move": -1, "average": 27.3, "range_best": 24, "range_worst": 30, "desc": "The Saints finally found a run game, piling up 246 yards with Travis Etienne Jr. and Audric Estime both topping 100, but still lost 33-20 to Green Bay. Spencer Rattler showed some promise, yet a fourth straight defeat has writers questioning Kellen Moore's future. A visit to Carolina is next.", "outlets": [{"name": "NFL.com", "rank": 24, "prev": 30, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 27, "prev": 27, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 29, "prev": 27, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 29, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 24, "prev": 24, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 28, "prev": 27, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 29, "prev": 27, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 30, "prev": 27, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 29, "prev": 28, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 24, "prev": 23, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "TEN", "name": "Tennessee Titans", "rank": 29, "prev": 30, "move": 1, "average": 28.1, "range_best": 23, "range_worst": 31, "desc": "Cam Ward and rookie receiver Carnell Tate, who piled up 187 yards, led a 27-20 upset of Washington that has writers excited about what comes next. Ward's steady growth over the past month is the headline, though the Titans are already out of playoff contention and the defense has often lagged. A trip to Detroit awaits.", "outlets": [{"name": "NFL.com", "rank": 23, "prev": 26, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 29, "prev": 32, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 28, "prev": 31, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 27, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 28, "prev": 29, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 29, "prev": 32, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 28, "prev": 29, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 28, "prev": 26, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 31, "prev": 31, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 30, "prev": 31, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "IND", "name": "Indianapolis Colts", "rank": 30, "prev": 28, "move": -2, "average": 28.3, "range_best": 22, "range_worst": 30, "desc": "The Colts return from their bye with the focus squarely on Anthony Richardson, who looked sharper in his first start back before the break. The rest of the picture is grim, with seven losses in the past eight games and big decisions ahead on the coaching staff and roster. A visit to Philadelphia is next.", "outlets": [{"name": "NFL.com", "rank": 22, "prev": 25, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 30, "prev": 29, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 27, "prev": 26, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 30, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 30, "prev": 28, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 30, "prev": 29, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 30, "prev": 30, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 29, "prev": 28, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 26, "prev": 27, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 29, "prev": 28, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "MIA", "name": "Miami Dolphins", "rank": 31, "prev": 31, "move": 0, "average": 31.3, "range_best": 31, "range_worst": 32, "desc": "Denver crushed the Dolphins 41-10, and writers say the offense has been uncompetitive without injured quarterback Malik Willis. Young players offer some encouragement for a team in the early stages of a rebuild, but there is little else to hold onto. Willis is eligible to return as the Bears come to town.", "outlets": [{"name": "NFL.com", "rank": 32, "prev": 29, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 31, "prev": 30, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 31, "prev": 32, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 31, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 32, "prev": 32, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 31, "prev": 30, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 31, "prev": 31, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 31, "prev": 30, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 32, "prev": 30, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 31, "prev": 30, "url": "https://kalshi.com/nfl/power-rankings"}]}, {"abbr": "LAC", "name": "Los Angeles Chargers", "rank": 32, "prev": 32, "move": 0, "average": 31.6, "range_best": 30, "range_worst": 32, "desc": "The Chargers fired offensive coordinator Mike McDaniel after a 20-12 loss in Tampa Bay, a game that included two more Justin Herbert interceptions. Writers call this the season's biggest letdown for a team that made the playoffs the past two years, with larger changes now openly discussed. A trip to Las Vegas is next.", "outlets": [{"name": "NFL.com", "rank": 31, "prev": 32, "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"}, {"name": "CBS Sports", "rank": 32, "prev": 31, "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"}, {"name": "ProFootballTalk", "rank": 32, "prev": 30, "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"}, {"name": "USA Today", "rank": 32, "prev": null, "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"}, {"name": "Fox Sports", "rank": 31, "prev": 31, "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"}, {"name": "ESPN", "rank": 32, "prev": 31, "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"}, {"name": "Bleacher Report", "rank": 32, "prev": 32, "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"}, {"name": "Sports Illustrated", "rank": 32, "prev": 32, "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"}, {"name": "Pro Football Network", "rank": 30, "prev": 32, "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"}, {"name": "Kalshi", "rank": 32, "prev": 32, "url": "https://kalshi.com/nfl/power-rankings"}]}]};
+
+// Signed-in readers see their own NFL team(s) first, then the top of the rankings.
+function favoriteNflAbbrs() {
+  try {
+    const acc = JSON.parse(localStorage.getItem('fs_account') || 'null');
+    const nfl = (acc && acc.teams && acc.teams.NFL) || [];
+    return nfl.map(t => {
+      const a = String(t.abbr || '').toUpperCase();
+      return a === 'WSH' ? 'WAS' : a;
+    }).filter(a => RANK_HISTORY[a]);
+  } catch (e) { return []; }
+}
+function startingTeams() {
+  const picks = favoriteNflAbbrs().slice(0, MAX_TEAMS);
+  const byRank = WEEK_DATA.teams.map(t => t.abbr);
+  for (const a of DEFAULT_TEAMS.concat(byRank)) {
+    if (picks.length >= MAX_TEAMS) break;
+    if (!picks.includes(a)) picks.push(a);
+  }
+  return picks;
+}
+
+let selectedTeams = startingTeams();
+let teamsTouched = false;
+// Account details can arrive a moment after the page loads.
+window.addEventListener('fs-account', () => {
+  if (teamsTouched) return;
+  selectedTeams = startingTeams();
+  buildSelectors();
+  drawChart();
+});
+
+// ── Logo helper ─────────────────────────────────────────────────
+function getLogoAbbr(abbr) {
+  if (abbr === 'WAS') return 'wsh';
+  return abbr.toLowerCase();
+}
+
+// ── Canvas chart ───────────────────────────────────────────────
+function drawChart() {
+  const canvas = document.getElementById('rankChart');
+  if (!canvas) return;
+  const dpr = window.devicePixelRatio || 1;
+  const W = canvas.clientWidth || canvas.parentElement.clientWidth;
+  const H = 300;
+  canvas.width = W * dpr;
+  canvas.height = H * dpr;
+  const ctx = canvas.getContext('2d');
+  ctx.scale(dpr, dpr);
+
+  // Layout
+  const pad = { top: 20, right: 24, bottom: 44, left: 48 };
+  const cw = W - pad.left - pad.right;
+  const ch = H - pad.top - pad.bottom;
+
+  // Dark mode detection
+  const isDark = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim().startsWith('#1') ||
+                 window.matchMedia('(prefers-color-scheme:dark)').matches;
+  const gridColor = isDark ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.08)';
+  const labelColor = isDark ? 'rgba(255,255,255,0.6)' : 'rgba(0,0,0,0.55)';
+  const axisLabelColor = isDark ? 'rgba(255,255,255,0.4)' : 'rgba(0,0,0,0.38)';
+
+  ctx.clearRect(0, 0, W, H);
+
+  // Y axis: rank 1-32, inverted so 1 is at top
+  const yMin = 1, yMax = 32;
+  function yPos(rank) {
+    return pad.top + (rank - yMin) / (yMax - yMin) * ch;
+  }
+  function xPos(week) {
+    return pad.left + (week - 1) / Math.max(WEEKS.length - 1, 1) * cw;
+  }
+
+  // Axis labels
+  ctx.save();
+  ctx.font = 'bold 11px system-ui,sans-serif';
+  ctx.fillStyle = axisLabelColor;
+  ctx.textAlign = 'center';
+  ctx.fillText('Week', pad.left + cw / 2, H - 2);
+  ctx.translate(13, pad.top + ch / 2);
+  ctx.rotate(-Math.PI / 2);
+  ctx.fillText('Rank', 0, 0);
+  ctx.restore();
+
+  // Grid lines at ranks 1,5,10,15,20,25,32
+  const gridRanks = [1,5,10,15,20,25,32];
+  ctx.strokeStyle = gridColor;
+  ctx.lineWidth = 1;
+  gridRanks.forEach(r => {
+    const y = yPos(r);
+    ctx.beginPath();
+    ctx.moveTo(pad.left, y);
+    ctx.lineTo(pad.left + cw, y);
+    ctx.stroke();
+    ctx.fillStyle = labelColor;
+    ctx.font = 'bold 12px system-ui,sans-serif';
+    ctx.textAlign = 'right';
+    ctx.fillText(r, pad.left - 7, y + 4);
+  });
+
+  // Week labels
+  WEEKS.forEach(w => {
+    const x = xPos(w);
+    ctx.fillStyle = labelColor;
+    ctx.font = 'bold 12px system-ui,sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('Wk ' + w, x, pad.top + ch + 18);
+    ctx.strokeStyle = gridColor;
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(x, pad.top + ch);
+    ctx.lineTo(x, pad.top + ch + 5);
+    ctx.stroke();
+  });
+
+  // Draw lines
+  selectedTeams.forEach((abbr, si) => {
+    if (!abbr || !RANK_HISTORY[abbr]) return;
+    const color = SLOT_COLORS[si];
+    const teamData = RANK_HISTORY[abbr];
+
+    const pts = WEEKS.filter(w => teamData[w] !== undefined)
+                     .map(w => ({ x: xPos(w), y: yPos(teamData[w]) }));
+    if (pts.length < 2) return;
+
+    ctx.shadowColor = color;
+    ctx.shadowBlur = 4;
+
+    ctx.beginPath();
+    ctx.moveTo(pts[0].x, pts[0].y);
+    pts.slice(1).forEach(p => ctx.lineTo(p.x, p.y));
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 2.5;
+    ctx.lineJoin = 'round';
+    ctx.stroke();
+
+    ctx.shadowBlur = 0;
+    pts.forEach(p => {
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, 4, 0, Math.PI * 2);
+      ctx.fillStyle = color;
+      ctx.fill();
+      ctx.strokeStyle = isDark ? '#1a1a1a' : '#fff';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+    });
+
+    const last = pts[pts.length - 1];
+    ctx.fillStyle = color;
+    ctx.font = 'bold 13px system-ui,sans-serif';
+    ctx.textAlign = last.x > W * 0.8 ? 'right' : 'left';
+    ctx.fillText(abbr, last.x + (last.x > W * 0.8 ? -10 : 10), last.y + 5);
+  });
+
+  ctx.shadowBlur = 0;
+}
+
+// ── Tooltip ───────────────────────────────────────────────────
+function setupTooltip() {
+  const canvas = document.getElementById('rankChart');
+  const tip = document.getElementById('chartTooltip');
+  if (!canvas || !tip) return;
+
+  const pad = { top: 20, right: 24, bottom: 44, left: 48 };
+
+  function getHit(mx, my) {
+    const W = canvas.clientWidth;
+    const H = 300;
+    const cw = W - pad.left - pad.right;
+    const ch = H - pad.top - pad.bottom;
+    const yMin = 1, yMax = 32;
+
+    function xPos(w) { return pad.left + (w - 1) / Math.max(WEEKS.length - 1, 1) * cw; }
+    function yPos(r) { return pad.top + (r - yMin) / (yMax - yMin) * ch; }
+
+    const SNAP = 14;
+    let best = null, bestDist = SNAP;
+
+    selectedTeams.forEach((abbr, si) => {
+      if (!abbr || !RANK_HISTORY[abbr]) return;
+      WEEKS.forEach(w => {
+        const rank = RANK_HISTORY[abbr][w];
+        if (rank === undefined) return;
+        const px = xPos(w), py = yPos(rank);
+        const d = Math.sqrt((mx - px) ** 2 + (my - py) ** 2);
+        if (d < bestDist) { bestDist = d; best = { abbr, w, rank, color: SLOT_COLORS[si] }; }
+      });
+    });
+    return best;
+  }
+
+  function onMove(e) {
+    const rect = canvas.getBoundingClientRect();
+    const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+    const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+    const mx = clientX - rect.left;
+    const my = clientY - rect.top;
+    const hit = getHit(mx, my);
+    if (hit) {
+      tip.textContent = `Week ${hit.w} · Rank ${hit.rank}`;
+      tip.style.opacity = '1';
+      tip.style.left = (mx + 12) + 'px';
+      tip.style.top = (my - 24) + 'px';
+      tip.style.background = hit.color;
+    } else {
+      tip.style.opacity = '0';
+    }
+  }
+
+  canvas.addEventListener('mousemove', onMove);
+  canvas.addEventListener('touchmove', onMove, { passive: true });
+  canvas.addEventListener('mouseleave', () => { tip.style.opacity = '0'; });
+}
+
+// ── Selectors ──────────────────────────────────────────────────
+const SORTED_ABBRS = [...TEAM_ABBRS].sort((a,b) => TEAM_NAMES_MAP[a].localeCompare(TEAM_NAMES_MAP[b]));
+
+function buildSelectors() {
+  const container = document.getElementById('team-selectors');
+  if (!container) return;
+  container.innerHTML = '';
+
+  // Prepend label
+  const label = document.createElement('span');
+  label.className = 'select-label';
+  label.textContent = 'Select up to 4 teams.';
+  container.appendChild(label);
+
+  SLOT_COLORS.forEach((color, i) => {
+    const slot = document.createElement('div');
+    slot.className = 'team-slot';
+    const dot = document.createElement('div');
+    dot.className = 'team-slot-dot';
+    dot.style.background = color;
+    const sel = document.createElement('select');
+    sel.setAttribute('aria-label', 'Team ' + (i+1));
+    sel.dataset.slot = i;
+
+    const noneOpt = document.createElement('option');
+    noneOpt.value = '';
+    noneOpt.textContent = 'Team ' + (i+1);
+    sel.appendChild(noneOpt);
+
+    SORTED_ABBRS.forEach(abbr => {
+      const opt = document.createElement('option');
+      opt.value = abbr;
+      opt.textContent = TEAM_NAMES_MAP[abbr];
+      if (abbr === selectedTeams[i]) opt.selected = true;
+      const otherSlots = selectedTeams.filter((_, j) => j !== i);
+      if (otherSlots.includes(abbr)) opt.disabled = true;
+      sel.appendChild(opt);
+    });
+
+    sel.addEventListener('change', () => {
+      teamsTouched = true;
+      selectedTeams[i] = sel.value;
+      buildSelectors();
+      drawChart();
+    });
+
+    slot.appendChild(dot);
+    slot.appendChild(sel);
+    container.appendChild(slot);
+  });
+}
+
+// ── Toggle expandable row ─────────────────────────────────────
+function toggleRow(mainRow) {
+  const detailRow = mainRow.nextElementSibling;
+  if (!detailRow || !detailRow.classList.contains('detail-row')) return;
+  const isExpanded = !detailRow.classList.contains('hidden');
+  if (isExpanded) {
+    detailRow.classList.add('hidden');
+    mainRow.classList.remove('row-expanded');
+  } else {
+    detailRow.classList.remove('hidden');
+    mainRow.classList.add('row-expanded');
+  }
+}
+
+// ── Rankings list ──────────────────────────────────────────────
+async function initRankings() {
+  const el = document.getElementById('rankings-full');
+  const data = WEEK_DATA;
+  if (!data || !data.teams) {
+    el.innerHTML = '<div style="color:var(--slate);font-family:var(--font-body);font-size:13px;">Rankings not yet available. Check back Tuesday.</div>';
+    return;
+  }
+
+  const updatedStr = data.updated ? new Date(data.updated).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}) : '';
+  const updatedLine = updatedStr
+    ? `<p style="font-family:var(--font-body);font-size:12px;color:var(--slate);margin-bottom:16px;">Updated ${updatedStr} &nbsp;·&nbsp; <span style="color:var(--orange);font-style:italic;">Click any row for a full breakdown</span></p>`
+    : '';
+
+  const hasAvg = data.teams.some(t => t.average !== undefined);
+  const hasRange = data.teams.some(t => t.range_best !== undefined || t.range_worst !== undefined);
+
+  const headerAvg = hasAvg ? '<th class="num avg">Avg</th>' : '';
+  const headerRange = hasRange ? '<th class="num range">Range</th>' : '';
+
+  const rows = data.teams.map((t, i) => {
+    let moveBadge;
+    if (t.move > 0) {
+      moveBadge = `<span class="move-badge up">↑ ${t.move}</span>`;
+    } else if (t.move < 0) {
+      moveBadge = `<span class="move-badge dn">↓ ${Math.abs(t.move)}</span>`;
+    } else {
+      moveBadge = `<span class="move-badge flat">—</span>`;
+    }
+
+    const avgCell = hasAvg ? `<td class="avg-col">${t.average !== undefined ? t.average.toFixed(1) : '—'}</td>` : '';
+    const rangeCell = hasRange ? `<td class="range-col">${t.range_best !== undefined ? t.range_best + ' to ' + t.range_worst : '—'}</td>` : '';
+
+    // Outlet pills for expanded row
+    let outletPills = '';
+    if (t.outlets && t.outlets.length) {
+      outletPills = t.outlets.map(o => {
+        const prevText = o.prev ? `prev #${o.prev}` : '';
+        const inner = `<span class="outlet-pill-rank">#${o.rank}</span>
+          <span class="outlet-pill-name">${escHtml(o.name)}</span>
+          ${prevText ? `<span class="outlet-pill-prev">${prevText}</span>` : ''}`;
+        return o.url
+          ? `<a href="${escHtml(o.url)}" class="outlet-pill" target="_blank" rel="noopener" title="Read the ${escHtml(o.name)} rankings">${inner}</a>`
+          : `<span class="outlet-pill">${inner}</span>`;
+      }).join('');
+    }
+
+    const logoAbbr = getLogoAbbr(t.abbr || t.name);
+    const logoUrl = `https://a.espncdn.com/i/teamlogos/nfl/500/${logoAbbr}.png`;
+
+    const descText = (t.desc && t.desc !== 'To be filled in later.') ? escHtml(t.desc) : '';
+
+    const mainRow = `<tr class="team-row" data-team="${escHtml(t.abbr || '')}" onclick="toggleRow(this)">
+      <td class="rank-col">${String(i+1).padStart(2,'0')}</td>
+      <td class="move-col">${moveBadge}</td>
+      <td class="team-col">
+        <div class="team-cell">
+          <span class="row-arrow">▶</span>
+          <img class="team-row-logo" src="${logoUrl}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+          ${escHtml(t.name)}<span data-fav-tag></span>
+        </div>
+      </td>
+      ${avgCell}
+      ${rangeCell}
+    </tr>`;
+
+    const detailRow = `<tr class="detail-row hidden">
+      <td colspan="5">
+        <div class="team-detail">
+          <img class="team-detail-logo" src="${logoUrl}" alt="${escHtml(t.name)} logo" onerror="this.style.display='none'">
+          <div class="team-detail-body">
+            ${descText ? `<p class="team-desc-text">${descText}</p>` : ''}
+            ${outletPills ? `<div class="outlet-section-label">Rankings by outlet</div><div class="outlet-grid">${outletPills}</div>` : ''}
+          </div>
+        </div>
+      </td>
+    </tr>`;
+
+    return mainRow + detailRow;
+  }).join('');
+
+  el.innerHTML = updatedLine + `
+    <table class="rankings-table">
+      <thead>
+        <tr>
+          <th class="num" style="width:48px;">#</th>
+          <th style="width:64px;"></th>
+          <th>Team</th>
+          ${headerAvg}
+          ${headerRange}
+        </tr>
+      </thead>
+      <tbody>${rows}</tbody>
+    </table>`;
+}
+
+// ── Init ──────────────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', () => {
+  buildSelectors();
+  drawChart();
+  setupTooltip();
+  initRankings();
+  window.addEventListener('resize', () => { drawChart(); setupTooltip(); });
+});
+</script>
+<script src="/js/chrome.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

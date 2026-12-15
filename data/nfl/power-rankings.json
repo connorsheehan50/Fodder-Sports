@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T12:00:00Z",
-  "week": 14,
+  "updated": "2026-12-15T12:00:00Z",
+  "week": 15,
   "season": 2026,
   "sources": [
     "NFL.com",
@@ -24,61 +24,49 @@
       "average": 1.0,
       "range_best": 1,
       "range_worst": 1,
-      "desc": "Brock Purdy threw four touchdown passes in a 33-23 win at the Giants, and writers call San Francisco the deepest, most complete team in football. The loss of right tackle Colton McKivitz to a broken ankle is the new concern, and staying healthy remains the open question. A home date with the Rams starts a stretch that also brings the Chiefs.",
+      "desc": "San Francisco beat the Rams 27-12 and has already clinched the NFC West, and writers say the 49ers are starting to feel like a team of destiny. Three of their final four opponents have four or fewer wins, a setup that favors the top seed and a big finish for running back Christian McCaffrey, who needs six more touchdowns to break his career high of 21. Next is a trip to face the Chargers.",
       "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 1,
-          "prev": 1,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
         {
           "name": "CBS Sports",
           "rank": 1,
-          "prev": 2,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "prev": 1,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
           "rank": 1,
           "prev": 1,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
           "rank": 1,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "prev": 1,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
           "rank": 1,
-          "prev": 2,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "prev": 1,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
           "rank": 1,
           "prev": 1,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
           "rank": 1,
           "prev": 1,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
           "rank": 1,
           "prev": 1,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 1,
-          "prev": 1,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
@@ -92,71 +80,59 @@
       "name": "Chicago Bears",
       "abbr": "CHI",
       "rank": 2,
-      "prev": 3,
-      "move": 1,
-      "average": 2.3,
+      "prev": 2,
+      "move": 0,
+      "average": 2.4,
       "range_best": 2,
-      "range_worst": 4,
-      "desc": "Chicago won its seventh straight, scoring 27 unanswered points in a rainy 27-9 rout of Jacksonville that writers praise for its physical edge. Caleb Williams and a takeaway-hungry defense are peaking together, though the defense still leans heavily on those turnovers. The Bears visit Miami next, then close against the Bills, Packers, Lions, and Vikings.",
+      "range_worst": 3,
+      "desc": "Chicago beat the Dolphins 29-23 and remains firmly in the mix for home-field advantage in the NFC. The knock is the road ahead, since the remaining opponents carry a .731 winning percentage, the toughest slate in the league. It starts with a game at Buffalo, where the Bears could become the first NFC North team to beat the Bills.",
       "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 2,
-          "prev": 4,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
         {
           "name": "CBS Sports",
           "rank": 2,
-          "prev": 3,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "prev": 2,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
           "rank": 2,
-          "prev": 3,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "prev": 2,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
           "rank": 2,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "prev": 2,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
           "rank": 2,
-          "prev": 3,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "prev": 2,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
-          "rank": 2,
-          "prev": 3,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "rank": 3,
+          "prev": 2,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
           "rank": 2,
-          "prev": 3,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "prev": 2,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 2,
-          "prev": 3,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 4,
-          "prev": 7,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "rank": 3,
+          "prev": 2,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
           "rank": 3,
-          "prev": 4,
+          "prev": 3,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -165,66 +141,54 @@
       "name": "Buffalo Bills",
       "abbr": "BUF",
       "rank": 3,
-      "prev": 2,
-      "move": -1,
-      "average": 3.1,
+      "prev": 3,
+      "move": 0,
+      "average": 2.6,
       "range_best": 2,
-      "range_worst": 5,
-      "desc": "A 26-24 loss at New England, where the Patriots stopped Josh Allen on two straight sneaks at the 1-yard line, handed Buffalo a season sweep and its second defeat. Writers worry about Allen's recent accuracy and interceptions, but most still see a Super Bowl roster in control of the AFC East. Sunday night in Green Bay is the chance to answer.",
+      "range_worst": 3,
+      "desc": "Buffalo rallied to beat Green Bay 40-37, and writers say quarterback Josh Allen is back to being Josh Allen. Rookie head coach Joe Brady earns praise for his game management and the way the offense finished, and the Bills hold their spot atop the AFC standings. The test comes right away, with the Bears visiting.",
       "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 5,
-          "prev": 2,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
         {
           "name": "CBS Sports",
           "rank": 3,
-          "prev": 1,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "prev": 3,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
           "rank": 3,
-          "prev": 2,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "prev": 3,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
           "rank": 3,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "prev": 3,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
           "rank": 3,
-          "prev": 1,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "prev": 3,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
-          "rank": 4,
-          "prev": 2,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "rank": 2,
+          "prev": 4,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
           "rank": 3,
-          "prev": 2,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "prev": 3,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 3,
-          "prev": 2,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
           "rank": 2,
-          "prev": 2,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "prev": 3,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
@@ -235,74 +199,62 @@
       ]
     },
     {
-      "name": "Kansas City Chiefs",
-      "abbr": "KC",
+      "name": "Detroit Lions",
+      "abbr": "DET",
       "rank": 4,
-      "prev": 5,
-      "move": 1,
-      "average": 4.4,
-      "range_best": 3,
-      "range_worst": 8,
-      "desc": "The Chiefs won 17-10 at the Rams behind a defense that has held five straight opponents to 13 points or fewer, and writers say Kansas City looks like a January problem again. Patrick Mahomes threw two ugly interceptions but sealed the game with a first-down scramble. A trip to Cincinnati comes next.",
+      "prev": 6,
+      "move": 2,
+      "average": 5.6,
+      "range_best": 4,
+      "range_worst": 9,
+      "desc": "Detroit beat the Titans 31-24, and the wins keep piling up for the Lions. The shared worry is a limping offense and a growing injury list, plus one suspension, after a game that was closer than the score. Next is a visit to Minnesota, where the Lions have lost six of eight.",
       "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 3,
-          "prev": 3,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
         {
           "name": "CBS Sports",
           "rank": 5,
-          "prev": 7,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "prev": 6,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
           "rank": 5,
-          "prev": 7,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "prev": 6,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 8,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "rank": 9,
+          "prev": 6,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
           "rank": 4,
-          "prev": 4,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "prev": 5,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
-          "rank": 3,
-          "prev": 4,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "rank": 4,
+          "prev": 5,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
           "rank": 4,
-          "prev": 4,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "prev": 5,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
           "rank": 5,
           "prev": 6,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 3,
-          "prev": 4,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
-          "rank": 4,
-          "prev": 5,
+          "rank": 9,
+          "prev": 9,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -311,144 +263,59 @@
       "name": "Minnesota Vikings",
       "abbr": "MIN",
       "rank": 5,
-      "prev": 8,
-      "move": 3,
+      "prev": 5,
+      "move": 0,
       "average": 6.0,
-      "range_best": 4,
-      "range_worst": 7,
-      "desc": "Justin Jefferson erupted for 219 yards as Kirk Cousins and the Vikings piled up 499 yards in a 30-17 win over Carolina, and writers see an offense finally catching up to the defense. The bad news arrived Tuesday: edge rusher Andrew Van Ginkel needs season-ending shoulder surgery. Minnesota plays at New England on Thursday night.",
-      "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 4,
-          "prev": 7,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
-          "name": "CBS Sports",
-          "rank": 7,
-          "prev": 9,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
-        },
-        {
-          "name": "Pro Football Talk",
-          "rank": 7,
-          "prev": 10,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 5,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 7,
-          "prev": 8,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 6,
-          "prev": 7,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 6,
-          "prev": 9,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
-          "rank": 4,
-          "prev": 10,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 7,
-          "prev": 6,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
-          "rank": 7,
-          "prev": 8,
-          "url": "https://kalshi.com/nfl/power-rankings"
-        }
-      ]
-    },
-    {
-      "name": "Detroit Lions",
-      "abbr": "DET",
-      "rank": 6,
-      "prev": 7,
-      "move": 1,
-      "average": 6.2,
       "range_best": 5,
-      "range_worst": 9,
-      "desc": "Detroit ground out a 20-12 win in Atlanta with help from an improving defense, but the injuries are the story. Left tackle Penei Sewell sprained his MCL and is likely out for the rest of the regular season, and running back Jahmyr Gibbs left with an ankle injury he says is not serious. The Titans visit next.",
+      "range_worst": 7,
+      "desc": "Minnesota edged New England 10-9, and several writers call the Vikings the dark horse to win the Super Bowl. Trust in quarterback Kirk Cousins this time of year is the open question, though he has been better at home. The Vikings play in Minneapolis in three of their next four games, starting with the Lions.",
       "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 6,
-          "prev": 5,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
         {
           "name": "CBS Sports",
           "rank": 6,
-          "prev": 8,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "prev": 7,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
           "rank": 6,
-          "prev": 8,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "prev": 7,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 6,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "rank": 7,
+          "prev": 5,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
-          "rank": 5,
-          "prev": 5,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "rank": 6,
+          "prev": 7,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
           "rank": 5,
-          "prev": 5,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "prev": 6,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
-          "rank": 5,
-          "prev": 7,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "rank": 6,
+          "prev": 6,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
           "rank": 6,
-          "prev": 9,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 8,
-          "prev": 9,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "prev": 4,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
-          "rank": 9,
-          "prev": 9,
+          "rank": 6,
+          "prev": 7,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -456,218 +323,60 @@
     {
       "name": "Denver Broncos",
       "abbr": "DEN",
-      "rank": 7,
-      "prev": 9,
-      "move": 2,
-      "average": 6.4,
+      "rank": 6,
+      "prev": 7,
+      "move": 1,
+      "average": 6.5,
       "range_best": 4,
       "range_worst": 10,
-      "desc": "Bo Nix threw three touchdown passes as Denver answered its Black Friday flop with a 41-10 rout of Miami. Writers praise the defense and the unbeaten home record but caution that the opponent was weak and that road struggles and offensive inconsistency linger. A visit to the Jets comes next, with the AFC's top seed still in reach.",
+      "desc": "Denver beat the Jets 24-22, extending its league-record streak to 17 straight one-score wins in the regular season. Writers say quarterback Bo Nix has a little Tim Tebow in him, though others wonder whether the Broncos would be better with someone else under center. Next is a game at the Raiders.",
       "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 7,
-          "prev": 10,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
         {
           "name": "CBS Sports",
           "rank": 4,
-          "prev": 6,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "prev": 4,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
           "rank": 4,
-          "prev": 6,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "prev": 4,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 4,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 6,
-          "prev": 7,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 7,
-          "prev": 9,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 7,
-          "prev": 8,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
-          "rank": 10,
-          "prev": 13,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 9,
-          "prev": 11,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
-          "rank": 6,
-          "prev": 7,
-          "url": "https://kalshi.com/nfl/power-rankings"
-        }
-      ]
-    },
-    {
-      "name": "Jacksonville Jaguars",
-      "abbr": "JAX",
-      "rank": 8,
-      "prev": 4,
-      "move": -4,
-      "average": 7.8,
-      "range_best": 5,
-      "range_worst": 10,
-      "desc": "The Jaguars faded in the Chicago rain, losing 27-9 as Trevor Lawrence threw three interceptions, their second loss in three games. Writers question whether Jacksonville can beat good teams, while noting that Parker Washington, Bhayshul Tuten, and Brenton Strange all missed the game. A Monday night visit from Pittsburgh is the next test.",
-      "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 8,
-          "prev": 6,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
-          "name": "CBS Sports",
-          "rank": 9,
-          "prev": 5,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
-        },
-        {
-          "name": "Pro Football Talk",
           "rank": 8,
           "prev": 4,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 10,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
-          "rank": 8,
+          "rank": 5,
           "prev": 6,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
-          "rank": 8,
-          "prev": 6,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 8,
-          "prev": 5,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
-          "rank": 9,
-          "prev": 5,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 5,
-          "prev": 3,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
-          "rank": 5,
-          "prev": 3,
-          "url": "https://kalshi.com/nfl/power-rankings"
-        }
-      ]
-    },
-    {
-      "name": "Seattle Seahawks",
-      "abbr": "SEA",
-      "rank": 9,
-      "prev": 11,
-      "move": 2,
-      "average": 9.5,
-      "range_best": 6,
-      "range_worst": 15,
-      "desc": "Seattle snapped out of its slump with a 36-10 Monday night rout of Dallas, scoring on the ground early and swarming Dak Prescott. Writers are encouraged, though the opponent was a mess and Sam Darnold still has doubters, now without injured backup Drew Lock behind him. The Giants visit next, and two games with the Rams loom large.",
-      "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 9,
-          "prev": 14,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
-          "name": "CBS Sports",
-          "rank": 10,
-          "prev": 11,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
-        },
-        {
-          "name": "Pro Football Talk",
-          "rank": 11,
-          "prev": 12,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 7,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 9,
-          "prev": 11,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 10,
-          "prev": 11,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 10,
-          "prev": 11,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
           "rank": 8,
           "prev": 7,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
-          "name": "Pro Football Network",
-          "rank": 6,
+          "name": "Bleacher Report",
+          "rank": 5,
+          "prev": 7,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 10,
           "prev": 10,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
-          "rank": 15,
-          "prev": 14,
+          "rank": 8,
+          "prev": 6,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -675,72 +384,304 @@
     {
       "name": "Cincinnati Bengals",
       "abbr": "CIN",
-      "rank": 10,
-      "prev": 6,
-      "move": -4,
-      "average": 10.4,
-      "range_best": 8,
-      "range_worst": 14,
-      "desc": "Cleveland sacked Joe Burrow five times in a 27-10 win that dropped the Bengals out of first place in the AFC North. Writers say the missing run game and Tee Higgins' absence have made the offense too predictable, even with Burrow and Ja'Marr Chase still producing. The Chiefs come to town with the division race tight.",
+      "rank": 7,
+      "prev": 10,
+      "move": 3,
+      "average": 7.2,
+      "range_best": 5,
+      "range_worst": 10,
+      "desc": "Cincinnati beat the Chiefs 30-20, even with quarterback Joe Burrow not at his sharpest, and the Bengals climbed three spots. The knock is inconsistency, since a run of four straight games with at least 34 points has given way to uneven football. Writers still see a dangerous playoff team and trust Burrow this time of year, and next is a game at the Panthers.",
       "outlets": [
         {
-          "name": "NFL.com",
-          "rank": 13,
+          "name": "CBS Sports",
+          "rank": 7,
           "prev": 8,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
-          "name": "CBS Sports",
+          "name": "Pro Football Talk",
           "rank": 8,
-          "prev": 4,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "prev": 9,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
+        },
+        {
+          "name": "USA Today",
+          "rank": 5,
+          "prev": 14,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 10,
+          "prev": 12,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 7,
+          "prev": 9,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 7,
+          "prev": 9,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 7,
+          "prev": 12,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 7,
+          "prev": 8,
+          "url": "https://kalshi.com/nfl/power-rankings"
+        }
+      ]
+    },
+    {
+      "name": "Kansas City Chiefs",
+      "abbr": "KC",
+      "rank": 7,
+      "prev": 4,
+      "move": -3,
+      "average": 7.2,
+      "range_best": 5,
+      "range_worst": 9,
+      "desc": "Kansas City lost 30-20 at Cincinnati, and writers say the Chiefs found a way to lose the kind of game they usually win. Quarterback Patrick Mahomes had a poor showing, and running back Kenneth Walker III has been held under 85 yards in three of his past five games, all losses. Writers still say they trust Mahomes this time of year, and the Patriots visit next.",
+      "outlets": [
+        {
+          "name": "CBS Sports",
+          "rank": 9,
+          "prev": 5,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
           "rank": 9,
           "prev": 5,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 14,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "rank": 6,
+          "prev": 8,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
-          "rank": 12,
+          "rank": 7,
+          "prev": 4,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 6,
+          "prev": 3,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 8,
+          "prev": 4,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 8,
+          "prev": 5,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 5,
+          "prev": 4,
+          "url": "https://kalshi.com/nfl/power-rankings"
+        }
+      ]
+    },
+    {
+      "name": "Jacksonville Jaguars",
+      "abbr": "JAX",
+      "rank": 9,
+      "prev": 8,
+      "move": -1,
+      "average": 8.1,
+      "range_best": 4,
+      "range_worst": 10,
+      "desc": "Jacksonville beat the Steelers 27-9, and the AFC South is effectively wrapped up. Quarterback Trevor Lawrence is the latest name on a growing injury list, and the chance to climb past the No. 3 seed is shrinking. Writers say the Jaguars need as many home playoff games as they can get, and next is a game at the Texans.",
+      "outlets": [
+        {
+          "name": "CBS Sports",
+          "rank": 8,
           "prev": 9,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
+        },
+        {
+          "name": "Pro Football Talk",
+          "rank": 7,
+          "prev": 8,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
+        },
+        {
+          "name": "USA Today",
+          "rank": 10,
+          "prev": 10,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 8,
+          "prev": 8,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
           "rank": 9,
           "prev": 8,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 10,
+          "prev": 8,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 9,
+          "prev": 9,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 4,
+          "prev": 5,
+          "url": "https://kalshi.com/nfl/power-rankings"
+        }
+      ]
+    },
+    {
+      "name": "Seattle Seahawks",
+      "abbr": "SEA",
+      "rank": 10,
+      "prev": 9,
+      "move": -1,
+      "average": 8.2,
+      "range_best": 4,
+      "range_worst": 10,
+      "desc": "Seattle has beaten the Cowboys and Giants by a combined 74-20 over the past week, and quarterback Sam Darnold posted a perfect 158.3 passer rating against Dallas. Writers say the Seahawks are earning back trust, with the lingering question being whether they can win on the road in the playoffs. They visit the struggling Eagles next.",
+      "outlets": [
+        {
+          "name": "CBS Sports",
+          "rank": 10,
+          "prev": 10,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
+        },
+        {
+          "name": "Pro Football Talk",
+          "rank": 10,
+          "prev": 11,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
+        },
+        {
+          "name": "USA Today",
+          "rank": 4,
+          "prev": 7,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 9,
+          "prev": 9,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 10,
+          "prev": 10,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
           "rank": 9,
-          "prev": 6,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "prev": 10,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 12,
+          "rank": 4,
           "prev": 8,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 10,
-          "prev": 5,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
-          "rank": 8,
-          "prev": 6,
+          "rank": 10,
+          "prev": 15,
+          "url": "https://kalshi.com/nfl/power-rankings"
+        }
+      ]
+    },
+    {
+      "name": "Cleveland Browns",
+      "abbr": "CLE",
+      "rank": 11,
+      "prev": 15,
+      "move": 4,
+      "average": 12.2,
+      "range_best": 11,
+      "range_worst": 13,
+      "desc": "Cleveland beat the Falcons 27-13, and writers are thrilled by quarterback Shedeur Sanders, who is completing nearly 75 percent of his passes without an interception. The Browns jumped four spots, though some analysts call the surge a bit of a mirage. Next is a game at the Giants.",
+      "outlets": [
+        {
+          "name": "CBS Sports",
+          "rank": 11,
+          "prev": 12,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
+        },
+        {
+          "name": "Pro Football Talk",
+          "rank": 12,
+          "prev": 13,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
+        },
+        {
+          "name": "USA Today",
+          "rank": 13,
+          "prev": 13,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 12,
+          "prev": 15,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 13,
+          "prev": 15,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 13,
+          "prev": 16,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 11,
+          "prev": 13,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 13,
+          "prev": 16,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -748,72 +689,60 @@
     {
       "name": "Los Angeles Rams",
       "abbr": "LAR",
-      "rank": 11,
-      "prev": 10,
+      "rank": 12,
+      "prev": 11,
       "move": -1,
-      "average": 11.4,
-      "range_best": 7,
-      "range_worst": 15,
-      "desc": "The Rams' five-game winning streak ended in a 17-10 loss to Kansas City that showed how limited the offense is without receivers Puka Nacua and Davante Adams. The defense remains stout and Blake Corum has carried the run game, but writers wonder if that is enough. A trip to San Francisco opens a demanding stretch.",
+      "average": 13.2,
+      "range_best": 11,
+      "range_worst": 16,
+      "desc": "Los Angeles lost 27-12 at San Francisco and went an entire game without a touchdown for the first time in two years. Writers say it feels like the end may be near for the Rams, who fell a spot to No. 12. Dallas visits next, and the question is what state this team is in six weeks from now.",
       "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 15,
-          "prev": 11,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
         {
           "name": "CBS Sports",
           "rank": 13,
-          "prev": 10,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "prev": 13,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
-          "rank": 10,
-          "prev": 11,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "rank": 11,
+          "prev": 10,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 9,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "rank": 11,
+          "prev": 9,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
-          "rank": 13,
-          "prev": 12,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "rank": 16,
+          "prev": 13,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
           "rank": 11,
-          "prev": 10,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "prev": 11,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
-          "rank": 11,
-          "prev": 10,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "rank": 16,
+          "prev": 11,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 7,
-          "prev": 4,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 11,
-          "prev": 8,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "rank": 12,
+          "prev": 7,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
-          "rank": 14,
-          "prev": 11,
+          "rank": 16,
+          "prev": 14,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -821,145 +750,60 @@
     {
       "name": "Pittsburgh Steelers",
       "abbr": "PIT",
-      "rank": 12,
-      "prev": 14,
-      "move": 2,
-      "average": 12.0,
-      "range_best": 10,
-      "range_worst": 14,
-      "desc": "Chris Boswell's field goal beat Houston 13-10 and moved Pittsburgh into first place in the AFC North, its second straight win since moving on from Aaron Rodgers. Writers credit a stifling defense, Mike McCarthy's steady hand, and Mason Rudolph's downfield throwing, though the offense remains limited. A Monday night trip to Jacksonville is the next measuring stick.",
-      "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 10,
-          "prev": 12,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
-          "name": "CBS Sports",
-          "rank": 11,
-          "prev": 14,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
-        },
-        {
-          "name": "Pro Football Talk",
-          "rank": 12,
-          "prev": 13,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 12,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 14,
-          "prev": 15,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 13,
-          "prev": 14,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 12,
-          "prev": 14,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
-          "rank": 14,
-          "prev": 20,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 12,
-          "prev": 12,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
-          "rank": 10,
-          "prev": 13,
-          "url": "https://kalshi.com/nfl/power-rankings"
-        }
-      ]
-    },
-    {
-      "name": "New York Giants",
-      "abbr": "NYG",
       "rank": 13,
-      "prev": 11,
-      "move": -2,
-      "average": 13.6,
+      "prev": 12,
+      "move": -1,
+      "average": 13.4,
       "range_best": 11,
-      "range_worst": 19,
-      "desc": "New York traded punches with the 49ers before falling 33-23, and writers say the Giants can hang with anyone but also showed their limits. The run game stalled without Cam Skattebo, the pass rush went quiet, and J.J. McCarthy mixed big plays with two interceptions. A trip to Seattle comes next as they try to protect their NFC East lead.",
+      "range_worst": 15,
+      "desc": "Pittsburgh lost 27-9 at Jacksonville, and writers keep pointing to how different the Steelers look on the road than at home. The offense has scored 35 points in the three games since quarterback Aaron Rodgers departed. Next is a home game against a Ravens team looking to spoil their season.",
       "outlets": [
         {
-          "name": "NFL.com",
-          "rank": 11,
-          "prev": 9,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
           "name": "CBS Sports",
-          "rank": 15,
-          "prev": 12,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "rank": 12,
+          "prev": 11,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
-          "rank": 15,
-          "prev": 9,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "rank": 13,
+          "prev": 12,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 19,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "rank": 15,
+          "prev": 12,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
-          "rank": 11,
-          "prev": 10,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "rank": 15,
+          "prev": 14,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
           "rank": 14,
           "prev": 13,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
-          "rank": 14,
+          "rank": 11,
           "prev": 12,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 11,
-          "prev": 11,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
           "rank": 15,
-          "prev": 13,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "prev": 14,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
-          "rank": 11,
-          "prev": 12,
+          "rank": 12,
+          "prev": 10,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -968,217 +812,59 @@
       "name": "Green Bay Packers",
       "abbr": "GB",
       "rank": 14,
-      "prev": 13,
-      "move": -1,
+      "prev": 14,
+      "move": 0,
       "average": 13.8,
-      "range_best": 10,
-      "range_worst": 17,
-      "desc": "Jordan Love threw for 344 yards and three touchdowns in a 33-20 win at New Orleans, with Christian Watson and Matthew Golden stretching the field. The worry is up front: the Saints ran for 246 yards, and the Packers still struggle to run the ball consistently. Buffalo visits Sunday night.",
+      "range_best": 11,
+      "range_worst": 18,
+      "desc": "Green Bay lost 40-37 to Buffalo after a 59-yard field goal attempt while up 10 backfired, and writers say coach Matt LaFleur may be on borrowed time. The offense is leaning hard on big plays, with receivers Christian Watson and Matthew Golden accounting for 51 percent of its production. Miami visits next.",
       "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 16,
-          "prev": 15,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
         {
           "name": "CBS Sports",
           "rank": 14,
-          "prev": 15,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "prev": 14,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
-          "rank": 16,
-          "prev": 14,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 11,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 10,
-          "prev": 13,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 12,
-          "prev": 12,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 13,
-          "prev": 13,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
-          "rank": 16,
-          "prev": 12,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 13,
-          "prev": 14,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
           "rank": 17,
-          "prev": 17,
-          "url": "https://kalshi.com/nfl/power-rankings"
-        }
-      ]
-    },
-    {
-      "name": "Cleveland Browns",
-      "abbr": "CLE",
-      "rank": 15,
-      "prev": 18,
-      "move": 3,
-      "average": 14.1,
-      "range_best": 12,
-      "range_worst": 16,
-      "desc": "Shedeur Sanders threw two touchdown passes and led the team in rushing as Cleveland stunned Cincinnati 27-10, and the mood has flipped from doom to belief. The cost was steep, with linebacker Carson Schwesinger lost for the season to a leg injury. The Browns host Atlanta with the AFC North suddenly within reach.",
-      "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 12,
-          "prev": 18,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
+          "prev": 16,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
-          "name": "CBS Sports",
+          "name": "USA Today",
+          "rank": 12,
+          "prev": 11,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 11,
+          "prev": 10,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 12,
+          "prev": 12,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
           "rank": 12,
           "prev": 13,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
-        },
-        {
-          "name": "Pro Football Talk",
-          "rank": 13,
-          "prev": 16,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 13,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 15,
-          "prev": 18,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 15,
-          "prev": 17,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 16,
-          "prev": 20,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 13,
-          "prev": 22,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 16,
-          "prev": 20,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
-          "rank": 16,
-          "prev": 19,
-          "url": "https://kalshi.com/nfl/power-rankings"
-        }
-      ]
-    },
-    {
-      "name": "New England Patriots",
-      "abbr": "NE",
-      "rank": 16,
-      "prev": 19,
-      "move": 3,
-      "average": 14.9,
-      "range_best": 13,
-      "range_worst": 16,
-      "desc": "Tommy DeVito threw two touchdown passes in a 26-24 win over Buffalo, giving the Patriots a season sweep of the Bills while Drake Maye heals. Writers who had counted New England out are taking it seriously again, though the schedule turns tough. The Vikings visit Thursday night, followed by the Chiefs.",
-      "outlets": [
-        {
-          "name": "NFL.com",
           "rank": 14,
-          "prev": 21,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
-          "name": "CBS Sports",
-          "rank": 16,
-          "prev": 18,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
-        },
-        {
-          "name": "Pro Football Talk",
-          "rank": 14,
-          "prev": 18,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 16,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 16,
-          "prev": 19,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 16,
-          "prev": 19,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 15,
-          "prev": 17,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
-          "rank": 15,
-          "prev": 25,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 14,
-          "prev": 17,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
-          "rank": 13,
           "prev": 16,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 18,
+          "prev": 17,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -1186,218 +872,182 @@
     {
       "name": "Carolina Panthers",
       "abbr": "CAR",
-      "rank": 17,
-      "prev": 15,
-      "move": -2,
-      "average": 16.6,
-      "range_best": 12,
-      "range_worst": 18,
-      "desc": "Minnesota overwhelmed the Panthers 30-17, and writers say Carolina flunked a chance to prove it is more than the best team in a weak division. Bryce Young and the offense have been bright spots, but the defense was porous. The Panthers still lead the NFC South by two games and host New Orleans next.",
+      "rank": 15,
+      "prev": 17,
+      "move": 2,
+      "average": 14.5,
+      "range_best": 11,
+      "range_worst": 17,
+      "desc": "Carolina beat the Saints 52-35 and is on track to win the NFC South and host a playoff game. The knock is inconsistency, since the Panthers are allowing 37 points per game at home even as they score 31.7. Cincinnati visits next.",
       "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 17,
-          "prev": 13,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
         {
           "name": "CBS Sports",
           "rank": 17,
-          "prev": 16,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "prev": 17,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
-          "rank": 17,
-          "prev": 15,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "rank": 14,
+          "prev": 17,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 15,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "rank": 14,
+          "prev": 15,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
-          "rank": 17,
-          "prev": 14,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "rank": 14,
+          "prev": 17,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
-          "rank": 18,
-          "prev": 16,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 17,
-          "prev": 15,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
-          "rank": 18,
-          "prev": 16,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 18,
-          "prev": 16,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
-          "rank": 12,
-          "prev": 10,
-          "url": "https://kalshi.com/nfl/power-rankings"
-        }
-      ]
-    },
-    {
-      "name": "Houston Texans",
-      "abbr": "HOU",
-      "rank": 18,
-      "prev": 16,
-      "move": -2,
-      "average": 18.7,
-      "range_best": 17,
-      "range_worst": 23,
-      "desc": "A 13-10 loss at Pittsburgh left the Texans' playoff hopes hanging by a thread, and the late defensive decisions drew heavy criticism. Writers say the climb back from an 0-4 start was impressive, but the offense and defense rarely click at the same time. Houston visits Washington next with almost no margin for error.",
-      "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 18,
-          "prev": 16,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
-          "name": "CBS Sports",
-          "rank": 18,
-          "prev": 17,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
-        },
-        {
-          "name": "Pro Football Talk",
-          "rank": 20,
-          "prev": 19,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 20,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 18,
-          "prev": 17,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 17,
-          "prev": 15,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 18,
-          "prev": 16,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
-          "rank": 23,
-          "prev": 14,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 17,
-          "prev": 15,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
-          "rank": 18,
-          "prev": 15,
-          "url": "https://kalshi.com/nfl/power-rankings"
-        }
-      ]
-    },
-    {
-      "name": "Las Vegas Raiders",
-      "abbr": "LV",
-      "rank": 19,
-      "prev": 20,
-      "move": 1,
-      "average": 19.6,
-      "range_best": 17,
-      "range_worst": 22,
-      "desc": "The Raiders return from their bye still riding Fernando Mendoza's first win, and writers see a bright future with the rookie quarterback and coach Klint Kubiak. The playoff path is a long shot, and the run game and run defense remain real problems. A home date with the Chargers opens a friendlier stretch.",
-      "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 19,
-          "prev": 17,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
-          "name": "CBS Sports",
-          "rank": 22,
-          "prev": 22,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
-        },
-        {
-          "name": "Pro Football Talk",
-          "rank": 18,
-          "prev": 20,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 17,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 21,
-          "prev": 21,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 20,
-          "prev": 21,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 19,
+          "rank": 16,
           "prev": 18,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 14,
+          "prev": 17,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 17,
-          "prev": 17,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 21,
-          "prev": 22,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "rank": 16,
+          "prev": 18,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
-          "rank": 22,
-          "prev": 20,
+          "rank": 11,
+          "prev": 12,
+          "url": "https://kalshi.com/nfl/power-rankings"
+        }
+      ]
+    },
+    {
+      "name": "New York Giants",
+      "abbr": "NYG",
+      "rank": 16,
+      "prev": 13,
+      "move": -3,
+      "average": 15.0,
+      "range_best": 13,
+      "range_worst": 19,
+      "desc": "New York lost 38-10 to Seattle and has allowed 101 points over the past three games. Writers say the Giants are not ready to compete with the best teams in the conference, and edge rusher Kayvon Thibodeaux and others have lashed out at the criticism. Cleveland visits next.",
+      "outlets": [
+        {
+          "name": "CBS Sports",
+          "rank": 15,
+          "prev": 15,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
+        },
+        {
+          "name": "Pro Football Talk",
+          "rank": 16,
+          "prev": 15,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
+        },
+        {
+          "name": "USA Today",
+          "rank": 19,
+          "prev": 19,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 13,
+          "prev": 11,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 15,
+          "prev": 14,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 15,
+          "prev": 14,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 13,
+          "prev": 11,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 14,
+          "prev": 11,
+          "url": "https://kalshi.com/nfl/power-rankings"
+        }
+      ]
+    },
+    {
+      "name": "New England Patriots",
+      "abbr": "NE",
+      "rank": 17,
+      "prev": 16,
+      "move": -1,
+      "average": 16.5,
+      "range_best": 15,
+      "range_worst": 18,
+      "desc": "New England lost 10-9 to Minnesota on a Thursday night, and writers say the Patriots would be a contender if they could play Buffalo every week. The shared concern is turnovers, with 23 on the season, more than any team currently above .500. Next is a game at Kansas City.",
+      "outlets": [
+        {
+          "name": "CBS Sports",
+          "rank": 16,
+          "prev": 16,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
+        },
+        {
+          "name": "Pro Football Talk",
+          "rank": 15,
+          "prev": 14,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
+        },
+        {
+          "name": "USA Today",
+          "rank": 17,
+          "prev": 16,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 17,
+          "prev": 16,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 17,
+          "prev": 16,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 17,
+          "prev": 15,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 18,
+          "prev": 15,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 15,
+          "prev": 13,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -1405,72 +1055,60 @@
     {
       "name": "Washington Commanders",
       "abbr": "WAS",
-      "rank": 20,
-      "prev": 17,
-      "move": -3,
-      "average": 20.1,
-      "range_best": 18,
-      "range_worst": 26,
-      "desc": "The Commanders fell flat in a 27-20 loss at Tennessee and lost Jayden Daniels to another ankle injury, draining the momentum from their recent surge. Frustration spilled out in the locker room, and writers raise questions about Dan Quinn's future. Daniels' status is the story heading into Sunday's visit from Houston.",
+      "rank": 18,
+      "prev": 20,
+      "move": 2,
+      "average": 17.5,
+      "range_best": 16,
+      "range_worst": 18,
+      "desc": "Washington beat Houston 22-19 in overtime, and writers say coach Dan Quinn still has a chance to save his job. The overtime mistake against the Giants in Week 5 looms large, since a win there would have the Commanders atop the NFC East. Atlanta visits next.",
       "outlets": [
         {
-          "name": "NFL.com",
-          "rank": 26,
-          "prev": 19,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
           "name": "CBS Sports",
-          "rank": 19,
+          "rank": 18,
           "prev": 19,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
-          "rank": 19,
-          "prev": 17,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "rank": 18,
+          "prev": 19,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 18,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "rank": 16,
+          "prev": 18,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
-          "rank": 20,
-          "prev": 16,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "rank": 18,
+          "prev": 20,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
-          "rank": 19,
-          "prev": 18,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "rank": 18,
+          "prev": 19,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
-          "rank": 21,
-          "prev": 19,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "rank": 18,
+          "prev": 21,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 19,
-          "prev": 15,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 20,
+          "rank": 17,
           "prev": 19,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
-          "rank": 20,
-          "prev": 18,
+          "rank": 17,
+          "prev": 20,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -1478,72 +1116,121 @@
     {
       "name": "Tampa Bay Buccaneers",
       "abbr": "TB",
-      "rank": 21,
-      "prev": 22,
-      "move": 1,
-      "average": 20.8,
-      "range_best": 19,
-      "range_worst": 23,
-      "desc": "Bucky Irving carried a career-high 30 times as Tampa Bay beat the Chargers 20-12 and snapped a three-game losing streak. Writers like the run-first identity but stress that the win came against a struggling opponent and that the passing game has lagged. A trip to Baltimore starts a closing stretch that keeps a slim NFC South chance alive.",
+      "rank": 19,
+      "prev": 21,
+      "move": 2,
+      "average": 19.2,
+      "range_best": 18,
+      "range_worst": 20,
+      "desc": "Tampa Bay beat Baltimore 33-32 in a thriller, and the Buccaneers climbed two spots. They have the league's easiest remaining schedule, though they still have only about a 10 percent chance to win the NFC South. Writers say the Bucs need more magic, and New Orleans visits next.",
       "outlets": [
         {
-          "name": "NFL.com",
-          "rank": 20,
-          "prev": 20,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
           "name": "CBS Sports",
-          "rank": 21,
+          "rank": 20,
           "prev": 21,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
-          "rank": 23,
-          "prev": 24,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "rank": 19,
+          "prev": 23,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 21,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "rank": 18,
+          "prev": 21,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
           "rank": 19,
-          "prev": 20,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "prev": 19,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
-          "rank": 22,
+          "rank": 20,
           "prev": 22,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
-          "rank": 22,
-          "prev": 23,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "rank": 20,
+          "prev": 22,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 22,
-          "prev": 23,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
           "rank": 19,
-          "prev": 18,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "prev": 22,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
           "rank": 19,
-          "prev": 21,
+          "prev": 19,
+          "url": "https://kalshi.com/nfl/power-rankings"
+        }
+      ]
+    },
+    {
+      "name": "Houston Texans",
+      "abbr": "HOU",
+      "rank": 20,
+      "prev": 18,
+      "move": -2,
+      "average": 20.6,
+      "range_best": 19,
+      "range_worst": 24,
+      "desc": "Houston lost 22-19 in overtime at Washington, and writers call the Texans one of the AFC's biggest disappointments. The defense has allowed more than 360 yards six times this season after doing it zero times last year. Jacksonville visits next, and a big contract for quarterback C.J. Stroud looms in the offseason.",
+      "outlets": [
+        {
+          "name": "CBS Sports",
+          "rank": 21,
+          "prev": 18,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
+        },
+        {
+          "name": "Pro Football Talk",
+          "rank": 22,
+          "prev": 20,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
+        },
+        {
+          "name": "USA Today",
+          "rank": 20,
+          "prev": 20,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 20,
+          "prev": 18,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 19,
+          "prev": 17,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 19,
+          "prev": 18,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 24,
+          "prev": 23,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 20,
+          "prev": 18,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -1551,71 +1238,120 @@
     {
       "name": "Dallas Cowboys",
       "abbr": "DAL",
-      "rank": 22,
-      "prev": 21,
-      "move": -1,
-      "average": 22.5,
-      "range_best": 20,
+      "rank": 21,
+      "prev": 22,
+      "move": 1,
+      "average": 21.4,
+      "range_best": 19,
       "range_worst": 26,
-      "desc": "A 36-10 loss in Seattle, marked by a rash of offsides penalties and another defensive collapse, has the mood around the Cowboys at rock bottom. Dak Prescott and the offense have been productive this season, but writers see the playoffs slipping away and question Brian Schottenheimer's job security. Dallas has a bye this week.",
+      "desc": "Dallas did not play in Week 14, and writers say the Cowboys still have a chance to pull an inside straight in the NFC East. The sting of being routed by Seattle lingers. Next is a game at the Rams.",
       "outlets": [
         {
-          "name": "NFL.com",
-          "rank": 25,
-          "prev": 24,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
           "name": "CBS Sports",
-          "rank": 20,
+          "rank": 19,
           "prev": 20,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
           "rank": 21,
-          "prev": 22,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "prev": 21,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
           "rank": 26,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "prev": 26,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
-          "rank": 23,
+          "rank": 21,
           "prev": 23,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
           "rank": 21,
-          "prev": 20,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "prev": 21,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
-          "rank": 20,
-          "prev": 21,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "rank": 21,
+          "prev": 20,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 26,
-          "prev": 18,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 22,
-          "prev": 21,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "rank": 21,
+          "prev": 26,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
           "rank": 21,
+          "prev": 21,
+          "url": "https://kalshi.com/nfl/power-rankings"
+        }
+      ]
+    },
+    {
+      "name": "Las Vegas Raiders",
+      "abbr": "LV",
+      "rank": 22,
+      "prev": 19,
+      "move": -3,
+      "average": 21.6,
+      "range_best": 20,
+      "range_worst": 23,
+      "desc": "Las Vegas lost 41-18 to the Chargers, and the offense has averaged just 17.8 points per game since rookie Fernando Mendoza took over at quarterback. The Raiders fell three spots, and writers see few bright spots at 5-8. Denver visits next.",
+      "outlets": [
+        {
+          "name": "CBS Sports",
+          "rank": 23,
+          "prev": 22,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
+        },
+        {
+          "name": "Pro Football Talk",
+          "rank": 20,
+          "prev": 18,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
+        },
+        {
+          "name": "USA Today",
+          "rank": 21,
+          "prev": 17,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 22,
+          "prev": 21,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 22,
+          "prev": 20,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 22,
+          "prev": 19,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 20,
+          "prev": 17,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 23,
           "prev": 22,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
@@ -1625,144 +1361,59 @@
       "name": "New York Jets",
       "abbr": "NYJ",
       "rank": 23,
-      "prev": 24,
-      "move": 1,
-      "average": 23.5,
-      "range_best": 21,
-      "range_worst": 26,
-      "desc": "The Jets come out of their bye on a two-game winning streak, with rookie pass rusher David Bailey a clear bright spot. Writers are not buying a playoff run, since both wins came against one-win opponents and Aaron Glenn's future is still in question. Denver's visit will show how much progress is real.",
-      "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 21,
-          "prev": 22,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
-          "name": "CBS Sports",
-          "rank": 23,
-          "prev": 23,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
-        },
-        {
-          "name": "Pro Football Talk",
-          "rank": 22,
-          "prev": 23,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 22,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 26,
-          "prev": 26,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 25,
-          "prev": 25,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 25,
-          "prev": 25,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
-          "rank": 24,
-          "prev": 21,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 24,
-          "prev": 24,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
-          "rank": 23,
-          "prev": 26,
-          "url": "https://kalshi.com/nfl/power-rankings"
-        }
-      ]
-    },
-    {
-      "name": "Philadelphia Eagles",
-      "abbr": "PHI",
-      "rank": 24,
       "prev": 23,
-      "move": -1,
-      "average": 24.5,
-      "range_best": 21,
-      "range_worst": 28,
-      "desc": "Joe Milton III threw two fourth-quarter interceptions and the defense gave up 39 points in a one-point loss at Arizona, a collapse that cooled the buzz from a two-game winning streak. Writers now look ahead to big offseason questions about Nick Sirianni, Jalen Hurts, and the roster. The Colts visit next.",
+      "move": 0,
+      "average": 23.0,
+      "range_best": 22,
+      "range_worst": 24,
+      "desc": "New York lost 24-22 to Denver in another close one, and writers say it is hard to imagine a coaching change not happening. A visit to Arizona once looked like it might decide who drafts Texas quarterback Arch Manning, and it is still unclear who the Jets' quarterback will be in 2027. That trip is next.",
       "outlets": [
         {
-          "name": "NFL.com",
-          "rank": 28,
-          "prev": 23,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
           "name": "CBS Sports",
-          "rank": 24,
-          "prev": 24,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "rank": 22,
+          "prev": 23,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
-          "rank": 26,
-          "prev": 21,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "rank": 24,
+          "prev": 22,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 24,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "rank": 22,
+          "prev": 22,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
-          "rank": 22,
-          "prev": 22,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "rank": 24,
+          "prev": 26,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
           "rank": 23,
-          "prev": 23,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "prev": 25,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
           "rank": 24,
-          "prev": 22,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "prev": 25,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 21,
-          "prev": 19,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 27,
-          "prev": 26,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "rank": 23,
+          "prev": 24,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
-          "rank": 26,
-          "prev": 25,
+          "rank": 22,
+          "prev": 23,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -1770,72 +1421,121 @@
     {
       "name": "Baltimore Ravens",
       "abbr": "BAL",
-      "rank": 25,
+      "rank": 24,
       "prev": 25,
-      "move": 0,
-      "average": 25.6,
-      "range_best": 23,
-      "range_worst": 30,
-      "desc": "The Ravens return from their bye on a seven-game losing streak, and writers describe a lost season for a team that opened with Super Bowl hopes. Lamar Jackson's injuries and future hang over everything, and the defense has underachieved. A home game against Tampa Bay is the first chance for Jesse Minter to stop the slide.",
+      "move": 1,
+      "average": 25.0,
+      "range_best": 22,
+      "range_worst": 27,
+      "desc": "Baltimore lost 33-32 at Tampa Bay after squandering a nine-point lead late in the fourth quarter, and writers call it a quintessential Ravens loss. Fumbles by receiver Zay Flowers and tight end Mark Andrews hurt, as did 15 touches for running back Derrick Henry. The Ravens' only hope is to spoil things for the Steelers, whom they visit next.",
       "outlets": [
         {
-          "name": "NFL.com",
-          "rank": 30,
-          "prev": 27,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
           "name": "CBS Sports",
-          "rank": 26,
+          "rank": 25,
           "prev": 26,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
-          "rank": 24,
-          "prev": 25,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "rank": 26,
+          "prev": 24,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
           "rank": 25,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "prev": 25,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
           "rank": 27,
           "prev": 27,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
           "rank": 26,
           "prev": 26,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
           "rank": 23,
-          "prev": 24,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "prev": 23,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 25,
-          "prev": 24,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 23,
-          "prev": 23,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "rank": 22,
+          "prev": 25,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
-          "rank": 27,
+          "rank": 26,
           "prev": 27,
+          "url": "https://kalshi.com/nfl/power-rankings"
+        }
+      ]
+    },
+    {
+      "name": "Indianapolis Colts",
+      "abbr": "IND",
+      "rank": 25,
+      "prev": 30,
+      "move": 5,
+      "average": 26.0,
+      "range_best": 23,
+      "range_worst": 28,
+      "desc": "Indianapolis beat Philadelphia 27-0 and jumped five spots. The Colts have scored at least 27 points in both games since firing quarterback Daniel Jones, and writers say coach Shane Steichen may have saved his job. Next is a game at the Titans.",
+      "outlets": [
+        {
+          "name": "CBS Sports",
+          "rank": 27,
+          "prev": 30,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
+        },
+        {
+          "name": "Pro Football Talk",
+          "rank": 23,
+          "prev": 27,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
+        },
+        {
+          "name": "USA Today",
+          "rank": 28,
+          "prev": 30,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 25,
+          "prev": 30,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 28,
+          "prev": 30,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 27,
+          "prev": 30,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 26,
+          "prev": 29,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 24,
+          "prev": 29,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -1844,71 +1544,59 @@
       "name": "Arizona Cardinals",
       "abbr": "ARI",
       "rank": 26,
-      "prev": 29,
-      "move": 3,
-      "average": 26.1,
-      "range_best": 20,
+      "prev": 26,
+      "move": 0,
+      "average": 27.1,
+      "range_best": 23,
       "range_worst": 29,
-      "desc": "Kedon Slovis, the team's fifth starting quarterback this season, threw for 309 yards and three touchdowns in a wild 39-38 comeback over Philadelphia. Rookie receivers Reggie Virgil and Harrison Wallace III each topped 100 yards, giving writers a glimpse of a fun future in an otherwise rough year. The Cardinals now head into a late bye.",
+      "desc": "Arizona was off this week, and writers say a winning streak is possible with the Jets coming to town. That matchup once looked like it might decide who picks first in next year's draft, but how times change. It is still unclear who the Cardinals' quarterback will be in 2027.",
       "outlets": [
         {
-          "name": "NFL.com",
-          "rank": 27,
-          "prev": 31,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
           "name": "CBS Sports",
-          "rank": 28,
+          "rank": 29,
           "prev": 28,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
           "rank": 25,
-          "prev": 29,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "prev": 25,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
           "rank": 23,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "prev": 23,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
           "rank": 29,
-          "prev": 30,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "prev": 29,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
           "rank": 27,
-          "prev": 28,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "prev": 27,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
           "rank": 26,
-          "prev": 28,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "prev": 26,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 20,
-          "prev": 31,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 28,
-          "prev": 29,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "rank": 29,
+          "prev": 20,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
-          "rank": 28,
-          "prev": 29,
+          "rank": 29,
+          "prev": 28,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -1917,71 +1605,120 @@
       "name": "Atlanta Falcons",
       "abbr": "ATL",
       "rank": 27,
-      "prev": 26,
-      "move": -1,
-      "average": 26.5,
+      "prev": 27,
+      "move": 0,
+      "average": 27.4,
       "range_best": 24,
-      "range_worst": 30,
-      "desc": "Michael Penix Jr. hurt his throwing shoulder early in a 20-12 loss to Detroit, and the Falcons have now dropped five straight. Andy Dalton kept them competitive, but writers say the offense has a very low ceiling and the quarterback picture is unsettled. A trip to Cleveland comes next.",
+      "range_worst": 31,
+      "desc": "Atlanta lost 27-13 at Cleveland and was officially eliminated from playoff contention. Writers call it a hugely disappointing season, and some say it is time to give quarterback Daniel Jones a test drive. Next is a game at Washington.",
       "outlets": [
         {
-          "name": "NFL.com",
-          "rank": 29,
-          "prev": 28,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
           "name": "CBS Sports",
-          "rank": 25,
+          "rank": 24,
           "prev": 25,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
-          "rank": 30,
-          "prev": 28,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "rank": 31,
+          "prev": 30,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 28,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "rank": 30,
+          "prev": 28,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
-          "rank": 25,
+          "rank": 26,
           "prev": 25,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
-          "rank": 24,
+          "rank": 25,
           "prev": 24,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
-          "rank": 27,
-          "prev": 26,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "rank": 28,
+          "prev": 27,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
-          "rank": 27,
-          "prev": 29,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 25,
-          "prev": 25,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "rank": 30,
+          "prev": 27,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
           "rank": 25,
+          "prev": 25,
+          "url": "https://kalshi.com/nfl/power-rankings"
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Eagles",
+      "abbr": "PHI",
+      "rank": 27,
+      "prev": 24,
+      "move": -3,
+      "average": 27.4,
+      "range_best": 24,
+      "range_worst": 32,
+      "desc": "Philadelphia was shut out 27-0 by Indianapolis, which writers call about as bad a loss as you will see. They say the Eagles have fallen apart two years after winning the Super Bowl, and the debate over the medical treatment of quarterback Jalen Hurts earlier this season is gaining steam. Next is a game at Seattle.",
+      "outlets": [
+        {
+          "name": "CBS Sports",
+          "rank": 28,
           "prev": 24,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
+        },
+        {
+          "name": "Pro Football Talk",
+          "rank": 27,
+          "prev": 26,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
+        },
+        {
+          "name": "USA Today",
+          "rank": 32,
+          "prev": 24,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 28,
+          "prev": 22,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 24,
+          "prev": 23,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 25,
+          "prev": 24,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 27,
+          "prev": 21,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 28,
+          "prev": 26,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -1989,291 +1726,60 @@
     {
       "name": "New Orleans Saints",
       "abbr": "NO",
-      "rank": 28,
-      "prev": 27,
-      "move": -1,
-      "average": 27.3,
-      "range_best": 24,
-      "range_worst": 30,
-      "desc": "The Saints finally found a run game, piling up 246 yards with Travis Etienne Jr. and Audric Estime both topping 100, but still lost 33-20 to Green Bay. Spencer Rattler showed some promise, yet a fourth straight defeat has writers questioning Kellen Moore's future. A visit to Carolina is next.",
-      "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 24,
-          "prev": 30,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
-          "name": "CBS Sports",
-          "rank": 27,
-          "prev": 27,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
-        },
-        {
-          "name": "Pro Football Talk",
-          "rank": 29,
-          "prev": 27,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 29,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 24,
-          "prev": 24,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 28,
-          "prev": 27,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 29,
-          "prev": 27,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
-          "rank": 30,
-          "prev": 27,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 29,
-          "prev": 28,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
-          "rank": 24,
-          "prev": 23,
-          "url": "https://kalshi.com/nfl/power-rankings"
-        }
-      ]
-    },
-    {
-      "name": "Tennessee Titans",
-      "abbr": "TEN",
       "rank": 29,
-      "prev": 30,
-      "move": 1,
-      "average": 28.1,
+      "prev": 28,
+      "move": -1,
+      "average": 28.2,
       "range_best": 23,
       "range_worst": 31,
-      "desc": "Cam Ward and rookie receiver Carnell Tate, who piled up 187 yards, led a 27-20 upset of Washington that has writers excited about what comes next. Ward's steady growth over the past month is the headline, though the Titans are already out of playoff contention and the defense has often lagged. A trip to Detroit awaits.",
+      "desc": "New Orleans lost 52-35 at Carolina and was officially eliminated from playoff contention. Writers say the noise around the Saints keeps getting louder at 3-10. Next is a game at Tampa Bay.",
       "outlets": [
         {
-          "name": "NFL.com",
-          "rank": 23,
-          "prev": 26,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
           "name": "CBS Sports",
-          "rank": 29,
-          "prev": 32,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
-        },
-        {
-          "name": "Pro Football Talk",
-          "rank": 28,
-          "prev": 31,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 27,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 28,
-          "prev": 29,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 29,
-          "prev": 32,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 28,
-          "prev": 29,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
-          "rank": 28,
-          "prev": 26,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 31,
-          "prev": 31,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
-          "rank": 30,
-          "prev": 31,
-          "url": "https://kalshi.com/nfl/power-rankings"
-        }
-      ]
-    },
-    {
-      "name": "Indianapolis Colts",
-      "abbr": "IND",
-      "rank": 30,
-      "prev": 28,
-      "move": -2,
-      "average": 28.3,
-      "range_best": 22,
-      "range_worst": 30,
-      "desc": "The Colts return from their bye with the focus squarely on Anthony Richardson, who looked sharper in his first start back before the break. The rest of the picture is grim, with seven losses in the past eight games and big decisions ahead on the coaching staff and roster. A visit to Philadelphia is next.",
-      "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 22,
-          "prev": 25,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
-          "name": "CBS Sports",
-          "rank": 30,
-          "prev": 29,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
-        },
-        {
-          "name": "Pro Football Talk",
-          "rank": 27,
-          "prev": 26,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
-        },
-        {
-          "name": "USA Today",
-          "rank": 30,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
-        },
-        {
-          "name": "Fox Sports",
-          "rank": 30,
-          "prev": 28,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
-        },
-        {
-          "name": "ESPN",
-          "rank": 30,
-          "prev": 29,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-        },
-        {
-          "name": "Bleacher Report",
-          "rank": 30,
-          "prev": 30,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
-        },
-        {
-          "name": "Sports Illustrated",
-          "rank": 29,
-          "prev": 28,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
           "rank": 26,
           "prev": 27,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
-        },
-        {
-          "name": "Kalshi",
-          "rank": 29,
-          "prev": 28,
-          "url": "https://kalshi.com/nfl/power-rankings"
-        }
-      ]
-    },
-    {
-      "name": "Miami Dolphins",
-      "abbr": "MIA",
-      "rank": 31,
-      "prev": 31,
-      "move": 0,
-      "average": 31.3,
-      "range_best": 31,
-      "range_worst": 32,
-      "desc": "Denver crushed the Dolphins 41-10, and writers say the offense has been uncompetitive without injured quarterback Malik Willis. Young players offer some encouragement for a team in the early stages of a rebuild, but there is little else to hold onto. Willis is eligible to return as the Bears come to town.",
-      "outlets": [
-        {
-          "name": "NFL.com",
-          "rank": 32,
-          "prev": 29,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
-          "name": "CBS Sports",
-          "rank": 31,
-          "prev": 30,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
-          "rank": 31,
-          "prev": 32,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "rank": 30,
+          "prev": 29,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 31,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "rank": 29,
+          "prev": 29,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
-          "rank": 32,
-          "prev": 32,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "rank": 23,
+          "prev": 24,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
-          "rank": 31,
-          "prev": 30,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "rank": 29,
+          "prev": 28,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
           "rank": 31,
-          "prev": 31,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "prev": 29,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
           "rank": 31,
           "prev": 30,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 32,
-          "prev": 30,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
-          "rank": 31,
-          "prev": 30,
+          "rank": 27,
+          "prev": 24,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]
@@ -2281,72 +1787,182 @@
     {
       "name": "Los Angeles Chargers",
       "abbr": "LAC",
-      "rank": 32,
+      "rank": 30,
       "prev": 32,
-      "move": 0,
-      "average": 31.6,
-      "range_best": 30,
-      "range_worst": 32,
-      "desc": "The Chargers fired offensive coordinator Mike McDaniel after a 20-12 loss in Tampa Bay, a game that included two more Justin Herbert interceptions. Writers call this the season's biggest letdown for a team that made the playoffs the past two years, with larger changes now openly discussed. A trip to Las Vegas is next.",
+      "move": 2,
+      "average": 28.5,
+      "range_best": 24,
+      "range_worst": 31,
+      "desc": "Los Angeles beat the Raiders 41-18 and climbed two spots, and writers say something seems different about the Chargers. Quarterback Justin Herbert threw four touchdowns. Coach Jim Harbaugh now has a chance to complicate his former team's push for the No. 1 seed when San Francisco visits.",
       "outlets": [
         {
-          "name": "NFL.com",
-          "rank": 31,
-          "prev": 32,
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-        },
-        {
           "name": "CBS Sports",
-          "rank": 32,
-          "prev": 31,
-          "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
+          "rank": 30,
+          "prev": 32,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
         },
         {
           "name": "Pro Football Talk",
-          "rank": 32,
-          "prev": 30,
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings"
+          "rank": 28,
+          "prev": 32,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
         },
         {
           "name": "USA Today",
-          "rank": 32,
-          "prev": null,
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html"
+          "rank": 24,
+          "prev": 32,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 30,
+          "prev": 31,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 31,
+          "prev": 32,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 29,
+          "prev": 32,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 25,
+          "prev": 32,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 31,
+          "prev": 32,
+          "url": "https://kalshi.com/nfl/power-rankings"
+        }
+      ]
+    },
+    {
+      "name": "Tennessee Titans",
+      "abbr": "TEN",
+      "rank": 31,
+      "prev": 29,
+      "move": -2,
+      "average": 29.5,
+      "range_best": 27,
+      "range_worst": 31,
+      "desc": "Tennessee lost 31-24 to Detroit in a game that was closer than the score suggests, and the Titans earned credit for a marked offensive improvement over the past two months. Writers still see a 2-11 team near the bottom. Indianapolis visits next.",
+      "outlets": [
+        {
+          "name": "CBS Sports",
+          "rank": 31,
+          "prev": 29,
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
+        },
+        {
+          "name": "Pro Football Talk",
+          "rank": 29,
+          "prev": 28,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
+        },
+        {
+          "name": "USA Today",
+          "rank": 27,
+          "prev": 27,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
         },
         {
           "name": "Fox Sports",
           "rank": 31,
+          "prev": 28,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
+        },
+        {
+          "name": "ESPN",
+          "rank": 30,
+          "prev": 29,
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+        },
+        {
+          "name": "Bleacher Report",
+          "rank": 30,
+          "prev": 28,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rank": 28,
+          "prev": 28,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
+        },
+        {
+          "name": "Kalshi",
+          "rank": 30,
+          "prev": 30,
+          "url": "https://kalshi.com/nfl/power-rankings"
+        }
+      ]
+    },
+    {
+      "name": "Miami Dolphins",
+      "abbr": "MIA",
+      "rank": 32,
+      "prev": 31,
+      "move": -1,
+      "average": 31.9,
+      "range_best": 31,
+      "range_worst": 32,
+      "desc": "Miami lost 29-23 at Chicago and is now in line to pick first in the 2027 draft. The debate is whether the Dolphins should target a quarterback or Heisman Trophy-winning receiver Jeremiah Smith, since Malik Willis has hardly had a chance. Next is a trip to Green Bay.",
+      "outlets": [
+        {
+          "name": "CBS Sports",
+          "rank": 32,
           "prev": 31,
-          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14"
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
+        },
+        {
+          "name": "Pro Football Talk",
+          "rank": 32,
+          "prev": 31,
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
+        },
+        {
+          "name": "USA Today",
+          "rank": 31,
+          "prev": 31,
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html"
+        },
+        {
+          "name": "Fox Sports",
+          "rank": 32,
+          "prev": 32,
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15"
         },
         {
           "name": "ESPN",
           "rank": 32,
           "prev": 31,
-          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+          "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
         },
         {
           "name": "Bleacher Report",
           "rank": 32,
-          "prev": 32,
-          "url": "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+          "prev": 31,
+          "url": "https://bleacherreport.com/articles/25545211-br-experts-week-15-nfl-power-rankings"
         },
         {
           "name": "Sports Illustrated",
           "rank": 32,
-          "prev": 32,
-          "url": "https://www.si.com/nfl/conor-orr-week-14-nfl-power-rankings-bears-keep-climbing"
-        },
-        {
-          "name": "Pro Football Network",
-          "rank": 30,
-          "prev": 32,
-          "url": "https://www.profootballnetwork.com/week-14-nfl-power-rankings-2026/"
+          "prev": 31,
+          "url": "https://www.si.com/nfl/conor-orr-week-15-nfl-power-rankings-seahawks-continue-playoff-push"
         },
         {
           "name": "Kalshi",
           "rank": 32,
-          "prev": 32,
+          "prev": 31,
           "url": "https://kalshi.com/nfl/power-rankings"
         }
       ]

@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-14T22:07:25Z",
+  "updated": "2026-12-15T16:30:00Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "rankings-w15",
+      "type": "rankings",
+      "date": "Dec. 15",
+      "teams": [],
+      "teams_full": [],
+      "title": "Week 15 Power Rankings: 49ers, Bears, Bills Hold Top Three as Bengals Catch Chiefs at No. 7",
+      "desc": "The 49ers stay No. 1, with the Bears and Bills holding No. 2 and No. 3. Indianapolis jumps five spots to No. 25, and Cincinnati pulls even with Kansas City at No. 7.",
+      "url": "/nfl/power-rankings.html",
+      "because": null
+    },
     {
       "id": "recap-buf-gb-w14",
       "type": "recap",
@@ -521,7 +532,7 @@
       "teams_full": [],
       "title": "Week 14 Power Rankings: Bears Pass Bills for No. 2, Vikings Surge",
       "desc": "The 49ers are the unanimous No. 1, and the Bears move past the Bills to No. 2. The Jaguars and Bengals each fall four spots after lopsided losses.",
-      "url": "/nfl/power-rankings.html",
+      "url": "/nfl/power-rankings-w14.html",
       "because": null
     },
     {
