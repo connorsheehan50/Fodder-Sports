@@ -1,6 +1,193 @@
 {
-  "updated": "2026-12-11T09:20:24Z",
+  "updated": "2026-12-15T16:19:59Z",
   "items": [
+    {
+      "id": "recap-phi-orl-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "PHI",
+        "ORL"
+      ],
+      "teams_full": [
+        "Philadelphia 76ers",
+        "Orlando Magic"
+      ],
+      "title": "Magic 133, 76ers 101: Suggs and Black Lead Orlando Past Philadelphia Without Wagner and Banchero",
+      "desc": "Orlando beat Philadelphia 133-101 without Franz Wagner and Paolo Banchero, and the 76ers fell to 18-9 after their fourth straight loss.",
+      "url": "/nba/pages/76ers-at-magic-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-mil-dal-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "MIL",
+        "DAL"
+      ],
+      "teams_full": [
+        "Milwaukee Bucks",
+        "Dallas Mavericks"
+      ],
+      "title": "Mavericks 119, Bucks 104: Flagg's 35 Points and a Third-Quarter Run Carry Dallas",
+      "desc": "Cooper Flagg scored 35 points and Dallas outscored Milwaukee 40-24 in the third quarter to beat the Bucks without Kyrie Irving, sending Milwaukee to its fourth straight loss.",
+      "url": "/nba/pages/bucks-at-mavericks-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-atl-phx-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "ATL",
+        "PHX"
+      ],
+      "teams_full": [
+        "Atlanta Hawks",
+        "Phoenix Suns"
+      ],
+      "title": "Suns 124, Hawks 106: Booker and Gillespie Power Phoenix Past Short-Handed Atlanta",
+      "desc": "Devin Booker scored 33 and Collin Gillespie hit seven threes as the Suns beat the Hawks 124-106, a win that snapped Phoenix's losing streak while Atlanta played without Jalen Johnson.",
+      "url": "/nba/pages/hawks-at-suns-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-mia-chi-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "MIA",
+        "CHI"
+      ],
+      "teams_full": [
+        "Miami Heat",
+        "Chicago Bulls"
+      ],
+      "title": "Heat 125, Bulls 120: Adebayo and Antetokounmpo Hold Off Chicago's Late Charge",
+      "desc": "Bam Adebayo and Giannis Antetokounmpo led the Heat past the Bulls 125-120 after Norman Powell's 34 points nearly completed a 24-point Chicago comeback.",
+      "url": "/nba/pages/heat-at-bulls-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-ny-hou-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "NY",
+        "HOU"
+      ],
+      "teams_full": [
+        "New York Knicks",
+        "Houston Rockets"
+      ],
+      "title": "Knicks 113, Rockets 107: Bridges and Shamet Carry New York in Houston",
+      "desc": "The Knicks beat the Rockets 113-107 in Houston behind Mikal Bridges' season-high 30 points, a road win that gave a slumping defending champion a needed lift.",
+      "url": "/nba/pages/knicks-at-rockets-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-bkn-det-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "BKN",
+        "DET"
+      ],
+      "teams_full": [
+        "Brooklyn Nets",
+        "Detroit Pistons"
+      ],
+      "title": "Nets 108, Pistons 106: Randle's Turnaround at the Buzzer Sinks Detroit",
+      "desc": "Julius Randle's turnaround at the buzzer gave Brooklyn a 108-106 win in Detroit, where injuries and 20 turnovers kept the Pistons from closing it out.",
+      "url": "/nba/pages/nets-at-pistons-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-no-lal-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "NO",
+        "LAL"
+      ],
+      "teams_full": [
+        "New Orleans Pelicans",
+        "Los Angeles Lakers"
+      ],
+      "title": "Lakers 111, Pelicans 103: Reaves and LaRavia Hold Off New Orleans Without Doncic",
+      "desc": "The Lakers beat the Pelicans 111-103 without Luka Doncic, with Austin Reaves and Jake LaRavia carrying the offense while New Orleans faded again in the fourth quarter.",
+      "url": "/nba/pages/pelicans-at-lakers-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-tor-cha-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "TOR",
+        "CHA"
+      ],
+      "teams_full": [
+        "Toronto Raptors",
+        "Charlotte Hornets"
+      ],
+      "title": "Hornets 110, Raptors 99: Miller and White Lead Charlotte Past a Thin Toronto Lineup",
+      "desc": "The Hornets beat the Raptors 110-99 in Charlotte, with Brandon Miller and Coby White leading a bench-fueled push while Toronto got little help for Scottie Barnes.",
+      "url": "/nba/pages/raptors-at-hornets-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-min-utah-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "MIN",
+        "UTAH"
+      ],
+      "teams_full": [
+        "Minnesota Timberwolves",
+        "Utah Jazz"
+      ],
+      "title": "Timberwolves 119, Jazz 115: LaMelo Ball Returns With 29 Points",
+      "desc": "LaMelo Ball's first game back from a left ankle sprain produced 29 points and seven assists, and the Timberwolves held off a late Jazz rally to improve to 20-7 while Utah fell to 7-20.",
+      "url": "/nba/pages/timberwolves-at-jazz-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-gs-mem-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "GS",
+        "MEM"
+      ],
+      "teams_full": [
+        "Golden State Warriors",
+        "Memphis Grizzlies"
+      ],
+      "title": "Grizzlies 135, Warriors 129: Cedric Coward Outduels Stephen Curry",
+      "desc": "Cedric Coward's career-high 44 points outdueled Stephen Curry's 40 as the Grizzlies beat the Warriors 135-129, moving Memphis to 18-9 and dropping Golden State to 14-11.",
+      "url": "/nba/pages/warriors-at-grizzlies-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-wsh-bos-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "WSH",
+        "BOS"
+      ],
+      "teams_full": [
+        "Washington Wizards",
+        "Boston Celtics"
+      ],
+      "title": "Celtics 134, Wizards 103: Scheierman and 43 Assists Power a Blowout",
+      "desc": "Baylor Scheierman's 25-point bench night and Boston's 43 assists carried the Celtics past a Wizards team that never led and fell to 9-17.",
+      "url": "/nba/pages/wizards-at-celtics-recap-20261214.html",
+      "because": null
+    },
     {
       "id": "preview-sa-bos-20261211",
       "type": "preview",

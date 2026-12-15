@@ -1,6 +1,91 @@
 {
-  "updated": "2026-12-11T09:20:24Z",
+  "updated": "2026-12-15T16:19:59Z",
   "items": [
+    {
+      "id": "recap-van-sj-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "VAN",
+        "SJ"
+      ],
+      "teams_full": [
+        "Vancouver Canucks",
+        "San Jose Sharks"
+      ],
+      "title": "Sharks 5, Canucks 2: Smith Scores Twice as Mistakes Sink Vancouver",
+      "desc": "Will Smith's two goals, one of them on a 5-on-3, carried the Sharks past a Canucks team that outshot San Jose 31-24 but lost on its own mistakes.",
+      "url": "/nhl/pages/canucks-at-sharks-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-utah-col-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "UTA",
+        "COL"
+      ],
+      "teams_full": [
+        "Utah Mammoth",
+        "Colorado Avalanche"
+      ],
+      "title": "Mammoth 3, Avalanche 2 (OT): Guenther's Overtime Goal Sinks Colorado's Rally",
+      "desc": "Utah Mammoth and Colorado Avalanche: Dylan Guenther's overtime goal beats Colorado after the Avalanche rallied from two goals down, and Utah is now perfect against Colorado this season.",
+      "url": "/nhl/pages/mammoth-at-avalanche-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-edm-mtl-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "EDM",
+        "MTL"
+      ],
+      "teams_full": [
+        "Edmonton Oilers",
+        "Montreal Canadiens"
+      ],
+      "title": "Canadiens 4, Oilers 1: Larkin's Three Points Snap Edmonton's Seven-Game Streak",
+      "desc": "Edmonton Oilers and Montreal Canadiens: Two power-play goals in the first period and Dylan Larkin's three points carry Montreal past an Oilers team that had won seven straight.",
+      "url": "/nhl/pages/oilers-at-canadiens-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-fla-phi-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "FLA",
+        "PHI"
+      ],
+      "teams_full": [
+        "Florida Panthers",
+        "Philadelphia Flyers"
+      ],
+      "title": "Flyers 4, Panthers 3: Couturier Wins Shootout After Florida Rallies From 3-0",
+      "desc": "Matvei Michkov scored and pointed at Brad Marchand as the Flyers beat the Panthers 4-3 in a shootout, after Florida rallied from a 3-0 deficit to force extra time.",
+      "url": "/nhl/pages/panthers-at-flyers-recap-20261214.html",
+      "because": null
+    },
+    {
+      "id": "recap-buf-ott-20261214",
+      "type": "recap",
+      "date": "Dec. 14",
+      "teams": [
+        "BUF",
+        "OTT"
+      ],
+      "teams_full": [
+        "Buffalo Sabres",
+        "Ottawa Senators"
+      ],
+      "title": "Sabres 4, Senators 3: Helenius Overtime Goal Completes Buffalo Rally",
+      "desc": "Konsta Helenius scored in overtime as Buffalo rallied from a 3-1 deficit to beat Ottawa 4-3, and the Senators' power play went 0 for 5 in a second straight overtime loss.",
+      "url": "/nhl/pages/sabres-at-senators-recap-20261214.html",
+      "because": null
+    },
     {
       "id": "preview-chi-wpg-20261210",
       "type": "preview",
