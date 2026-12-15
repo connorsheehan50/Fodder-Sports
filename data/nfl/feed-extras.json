@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-pit-jax-w14": {
+      "tone": [
+        {
+          "team": "JAX",
+          "short": "Jaguars",
+          "color": "#006778",
+          "home": {
+            "city": "Jacksonville",
+            "s": 0.51,
+            "n": 17
+          },
+          "opp": {
+            "city": "Pittsburgh",
+            "s": 0.39,
+            "n": 44
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.48,
+            "n": 187
+          }
+        },
+        {
+          "team": "PIT",
+          "short": "Steelers",
+          "color": "#996900",
+          "home": {
+            "city": "Pittsburgh",
+            "s": -0.6,
+            "n": 44
+          },
+          "opp": {
+            "city": "Jacksonville",
+            "s": -0.05,
+            "n": 17
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": 187
+          }
+        }
+      ],
+      "published": "2026-12-15T21:37:33Z"
+    },
     "rankings-w15": {
       "published": "2026-12-15T16:19:40Z"
     },
