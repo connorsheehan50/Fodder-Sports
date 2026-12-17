@@ -1,6 +1,186 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-van-ana-20261216": {
+      "tone": [
+        {
+          "team": "VAN",
+          "short": "Canucks",
+          "color": "#003e7e",
+          "home": {
+            "city": "Vancouver",
+            "s": -0.28,
+            "n": null
+          },
+          "opp": {
+            "city": "Anaheim",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.37,
+            "n": 13
+          }
+        },
+        {
+          "team": "ANA",
+          "short": "Ducks",
+          "color": "#cf3d02",
+          "home": {
+            "city": "Anaheim",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Vancouver",
+            "s": -0.5,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.04,
+            "n": 13
+          }
+        }
+      ],
+      "published": "2026-12-17T17:28:40Z"
+    },
+    "recap-nyi-col-20261216": {
+      "tone": [
+        {
+          "team": "NYI",
+          "short": "Islanders",
+          "color": "#00529b",
+          "home": {
+            "city": "New York",
+            "s": -0.21,
+            "n": null
+          },
+          "opp": {
+            "city": "Colorado",
+            "s": -0.27,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.36,
+            "n": 15
+          }
+        },
+        {
+          "team": "COL",
+          "short": "Avalanche",
+          "color": "#860038",
+          "home": {
+            "city": "Colorado",
+            "s": 0.33,
+            "n": null
+          },
+          "opp": {
+            "city": "New York",
+            "s": 0.25,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.12,
+            "n": 15
+          }
+        }
+      ],
+      "published": "2026-12-17T17:28:40Z"
+    },
+    "recap-nyr-phi-20261216": {
+      "tone": [
+        {
+          "team": "NYR",
+          "short": "Rangers",
+          "color": "#0056ae",
+          "home": {
+            "city": "New York",
+            "s": -0.58,
+            "n": null
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.31,
+            "n": 5
+          }
+        },
+        {
+          "team": "PHI",
+          "short": "Flyers",
+          "color": "#d53201",
+          "home": {
+            "city": "Philadelphia",
+            "s": 0.23,
+            "n": null
+          },
+          "opp": {
+            "city": "New York",
+            "s": -0.11,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.13,
+            "n": 5
+          }
+        }
+      ],
+      "published": "2026-12-17T17:28:40Z"
+    },
+    "recap-sj-vgk-20261216": {
+      "tone": [
+        {
+          "team": "SJ",
+          "short": "Sharks",
+          "color": "#00788a",
+          "home": {
+            "city": "San Jose",
+            "s": 0.17,
+            "n": null
+          },
+          "opp": {
+            "city": "Vegas",
+            "s": 0.08,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.17,
+            "n": 8
+          }
+        },
+        {
+          "team": "VGK",
+          "short": "Golden Knights",
+          "color": "#846c3c",
+          "home": {
+            "city": "Vegas",
+            "s": -0.35,
+            "n": null
+          },
+          "opp": {
+            "city": "San Jose",
+            "s": -0.25,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.14,
+            "n": 8
+          }
+        }
+      ],
+      "published": "2026-12-17T17:28:40Z"
+    },
     "recap-tb-pit-20261215": {
       "tone": [
         {
