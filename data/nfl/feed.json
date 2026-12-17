@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "49ers-at-chargers-w15",
+      "type": "preview",
+      "date": "Thu, Dec. 17 · 8:15 PM ET",
+      "teams": [
+        "SF",
+        "LAC"
+      ],
+      "teams_full": [
+        "San Francisco 49ers",
+        "Los Angeles Chargers"
+      ],
+      "title": "#1 49ers at #30 Chargers",
+      "desc": "Brock Purdy and the 12-1 49ers visit a Chargers team that just found its offense",
+      "url": "/nfl/pages/49ers-at-chargers-w15.html",
+      "because": null
+    },
+    {
       "id": "recap-pit-jax-w14",
       "type": "recap",
       "date": "Dec. 14",
