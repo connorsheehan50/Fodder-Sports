@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "49ers-at-chargers-w15": {
+      "tone": [
+        {
+          "team": "SF",
+          "short": "49ers",
+          "color": "#AA0000",
+          "home": {
+            "city": "49ers",
+            "s": 0.51,
+            "n": null
+          },
+          "opp": {
+            "city": "Chargers",
+            "s": 0.09,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.44,
+            "n": null
+          }
+        },
+        {
+          "team": "LAC",
+          "short": "Chargers",
+          "color": "#0076b7",
+          "home": {
+            "city": "Chargers",
+            "s": -0.23,
+            "n": null
+          },
+          "opp": {
+            "city": "49ers",
+            "s": -0.36,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.45,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-17T03:21:53Z"
+    },
     "recap-pit-jax-w14": {
       "tone": [
         {
