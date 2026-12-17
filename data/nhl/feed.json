@@ -1,6 +1,125 @@
 {
-  "updated": "2026-12-15T16:21:30Z",
+  "updated": "2026-12-17T03:19:00Z",
   "items": [
+    {
+      "id": "recap-tb-pit-20261215",
+      "type": "recap",
+      "date": "Dec. 15",
+      "teams": [
+        "TB",
+        "PIT"
+      ],
+      "teams_full": [
+        "Tampa Bay Lightning",
+        "Pittsburgh Penguins"
+      ],
+      "title": "Penguins 6, Lightning 2: Pittsburgh Wins a Physical Rematch as Vasilevskiy Exits",
+      "desc": "The Penguins beat the Lightning 6-2 in their second meeting in four days, as Sidney Crosby added two assists and Andrei Vasilevskiy left early with an injury.",
+      "url": "/nhl/pages/lightning-at-penguins-recap-20261215.html",
+      "because": null
+    },
+    {
+      "id": "recap-sea-nsh-20261215",
+      "type": "recap",
+      "date": "Dec. 15",
+      "teams": [
+        "SEA",
+        "NSH"
+      ],
+      "teams_full": [
+        "Seattle Kraken",
+        "Nashville Predators"
+      ],
+      "title": "Kraken 8, Predators 2: Eberle and Beniers Each Post Four Points in a Rout",
+      "desc": "The Kraken snapped a three-game losing streak with an 8-2 rout of the Predators in Nashville, as Jordan Eberle and Matty Beniers each finished with four points.",
+      "url": "/nhl/pages/kraken-at-predators-recap-20261215.html",
+      "because": null
+    },
+    {
+      "id": "recap-cgy-buf-20261215",
+      "type": "recap",
+      "date": "Dec. 15",
+      "teams": [
+        "CGY",
+        "BUF"
+      ],
+      "teams_full": [
+        "Calgary Flames",
+        "Buffalo Sabres"
+      ],
+      "title": "Sabres 4, Flames 3: Thompson Breakaway in Overtime Ends a Calgary Rally",
+      "desc": "Buffalo beat Calgary 4-3 in overtime after the Flames tied the game in the final seconds of regulation, and the Sabres won their third straight.",
+      "url": "/nhl/pages/flames-at-sabres-recap-20261215.html",
+      "because": null
+    },
+    {
+      "id": "recap-fla-bos-20261215",
+      "type": "recap",
+      "date": "Dec. 15",
+      "teams": [
+        "FLA",
+        "BOS"
+      ],
+      "teams_full": [
+        "Florida Panthers",
+        "Boston Bruins"
+      ],
+      "title": "Bruins 4, Panthers 3: Peterka Ends Boston Comeback in Overtime",
+      "desc": "Boston erased a two-goal third-period deficit to beat Florida 4-3 in overtime, ending Jacob Markstrom's eight-game winning streak.",
+      "url": "/nhl/pages/panthers-at-bruins-recap-20261215.html",
+      "because": null
+    },
+    {
+      "id": "recap-la-det-20261215",
+      "type": "recap",
+      "date": "Dec. 15",
+      "teams": [
+        "LA",
+        "DET"
+      ],
+      "teams_full": [
+        "Los Angeles Kings",
+        "Detroit Red Wings"
+      ],
+      "title": "Red Wings 3, Kings 0: Postava Shutout Snaps Detroit's Seven-Game Skid",
+      "desc": "Michal Postava's 30-save shutout ended Detroit's seven-game skid, and Los Angeles dropped its third straight as it opened a five-game trip.",
+      "url": "/nhl/pages/kings-at-red-wings-recap-20261215.html",
+      "because": null
+    },
+    {
+      "id": "recap-nyr-nj-20261215",
+      "type": "recap",
+      "date": "Dec. 15",
+      "teams": [
+        "NYR",
+        "NJ"
+      ],
+      "teams_full": [
+        "New York Rangers",
+        "New Jersey Devils"
+      ],
+      "title": "Rangers 3, Devils 2: Third-Period Rally Ends Devils' 10-Game Streak",
+      "desc": "The Rangers rallied from a two-goal deficit to beat the Devils 3-2 at Prudential Center, with Mika Zibanejad scoring the winner and New Jersey's 10-game winning streak ending.",
+      "url": "/nhl/pages/rangers-at-devils-recap-20261215.html",
+      "because": null
+    },
+    {
+      "id": "recap-car-cbj-20261215",
+      "type": "recap",
+      "date": "Dec. 15",
+      "teams": [
+        "CAR",
+        "CBJ"
+      ],
+      "teams_full": [
+        "Carolina Hurricanes",
+        "Columbus Blue Jackets"
+      ],
+      "title": "Hurricanes 8, Blue Jackets 2: Blake and Stankoven Power Carolina to a Fifth Straight Win",
+      "desc": "Carolina's second line of Taylor Hall, Logan Stankoven, and Jackson Blake produced ten points in an 8-2 win that stretched the Hurricanes' winning streak to five and left the Blue Jackets on a three-game losing streak.",
+      "url": "/nhl/pages/hurricanes-at-blue-jackets-recap-20261215.html",
+      "because": null
+    },
     {
       "id": "preview-nyr-nj-20261215",
       "type": "preview",

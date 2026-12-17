@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T16:21:30Z",
+  "updated": "2026-12-17T03:19:00Z",
   "items": [
+    {
+      "id": "recap-sa-cle-20261215",
+      "type": "recap",
+      "date": "Dec. 15",
+      "teams": [
+        "SA",
+        "CLE"
+      ],
+      "teams_full": [
+        "San Antonio Spurs",
+        "Cleveland Cavaliers"
+      ],
+      "title": "Spurs 117, Cavaliers 113: Wembanyama Takes Over in the Fourth",
+      "desc": "Victor Wembanyama's 15 straight fourth-quarter points carried San Antonio past Cleveland, which lost its fourth straight game and fell to 10-16.",
+      "url": "/nba/pages/spurs-at-cavaliers-recap-20261215.html",
+      "because": null
+    },
     {
       "id": "preview-sa-cle-20261215",
       "type": "preview",
