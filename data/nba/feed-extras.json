@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-sa-cle-20261215": {
+      "tone": [
+        {
+          "team": "SA",
+          "short": "Spurs",
+          "color": "#000000",
+          "home": {
+            "city": "San Antonio",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Cleveland",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.12,
+            "n": 4
+          }
+        },
+        {
+          "team": "CLE",
+          "short": "Cavaliers",
+          "color": "#860038",
+          "home": {
+            "city": "Cleveland",
+            "s": 0.04,
+            "n": null
+          },
+          "opp": {
+            "city": "San Antonio",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.7,
+            "n": 4
+          }
+        }
+      ],
+      "published": "2026-12-17T03:19:03Z"
+    },
     "preview-sa-cle-20261215": {
       "tone": [
         {
