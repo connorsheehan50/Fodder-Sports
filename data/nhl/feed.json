@@ -1,6 +1,142 @@
 {
-  "updated": "2026-12-17T17:28:35Z",
+  "updated": "2026-12-17T14:29:43-05:00",
   "items": [
+    {
+      "id": "preview-stl-bos-20261217",
+      "type": "preview",
+      "date": "Dec. 17",
+      "teams": [
+        "STL",
+        "BOS"
+      ],
+      "teams_full": [
+        "St. Louis Blues",
+        "Boston Bruins"
+      ],
+      "title": "Blues at Bruins",
+      "desc": "The Blues bring a four-game winless streak to TD Garden in search of wild card ground, while the shorthanded Bruins try to build on Tuesday's comeback win over Florida.",
+      "url": "/nhl/pages/blues-at-bruins-20261217.html",
+      "because": null
+    },
+    {
+      "id": "preview-cgy-tb-20261217",
+      "type": "preview",
+      "date": "Dec. 17",
+      "teams": [
+        "CGY",
+        "TB"
+      ],
+      "teams_full": [
+        "Calgary Flames",
+        "Tampa Bay Lightning"
+      ],
+      "title": "Flames at Lightning",
+      "desc": "The Flames look to add to their road trip after stealing a point in Buffalo, while the banged-up Lightning try to shake off a chippy 6-2 loss to Pittsburgh and the loss of Andrei Vasilevskiy.",
+      "url": "/nhl/pages/flames-at-lightning-20261217.html",
+      "because": null
+    },
+    {
+      "id": "preview-car-utah-20261217",
+      "type": "preview",
+      "date": "Dec. 17",
+      "teams": [
+        "CAR",
+        "UTA"
+      ],
+      "teams_full": [
+        "Carolina Hurricanes",
+        "Utah Mammoth"
+      ],
+      "title": "Hurricanes at Mammoth",
+      "desc": "The Hurricanes bring a five-game win streak and a shot at a franchise road record to Salt Lake City, where the Mammoth are trying to extend a four-game point streak and protect their wild-card spot.",
+      "url": "/nhl/pages/hurricanes-at-mammoth-20261217.html",
+      "because": null
+    },
+    {
+      "id": "preview-la-pit-20261217",
+      "type": "preview",
+      "date": "Dec. 17",
+      "teams": [
+        "LA",
+        "PIT"
+      ],
+      "teams_full": [
+        "Los Angeles Kings",
+        "Pittsburgh Penguins"
+      ],
+      "title": "Kings at Penguins",
+      "desc": "The Kings try to stop a three-game losing streak and find scoring beyond their top line, while the Penguins try to build on a 7-3 run amid Erik Karlsson trade talk.",
+      "url": "/nhl/pages/kings-at-penguins-20261217.html",
+      "because": null
+    },
+    {
+      "id": "preview-sea-cbj-20261217",
+      "type": "preview",
+      "date": "Dec. 17",
+      "teams": [
+        "SEA",
+        "CBJ"
+      ],
+      "teams_full": [
+        "Seattle Kraken",
+        "Columbus Blue Jackets"
+      ],
+      "title": "Kraken at Blue Jackets",
+      "desc": "The Kraken arrive in Columbus off an 8-2 rout and chasing a Pacific playoff spot, while the Blue Jackets try to stop a three-game losing streak after an 8-2 defeat of their own.",
+      "url": "/nhl/pages/kraken-at-blue-jackets-20261217.html",
+      "because": null
+    },
+    {
+      "id": "preview-tor-nj-20261217",
+      "type": "preview",
+      "date": "Dec. 17",
+      "teams": [
+        "TOR",
+        "NJ"
+      ],
+      "teams_full": [
+        "Toronto Maple Leafs",
+        "New Jersey Devils"
+      ],
+      "title": "Maple Leafs at Devils",
+      "desc": "The Devils try to bounce back after their 10-game winning streak ended, while the Maple Leafs arrive in Newark looking to stop a slide that has left them with one win in six games.",
+      "url": "/nhl/pages/maple-leafs-at-devils-20261217.html",
+      "because": null
+    },
+    {
+      "id": "preview-det-wsh-20261217",
+      "type": "preview",
+      "date": "Dec. 17",
+      "teams": [
+        "DET",
+        "WSH"
+      ],
+      "teams_full": [
+        "Detroit Red Wings",
+        "Washington Capitals"
+      ],
+      "title": "Red Wings at Capitals",
+      "desc": "The Red Wings try to build on the shutout that ended their seven-game winless skid, while the Capitals come home riding five straight road wins.",
+      "url": "/nhl/pages/red-wings-at-capitals-20261217.html",
+      "because": null
+    },
+    {
+      "id": "preview-dal-edm-20261217",
+      "type": "preview",
+      "date": "Dec. 17",
+      "teams": [
+        "DAL",
+        "EDM"
+      ],
+      "teams_full": [
+        "Dallas Stars",
+        "Edmonton Oilers"
+      ],
+      "title": "Stars at Oilers",
+      "desc": "The Stars open a three-game trip looking to bounce back from a loss to Washington, while the Oilers return home aiming to shake off the defeat in Montreal that ended their seven-game winning streak.",
+      "url": "/nhl/pages/stars-at-oilers-20261217.html",
+      "because": null
+    },
     {
       "id": "recap-van-ana-20261216",
       "type": "recap",

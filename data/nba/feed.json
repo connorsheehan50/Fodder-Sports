@@ -1,6 +1,57 @@
 {
-  "updated": "2026-12-17T17:28:35Z",
+  "updated": "2026-12-17T14:29:43-05:00",
   "items": [
+    {
+      "id": "preview-atl-den-20261217",
+      "type": "preview",
+      "date": "Dec. 17",
+      "teams": [
+        "ATL",
+        "DEN"
+      ],
+      "teams_full": [
+        "Atlanta Hawks",
+        "Denver Nuggets"
+      ],
+      "title": "Hawks at Nuggets",
+      "desc": "The shorthanded Hawks try to close their West Coast trip on a high note, while the Nuggets play their first game since trading Aaron Gordon in a bid to keep Nikola Jokic's title window open.",
+      "url": "/nba/pages/hawks-at-nuggets-20261217.html",
+      "because": null
+    },
+    {
+      "id": "preview-dal-phi-20261217",
+      "type": "preview",
+      "date": "Dec. 17",
+      "teams": [
+        "DAL",
+        "PHI"
+      ],
+      "teams_full": [
+        "Dallas Mavericks",
+        "Philadelphia 76ers"
+      ],
+      "title": "Mavericks at 76ers",
+      "desc": "The Mavericks chase a fourth straight win on the second night of a back-to-back, while the 76ers try to end a four-game losing streak with Jaylen Brown possibly returning.",
+      "url": "/nba/pages/mavericks-at-76ers-20261217.html",
+      "because": null
+    },
+    {
+      "id": "preview-por-ind-20261217",
+      "type": "preview",
+      "date": "Dec. 17",
+      "teams": [
+        "POR",
+        "IND"
+      ],
+      "teams_full": [
+        "Portland Trail Blazers",
+        "Indiana Pacers"
+      ],
+      "title": "Trail Blazers at Pacers",
+      "desc": "The Trail Blazers try to stop a four-game losing streak without Damian Lillard, while the surging Pacers play on a second straight night without Tyrese Haliburton.",
+      "url": "/nba/pages/trail-blazers-at-pacers-20261217.html",
+      "because": null
+    },
     {
       "id": "recap-mil-hou-20261216",
       "type": "recap",
