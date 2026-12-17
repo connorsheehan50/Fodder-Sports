@@ -1,6 +1,227 @@
 {
-  "updated": "2026-12-17T03:19:00Z",
+  "updated": "2026-12-17T17:28:35Z",
   "items": [
+    {
+      "id": "recap-mil-hou-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "MIL",
+        "HOU"
+      ],
+      "teams_full": [
+        "Milwaukee Bucks",
+        "Houston Rockets"
+      ],
+      "title": "Rockets 122, Bucks 111: Fast Breaks Sink Milwaukee Before a Late Rally",
+      "desc": "The Rockets beat the Bucks 122-111 after leading by as many as 36 points, and Milwaukee's 45-20 fourth quarter only trimmed a loss that Houston controlled through three quarters.",
+      "url": "/nba/pages/bucks-at-rockets-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-cle-orl-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "CLE",
+        "ORL"
+      ],
+      "teams_full": [
+        "Cleveland Cavaliers",
+        "Orlando Magic"
+      ],
+      "title": "Cavaliers 130, Magic 112: Harden and Mobley Power Cleveland Past Orlando",
+      "desc": "The Cavaliers beat the Magic 130-112 to snap a four-game losing streak, with James Harden and Evan Mobley leading the way while Orlando played without Paolo Banchero and Franz Wagner.",
+      "url": "/nba/pages/cavaliers-at-magic-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-lac-cha-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "LAC",
+        "CHA"
+      ],
+      "teams_full": [
+        "LA Clippers",
+        "Charlotte Hornets"
+      ],
+      "title": "Hornets 109, Clippers 86: Miller and White Power Charlotte Past Los Angeles",
+      "desc": "Brandon Miller and Coby White led the Hornets past the Clippers, 109-86, as Los Angeles lost its fifth straight game on the day it completed a three-veteran trade.",
+      "url": "/nba/pages/clippers-at-hornets-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-mia-mem-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "MIA",
+        "MEM"
+      ],
+      "teams_full": [
+        "Miami Heat",
+        "Memphis Grizzlies"
+      ],
+      "title": "Grizzlies 113, Heat 106: Cedric Coward Scores 17 in the Fourth Quarter",
+      "desc": "Cedric Coward scored 17 of his 27 points in the fourth quarter to lift the shorthanded Grizzlies past the Heat, 113-106, as Bam Adebayo's 30 points were not enough for Miami.",
+      "url": "/nba/pages/heat-at-grizzlies-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-utah-chi-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "UTAH",
+        "CHI"
+      ],
+      "teams_full": [
+        "Utah Jazz",
+        "Chicago Bulls"
+      ],
+      "title": "Bulls 131, Jazz 96: Chicago's bench routs Utah",
+      "desc": "Chicago beat Utah 131-96 behind 62 bench points, and the Jazz, now 7-21, lost their third straight game while their returning starters still have not found a fit.",
+      "url": "/nba/pages/jazz-at-bulls-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-sac-okc-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "SAC",
+        "OKC"
+      ],
+      "teams_full": [
+        "Sacramento Kings",
+        "Oklahoma City Thunder"
+      ],
+      "title": "Thunder 113, Kings 102: Gilgeous-Alexander and Mara power Oklahoma City",
+      "desc": "Oklahoma City beat Sacramento 113-102 for its third straight win behind Shai Gilgeous-Alexander and Aday Mara, while the 3-22 Kings got a 5-for-20 night from rookie Darius Acuff Jr.",
+      "url": "/nba/pages/kings-at-thunder-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-ny-no-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "NY",
+        "NO"
+      ],
+      "teams_full": [
+        "New York Knicks",
+        "New Orleans Pelicans"
+      ],
+      "title": "Knicks 114, Pelicans 113: Brunson's Late Jumper Decides a Close Game in New Orleans",
+      "desc": "Jalen Brunson's 13-foot jumper with 29 seconds left sent the Knicks past the Pelicans, who had Zion Williamson at 28 points and still lost a one-possession game at home.",
+      "url": "/nba/pages/knicks-at-pelicans-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-lal-min-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "LAL",
+        "MIN"
+      ],
+      "teams_full": [
+        "Los Angeles Lakers",
+        "Minnesota Timberwolves"
+      ],
+      "title": "Lakers 121, Timberwolves 118: Doncic's 31-Point Quarter Holds Off a Minnesota Rally",
+      "desc": "Luka Doncic scored 42 and Austin Reaves added 35 as the Lakers held off a Timberwolves comeback, with Walker Kessler's late block on LaMelo Ball sealing it for Los Angeles.",
+      "url": "/nba/pages/lakers-at-timberwolves-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-dal-bkn-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "DAL",
+        "BKN"
+      ],
+      "teams_full": [
+        "Dallas Mavericks",
+        "Brooklyn Nets"
+      ],
+      "title": "Mavericks 124, Nets 118: Cooper Flagg's 35 Points and 13 Assists Power Dallas Comeback",
+      "desc": "Cooper Flagg scored 35 points and handed out 13 assists to lift Dallas past Brooklyn, which fell to 2-9 at home.",
+      "url": "/nba/pages/mavericks-at-nets-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-sa-tor-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "SA",
+        "TOR"
+      ],
+      "teams_full": [
+        "San Antonio Spurs",
+        "Toronto Raptors"
+      ],
+      "title": "Spurs 106, Raptors 93: Wembanyama's Eight Blocks Anchor San Antonio Past Toronto Without Barnes",
+      "desc": "Victor Wembanyama and Stephon Castle led the Spurs past the Raptors, while Toronto lost Scottie Barnes to a right knee contusion in the third quarter.",
+      "url": "/nba/pages/spurs-at-raptors-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-phx-det-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "PHX",
+        "DET"
+      ],
+      "teams_full": [
+        "Phoenix Suns",
+        "Detroit Pistons"
+      ],
+      "title": "Suns 120, Pistons 108: Booker Scores 40 and Phoenix Forces 17 Turnovers",
+      "desc": "Devin Booker scored 40 and Phoenix forced 17 turnovers to beat Detroit, which dropped a third straight game even with Jalen Duren back from a 23-game absence.",
+      "url": "/nba/pages/suns-at-pistons-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-gs-ind-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "GS",
+        "IND"
+      ],
+      "teams_full": [
+        "Golden State Warriors",
+        "Indiana Pacers"
+      ],
+      "title": "Pacers 129, Warriors 106: Oubre Scores 33 as Golden State Struggles Without Curry",
+      "desc": "Indiana beat Golden State 129-106 behind Kelly Oubre Jr. and 18 threes, while the Warriors' offense sagged again without Stephen Curry.",
+      "url": "/nba/pages/warriors-at-pacers-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-wsh-bos-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "WSH",
+        "BOS"
+      ],
+      "teams_full": [
+        "Washington Wizards",
+        "Boston Celtics"
+      ],
+      "title": "Celtics 119, Wizards 114: Tatum Three Sends Boston Past Davis and Washington",
+      "desc": "Jayson Tatum scored 36 points and hit the go-ahead three as Boston beat Washington without Paul George, Derrick White and Payton Pritchard, while Anthony Davis's 31 points were not enough for the Wizards.",
+      "url": "/nba/pages/wizards-at-celtics-recap-20261216.html",
+      "because": null
+    },
     {
       "id": "recap-sa-cle-20261215",
       "type": "recap",

@@ -1,6 +1,74 @@
 {
-  "updated": "2026-12-17T03:19:00Z",
+  "updated": "2026-12-17T17:28:35Z",
   "items": [
+    {
+      "id": "recap-van-ana-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "VAN",
+        "ANA"
+      ],
+      "teams_full": [
+        "Vancouver Canucks",
+        "Anaheim Ducks"
+      ],
+      "title": "Ducks 4, Canucks 2: Gauthier Goal Breaks a Tie in the Third",
+      "desc": "Cutter Gauthier broke a 2-2 tie early in the third as Anaheim beat Vancouver 4-2, while the Canucks lost Elias Pettersson in the first period and fell to 7-27-2.",
+      "url": "/nhl/pages/canucks-at-ducks-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-nyi-col-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "NYI",
+        "COL"
+      ],
+      "teams_full": [
+        "New York Islanders",
+        "Colorado Avalanche"
+      ],
+      "title": "Avalanche 5, Islanders 3: Nicolas Roy's Hat Trick Carries Colorado Past Varlamov's Ejection",
+      "desc": "The Avalanche beat the Islanders 5-3, with Nicolas Roy's first NHL hat trick sealing a win that ended New York's franchise-record 11-game road point streak after Semyon Varlamov was ejected in the third period.",
+      "url": "/nhl/pages/islanders-at-avalanche-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-nyr-phi-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "NYR",
+        "PHI"
+      ],
+      "teams_full": [
+        "New York Rangers",
+        "Philadelphia Flyers"
+      ],
+      "title": "Flyers 4, Rangers 2: Early Goals Hold Off a Late Rangers Rally",
+      "desc": "The Flyers held off the Rangers 4-2 after building a 3-0 second-period lead, and New York's three-game winning streak ended despite two late power-play goals from Alexis Lafreniere.",
+      "url": "/nhl/pages/rangers-at-flyers-recap-20261216.html",
+      "because": null
+    },
+    {
+      "id": "recap-sj-vgk-20261216",
+      "type": "recap",
+      "date": "Dec. 16",
+      "teams": [
+        "SJ",
+        "VGK"
+      ],
+      "teams_full": [
+        "San Jose Sharks",
+        "Vegas Golden Knights"
+      ],
+      "title": "Sharks 4, Golden Knights 3: Shootout Win Extends Celebrini and Stenberg Streak",
+      "desc": "The Sharks beat the Golden Knights in a shootout, with Celebrini and Stenberg extending their simultaneous point streaks while Vegas dropped its third straight game.",
+      "url": "/nhl/pages/sharks-at-golden-knights-recap-20261216.html",
+      "because": null
+    },
     {
       "id": "recap-tb-pit-20261215",
       "type": "recap",
