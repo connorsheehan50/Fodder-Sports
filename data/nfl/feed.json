@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "seahawks-at-eagles-w15",
+      "type": "preview",
+      "date": "Sat, Dec. 19 · 5:00 PM ET",
+      "teams": [
+        "SEA",
+        "PHI"
+      ],
+      "teams_full": [
+        "Seattle Seahawks",
+        "Philadelphia Eagles"
+      ],
+      "title": "#10 Seattle at #28 Philadelphia",
+      "desc": "Jaxon Smith-Njigba's record chase meets an Eagles team coming off its worst loss in years",
+      "url": "/nfl/pages/seahawks-at-eagles-w15.html",
+      "because": null
+    },
+    {
       "id": "recap-sf-lac-w15",
       "type": "recap",
       "date": "Dec. 17",
