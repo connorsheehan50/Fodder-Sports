@@ -1,6 +1,141 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-por-ind-20261217": {
+      "tone": [
+        {
+          "team": "POR",
+          "short": "Trail Blazers",
+          "color": "#de2d31",
+          "home": {
+            "city": "Portland",
+            "s": 0.41,
+            "n": null
+          },
+          "opp": {
+            "city": "Indiana",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.15,
+            "n": 4
+          }
+        },
+        {
+          "team": "IND",
+          "short": "Pacers",
+          "color": "#0c2340",
+          "home": {
+            "city": "Indiana",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Portland",
+            "s": 0.14,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.01,
+            "n": 4
+          }
+        }
+      ],
+      "published": "2026-12-18T17:34:44Z"
+    },
+    "recap-dal-phi-20261217": {
+      "tone": [
+        {
+          "team": "DAL",
+          "short": "Mavericks",
+          "color": "#0064b1",
+          "home": {
+            "city": "Dallas",
+            "s": 0.05,
+            "n": null
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": 0.32,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.05,
+            "n": 30
+          }
+        },
+        {
+          "team": "PHI",
+          "short": "76ers",
+          "color": "#e01234",
+          "home": {
+            "city": "Philadelphia",
+            "s": -0.29,
+            "n": null
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": -0.21,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.23,
+            "n": 30
+          }
+        }
+      ],
+      "published": "2026-12-18T17:34:44Z"
+    },
+    "recap-atl-den-20261217": {
+      "tone": [
+        {
+          "team": "ATL",
+          "short": "Hawks",
+          "color": "#c8102e",
+          "home": {
+            "city": "Atlanta",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Denver",
+            "s": 0.25,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.27,
+            "n": 11
+          }
+        },
+        {
+          "team": "DEN",
+          "short": "Nuggets",
+          "color": "#0e2240",
+          "home": {
+            "city": "Denver",
+            "s": -0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Atlanta",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.07,
+            "n": 11
+          }
+        }
+      ],
+      "published": "2026-12-18T17:34:44Z"
+    },
     "preview-atl-den-20261217": {
       "tone": [
         {
