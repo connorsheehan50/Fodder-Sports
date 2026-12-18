@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-sf-lac-w15": {
+      "tone": [
+        {
+          "team": "SF",
+          "short": "49ers",
+          "color": "#AA0000",
+          "home": {
+            "city": "San Francisco",
+            "s": 0.28,
+            "n": 24
+          },
+          "opp": {
+            "city": "Chargers",
+            "s": 0.37,
+            "n": 8
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.22,
+            "n": 153
+          }
+        },
+        {
+          "team": "LAC",
+          "short": "Chargers",
+          "color": "#0076b7",
+          "home": {
+            "city": "Chargers",
+            "s": -0.45,
+            "n": 8
+          },
+          "opp": {
+            "city": "San Francisco",
+            "s": -0.42,
+            "n": 24
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.43,
+            "n": 153
+          }
+        }
+      ],
+      "published": "2026-12-18T21:43:10Z"
+    },
     "49ers-at-chargers-w15": {
       "tone": [
         {
