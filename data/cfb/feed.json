@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T03:02:21Z",
+  "updated": "2026-12-18T07:57:59Z",
   "items": [
     {
       "id": "preview-84-252-20261218",
@@ -16,6 +16,21 @@
       "title": "No. 9 Indiana at No. 8 BYU",
       "desc": "Reigning national champion Indiana opens the College Football Playoff first round on the road with a chip on its shoulder, while BYU hosts its first CFP game nearly at full health, with a Peach Bowl quarterfinal against top-seeded Georgia waiting for the winner.",
       "url": "/cfb/pages/indiana-at-byu-20261218.html",
+      "because": null
+    },
+    {
+      "id": "breaking-castellanos-20261217",
+      "type": "breaking",
+      "date": "Dec. 17",
+      "teams": [
+        "2641"
+      ],
+      "teams_full": [
+        "Texas Tech Red Raiders"
+      ],
+      "title": "Judge Clears Castellanos to Play for Texas Tech in CFP Game at Miami",
+      "desc": "A Lubbock judge granted Texas Tech's quarterback a temporary restraining order Thursday night, two days after a Kentucky appeals ruling made him ineligible. The order covers any remaining games. No CFP response to the ruling had been reported as of late Thursday.",
+      "url": "/cfb/pages/breaking-castellanos-20261217.html",
       "because": null
     }
   ]
