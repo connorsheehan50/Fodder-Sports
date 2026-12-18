@@ -1,6 +1,57 @@
 {
-  "updated": "2026-12-17T14:29:43-05:00",
+  "updated": "2026-12-18T12:34:35-05:00",
   "items": [
+    {
+      "id": "recap-por-ind-20261217",
+      "type": "recap",
+      "date": "Dec. 17",
+      "teams": [
+        "POR",
+        "IND"
+      ],
+      "teams_full": [
+        "Portland Trail Blazers",
+        "Indiana Pacers"
+      ],
+      "title": "Trail Blazers 108, Pacers 100: Morant and Avdija Snap a Four-Game Skid",
+      "desc": "Portland ended a four-game losing streak behind Ja Morant's 13 assists and Deni Avdija's 22 points, while Indiana played without Tyrese Haliburton on the second night of a back-to-back.",
+      "url": "/nba/pages/trail-blazers-at-pacers-recap-20261217.html",
+      "because": null
+    },
+    {
+      "id": "recap-dal-phi-20261217",
+      "type": "recap",
+      "date": "Dec. 17",
+      "teams": [
+        "DAL",
+        "PHI"
+      ],
+      "teams_full": [
+        "Dallas Mavericks",
+        "Philadelphia 76ers"
+      ],
+      "title": "76ers 111, Mavericks 108: Maxey's Logo Three Sinks Flagg's First Triple-Double",
+      "desc": "Philadelphia snapped a four-game losing streak with a 111-108 win over Dallas, as Tyrese Maxey's late logo three answered Cooper Flagg's first career triple-double.",
+      "url": "/nba/pages/mavericks-at-76ers-recap-20261217.html",
+      "because": null
+    },
+    {
+      "id": "recap-atl-den-20261217",
+      "type": "recap",
+      "date": "Dec. 17",
+      "teams": [
+        "ATL",
+        "DEN"
+      ],
+      "teams_full": [
+        "Atlanta Hawks",
+        "Denver Nuggets"
+      ],
+      "title": "Hawks 122, Nuggets 115: Alexander-Walker Powers a Comeback From 19 Down",
+      "desc": "Atlanta rallied from a 19-point deficit to beat Denver in the Nuggets' first game after trading Aaron Gordon, with Nickeil Alexander-Walker scoring 32.",
+      "url": "/nba/pages/hawks-at-nuggets-recap-20261217.html",
+      "because": null
+    },
     {
       "id": "preview-atl-den-20261217",
       "type": "preview",

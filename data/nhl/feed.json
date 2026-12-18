@@ -1,6 +1,125 @@
 {
-  "updated": "2026-12-17T14:29:43-05:00",
+  "updated": "2026-12-18T12:34:35-05:00",
   "items": [
+    {
+      "id": "recap-stl-bos-20261217",
+      "type": "recap",
+      "date": "Dec. 17",
+      "teams": [
+        "STL",
+        "BOS"
+      ],
+      "teams_full": [
+        "St. Louis Blues",
+        "Boston Bruins"
+      ],
+      "title": "Blues 5, Bruins 3: McTavish Scores Twice to End a Four-Game Skid",
+      "desc": "St. Louis ended a four-game slide with a 5-3 win in Boston, while the Bruins fell flat early and trailed 3-0 after the first period despite Pastrnak's return.",
+      "url": "/nhl/pages/blues-at-bruins-recap-20261217.html",
+      "because": null
+    },
+    {
+      "id": "recap-la-pit-20261217",
+      "type": "recap",
+      "date": "Dec. 17",
+      "teams": [
+        "LA",
+        "PIT"
+      ],
+      "teams_full": [
+        "Los Angeles Kings",
+        "Pittsburgh Penguins"
+      ],
+      "title": "Kings 3, Penguins 2 (OT): Haula Ends It, and Murashov Keeps Pittsburgh in the Game",
+      "desc": "Erik Haula scored in overtime as Los Angeles beat Pittsburgh 3-2, while rookie Sergei Murashov kept the Penguins close despite a lopsided shot count.",
+      "url": "/nhl/pages/kings-at-penguins-recap-20261217.html",
+      "because": null
+    },
+    {
+      "id": "recap-sea-cbj-20261217",
+      "type": "recap",
+      "date": "Dec. 17",
+      "teams": [
+        "SEA",
+        "CBJ"
+      ],
+      "teams_full": [
+        "Seattle Kraken",
+        "Columbus Blue Jackets"
+      ],
+      "title": "Blue Jackets 4, Kraken 3 (OT): Knies Ends It After Kakko's Late Tie",
+      "desc": "Matthew Knies scored in overtime to give Columbus a 4-3 win over Seattle, which had tied the game in regulation after Ryan Winterton's two goals.",
+      "url": "/nhl/pages/kraken-at-blue-jackets-recap-20261217.html",
+      "because": null
+    },
+    {
+      "id": "recap-car-utah-20261217",
+      "type": "recap",
+      "date": "Dec. 17",
+      "teams": [
+        "CAR",
+        "UTA"
+      ],
+      "teams_full": [
+        "Carolina Hurricanes",
+        "Utah Mammoth"
+      ],
+      "title": "Mammoth 1, Hurricanes 0: Vejmelka Shuts Out the Defending Champions",
+      "desc": "Karel Vejmelka made 29 saves for his fourth shutout of the season, and Logan Cooley's power-play goal in the second period was enough as Utah beat Carolina 1-0.",
+      "url": "/nhl/pages/hurricanes-at-mammoth-recap-20261217.html",
+      "because": null
+    },
+    {
+      "id": "recap-tor-nj-20261217",
+      "type": "recap",
+      "date": "Dec. 17",
+      "teams": [
+        "TOR",
+        "NJ"
+      ],
+      "teams_full": [
+        "Toronto Maple Leafs",
+        "New Jersey Devils"
+      ],
+      "title": "Devils 2, Maple Leafs 1: Hischier and Brown Score, and Toronto's Late Goal Spoils a Shutout",
+      "desc": "New Jersey beat Toronto 2-1 as Nico Hischier and Connor Brown scored, while the Maple Leafs lost their third straight game despite a late goal.",
+      "url": "/nhl/pages/maple-leafs-at-devils-recap-20261217.html",
+      "because": null
+    },
+    {
+      "id": "recap-det-wsh-20261217",
+      "type": "recap",
+      "date": "Dec. 17",
+      "teams": [
+        "DET",
+        "WSH"
+      ],
+      "teams_full": [
+        "Detroit Red Wings",
+        "Washington Capitals"
+      ],
+      "title": "Red Wings 4, Capitals 1: Early Goals and Postava End Washington's Five-Game Streak",
+      "desc": "Detroit scored on its first two shots, and Michal Postava made 23 saves for his second straight win as Washington's winning streak ended at home.",
+      "url": "/nhl/pages/red-wings-at-capitals-recap-20261217.html",
+      "because": null
+    },
+    {
+      "id": "recap-dal-edm-20261217",
+      "type": "recap",
+      "date": "Dec. 17",
+      "teams": [
+        "DAL",
+        "EDM"
+      ],
+      "teams_full": [
+        "Dallas Stars",
+        "Edmonton Oilers"
+      ],
+      "title": "Oilers 5, Stars 1: Draisaitl Hits 30 Goals and McDavid Scores Twice",
+      "desc": "Edmonton beat Dallas 5-1 as Leon Draisaitl and Connor McDavid each scored twice, and Draisaitl's 30th goal made him the first player to reach 30 this season.",
+      "url": "/nhl/pages/stars-at-oilers-recap-20261217.html",
+      "because": null
+    },
     {
       "id": "preview-stl-bos-20261217",
       "type": "preview",
