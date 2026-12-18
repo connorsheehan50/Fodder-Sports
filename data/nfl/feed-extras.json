@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "seahawks-at-eagles-w15": {
+      "tone": [
+        {
+          "team": "SEA",
+          "short": "Seahawks",
+          "color": "#002244",
+          "home": {
+            "city": "Seattle",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": 0.0,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.1,
+            "n": null
+          }
+        },
+        {
+          "team": "PHI",
+          "short": "Eagles",
+          "color": "#004C54",
+          "home": {
+            "city": "Philadelphia",
+            "s": -0.6,
+            "n": null
+          },
+          "opp": {
+            "city": "Seattle",
+            "s": -0.5,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.7,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-18T21:45:46Z"
+    },
     "recap-sf-lac-w15": {
       "tone": [
         {
