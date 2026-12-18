@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "bears-at-bills-w15",
+      "type": "preview",
+      "date": "Sat, Dec. 19 · 8:20 PM ET",
+      "teams": [
+        "CHI",
+        "BUF"
+      ],
+      "teams_full": [
+        "Chicago Bears",
+        "Buffalo Bills"
+      ],
+      "title": "#2 Chicago at #3 Buffalo",
+      "desc": "Two 11-2 teams meet in Orchard Park, with the Bears' playoff spot and the Bills' division title both in play",
+      "url": "/nfl/pages/bears-at-bills-w15.html",
+      "because": null
+    },
+    {
       "id": "seahawks-at-eagles-w15",
       "type": "preview",
       "date": "Sat, Dec. 19 · 5:00 PM ET",
