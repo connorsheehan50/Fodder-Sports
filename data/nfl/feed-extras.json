@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "bears-at-bills-w15": {
+      "tone": [
+        {
+          "team": "CHI",
+          "short": "Bears",
+          "color": "#C83803",
+          "home": {
+            "city": "Chicago",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Buffalo",
+            "s": 0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "BUF",
+          "short": "Bills",
+          "color": "#00338D",
+          "home": {
+            "city": "Buffalo",
+            "s": 0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "Chicago",
+            "s": 0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.3,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-18T21:49:02Z"
+    },
     "seahawks-at-eagles-w15": {
       "tone": [
         {
