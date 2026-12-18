@@ -1,4 +1,50 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
-  "items": {}
+  "items": {
+    "preview-84-252-20261218": {
+      "tone": [
+        {
+          "team": "84",
+          "short": "Indiana",
+          "color": "#970310",
+          "home": {
+            "city": "Indiana",
+            "s": 0.12,
+            "n": null
+          },
+          "opp": {
+            "city": "BYU",
+            "s": -0.08,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.07,
+            "n": 5
+          }
+        },
+        {
+          "team": "252",
+          "short": "BYU",
+          "color": "#0047ba",
+          "home": {
+            "city": "BYU",
+            "s": 0.49,
+            "n": null
+          },
+          "opp": {
+            "city": "Indiana",
+            "s": 0.36,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": 5
+          }
+        }
+      ],
+      "published": "2026-12-18T03:02:22Z"
+    }
+  }
 }
