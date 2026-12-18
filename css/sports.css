@@ -170,3 +170,10 @@
   .tm-hero { padding: 18px; gap: 14px; }
   .tm-hero img { width: 64px; height: 64px; padding: 7px; }
 }
+
+/* "See top 50" link under each leader card, and the back link on the top-50 pages */
+.ld-card { display: flex; flex-direction: column; }
+.ld-more { display: block; margin: 4px 0 8px; padding-top: 8px; border-top: 1px solid var(--rule); font-family: var(--font-head); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); text-decoration: none; }
+.ld-more:hover { text-decoration: underline; }
+.sp-back { margin: 0 0 8px; }
+.sp-back a { font-size: 13px; text-decoration: none; }

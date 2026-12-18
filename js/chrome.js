@@ -199,7 +199,7 @@
     if (/^\/nfl(\/|$)/.test(p)) return 'nfl';
     var hub = /^\/(nba|mlb|nhl|cfb|ncaam|ncaaw|wnba|soccer)(\/|$)/.exec(p);
     if (hub) return /^(nba|mlb|nhl|cfb)$/.test(hub[1]) ? hub[1] : 'more';
-    if (/^\/(standings|stats|teams|team)(\.html)?$/.test(p)) {
+    if (/^\/(standings|stats|leaders|teams|team)(\.html)?$/.test(p)) {
       var sp = (new URLSearchParams(location.search).get('sport') || 'nfl').toLowerCase();
       return { nfl: 'nfl', nba: 'nba', mlb: 'mlb', nhl: 'nhl', ncaaf: 'cfb', cfb: 'cfb' }[sp] || 'more';
     }
