@@ -1,4 +1,22 @@
 {
-  "updated": null,
-  "items": []
+  "updated": "2026-12-18T03:02:21Z",
+  "items": [
+    {
+      "id": "preview-84-252-20261218",
+      "type": "preview",
+      "date": "Dec. 18",
+      "teams": [
+        "84",
+        "252"
+      ],
+      "teams_full": [
+        "Indiana Hoosiers",
+        "BYU Cougars"
+      ],
+      "title": "No. 9 Indiana at No. 8 BYU",
+      "desc": "Reigning national champion Indiana opens the College Football Playoff first round on the road with a chip on its shoulder, while BYU hosts its first CFP game nearly at full health, with a Peach Bowl quarterfinal against top-seeded Georgia waiting for the winner.",
+      "url": "/cfb/pages/indiana-at-byu-20261218.html",
+      "because": null
+    }
+  ]
 }
