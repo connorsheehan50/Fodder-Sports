@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-15T21:37:15Z",
+  "updated": "2026-12-18T21:41:50Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-sf-lac-w15",
+      "type": "recap",
+      "date": "Dec. 17",
+      "teams": [
+        "SF",
+        "LAC"
+      ],
+      "teams_full": [
+        "San Francisco 49ers",
+        "Los Angeles Chargers"
+      ],
+      "title": "49ers 31, Chargers 21: 49ers Take Over SoFi and Stay on Course for the No. 1 Seed",
+      "desc": "The 49ers scored touchdowns on their first three drives and held the Chargers to one conversion on 13 third downs, though two late Chargers touchdowns made the score closer than the game.",
+      "url": "/nfl/pages/49ers-at-chargers-recap-w15.html",
+      "because": null
+    },
     {
       "id": "49ers-at-chargers-w15",
       "type": "preview",
