@@ -1,804 +1,1008 @@
 {
-  "updated": "2026-12-18T12:34:35-05:00",
-  "items": [
-    {
-      "id": "recap-por-ind-20261217",
-      "type": "recap",
-      "date": "Dec. 17",
-      "teams": [
-        "POR",
-        "IND"
-      ],
-      "teams_full": [
-        "Portland Trail Blazers",
-        "Indiana Pacers"
-      ],
-      "title": "Trail Blazers 108, Pacers 100: Morant and Avdija Snap a Four-Game Skid",
-      "desc": "Portland ended a four-game losing streak behind Ja Morant's 13 assists and Deni Avdija's 22 points, while Indiana played without Tyrese Haliburton on the second night of a back-to-back.",
-      "url": "/nba/pages/trail-blazers-at-pacers-recap-20261217.html",
-      "because": null
-    },
-    {
-      "id": "recap-dal-phi-20261217",
-      "type": "recap",
-      "date": "Dec. 17",
-      "teams": [
-        "DAL",
-        "PHI"
-      ],
-      "teams_full": [
-        "Dallas Mavericks",
-        "Philadelphia 76ers"
-      ],
-      "title": "76ers 111, Mavericks 108: Maxey's Logo Three Sinks Flagg's First Triple-Double",
-      "desc": "Philadelphia snapped a four-game losing streak with a 111-108 win over Dallas, as Tyrese Maxey's late logo three answered Cooper Flagg's first career triple-double.",
-      "url": "/nba/pages/mavericks-at-76ers-recap-20261217.html",
-      "because": null
-    },
-    {
-      "id": "recap-atl-den-20261217",
-      "type": "recap",
-      "date": "Dec. 17",
-      "teams": [
-        "ATL",
-        "DEN"
-      ],
-      "teams_full": [
-        "Atlanta Hawks",
-        "Denver Nuggets"
-      ],
-      "title": "Hawks 122, Nuggets 115: Alexander-Walker Powers a Comeback From 19 Down",
-      "desc": "Atlanta rallied from a 19-point deficit to beat Denver in the Nuggets' first game after trading Aaron Gordon, with Nickeil Alexander-Walker scoring 32.",
-      "url": "/nba/pages/hawks-at-nuggets-recap-20261217.html",
-      "because": null
-    },
-    {
-      "id": "preview-atl-den-20261217",
-      "type": "preview",
-      "date": "Dec. 17",
-      "teams": [
-        "ATL",
-        "DEN"
-      ],
-      "teams_full": [
-        "Atlanta Hawks",
-        "Denver Nuggets"
-      ],
-      "title": "Hawks at Nuggets",
-      "desc": "The shorthanded Hawks try to close their West Coast trip on a high note, while the Nuggets play their first game since trading Aaron Gordon in a bid to keep Nikola Jokic's title window open.",
-      "url": "/nba/pages/hawks-at-nuggets-20261217.html",
-      "because": null
-    },
-    {
-      "id": "preview-dal-phi-20261217",
-      "type": "preview",
-      "date": "Dec. 17",
-      "teams": [
-        "DAL",
-        "PHI"
-      ],
-      "teams_full": [
-        "Dallas Mavericks",
-        "Philadelphia 76ers"
-      ],
-      "title": "Mavericks at 76ers",
-      "desc": "The Mavericks chase a fourth straight win on the second night of a back-to-back, while the 76ers try to end a four-game losing streak with Jaylen Brown possibly returning.",
-      "url": "/nba/pages/mavericks-at-76ers-20261217.html",
-      "because": null
-    },
-    {
-      "id": "preview-por-ind-20261217",
-      "type": "preview",
-      "date": "Dec. 17",
-      "teams": [
-        "POR",
-        "IND"
-      ],
-      "teams_full": [
-        "Portland Trail Blazers",
-        "Indiana Pacers"
-      ],
-      "title": "Trail Blazers at Pacers",
-      "desc": "The Trail Blazers try to stop a four-game losing streak without Damian Lillard, while the surging Pacers play on a second straight night without Tyrese Haliburton.",
-      "url": "/nba/pages/trail-blazers-at-pacers-20261217.html",
-      "because": null
-    },
-    {
-      "id": "recap-mil-hou-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "MIL",
-        "HOU"
-      ],
-      "teams_full": [
-        "Milwaukee Bucks",
-        "Houston Rockets"
-      ],
-      "title": "Rockets 122, Bucks 111: Fast Breaks Sink Milwaukee Before a Late Rally",
-      "desc": "The Rockets beat the Bucks 122-111 after leading by as many as 36 points, and Milwaukee's 45-20 fourth quarter only trimmed a loss that Houston controlled through three quarters.",
-      "url": "/nba/pages/bucks-at-rockets-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-cle-orl-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "CLE",
-        "ORL"
-      ],
-      "teams_full": [
-        "Cleveland Cavaliers",
-        "Orlando Magic"
-      ],
-      "title": "Cavaliers 130, Magic 112: Harden and Mobley Power Cleveland Past Orlando",
-      "desc": "The Cavaliers beat the Magic 130-112 to snap a four-game losing streak, with James Harden and Evan Mobley leading the way while Orlando played without Paolo Banchero and Franz Wagner.",
-      "url": "/nba/pages/cavaliers-at-magic-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-lac-cha-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "LAC",
-        "CHA"
-      ],
-      "teams_full": [
-        "LA Clippers",
-        "Charlotte Hornets"
-      ],
-      "title": "Hornets 109, Clippers 86: Miller and White Power Charlotte Past Los Angeles",
-      "desc": "Brandon Miller and Coby White led the Hornets past the Clippers, 109-86, as Los Angeles lost its fifth straight game on the day it completed a three-veteran trade.",
-      "url": "/nba/pages/clippers-at-hornets-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-mia-mem-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "MIA",
-        "MEM"
-      ],
-      "teams_full": [
-        "Miami Heat",
-        "Memphis Grizzlies"
-      ],
-      "title": "Grizzlies 113, Heat 106: Cedric Coward Scores 17 in the Fourth Quarter",
-      "desc": "Cedric Coward scored 17 of his 27 points in the fourth quarter to lift the shorthanded Grizzlies past the Heat, 113-106, as Bam Adebayo's 30 points were not enough for Miami.",
-      "url": "/nba/pages/heat-at-grizzlies-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-utah-chi-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "UTAH",
-        "CHI"
-      ],
-      "teams_full": [
-        "Utah Jazz",
-        "Chicago Bulls"
-      ],
-      "title": "Bulls 131, Jazz 96: Chicago's bench routs Utah",
-      "desc": "Chicago beat Utah 131-96 behind 62 bench points, and the Jazz, now 7-21, lost their third straight game while their returning starters still have not found a fit.",
-      "url": "/nba/pages/jazz-at-bulls-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-sac-okc-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "SAC",
-        "OKC"
-      ],
-      "teams_full": [
-        "Sacramento Kings",
-        "Oklahoma City Thunder"
-      ],
-      "title": "Thunder 113, Kings 102: Gilgeous-Alexander and Mara power Oklahoma City",
-      "desc": "Oklahoma City beat Sacramento 113-102 for its third straight win behind Shai Gilgeous-Alexander and Aday Mara, while the 3-22 Kings got a 5-for-20 night from rookie Darius Acuff Jr.",
-      "url": "/nba/pages/kings-at-thunder-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-ny-no-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "NY",
-        "NO"
-      ],
-      "teams_full": [
-        "New York Knicks",
-        "New Orleans Pelicans"
-      ],
-      "title": "Knicks 114, Pelicans 113: Brunson's Late Jumper Decides a Close Game in New Orleans",
-      "desc": "Jalen Brunson's 13-foot jumper with 29 seconds left sent the Knicks past the Pelicans, who had Zion Williamson at 28 points and still lost a one-possession game at home.",
-      "url": "/nba/pages/knicks-at-pelicans-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-lal-min-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "LAL",
-        "MIN"
-      ],
-      "teams_full": [
-        "Los Angeles Lakers",
-        "Minnesota Timberwolves"
-      ],
-      "title": "Lakers 121, Timberwolves 118: Doncic's 31-Point Quarter Holds Off a Minnesota Rally",
-      "desc": "Luka Doncic scored 42 and Austin Reaves added 35 as the Lakers held off a Timberwolves comeback, with Walker Kessler's late block on LaMelo Ball sealing it for Los Angeles.",
-      "url": "/nba/pages/lakers-at-timberwolves-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-dal-bkn-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "DAL",
-        "BKN"
-      ],
-      "teams_full": [
-        "Dallas Mavericks",
-        "Brooklyn Nets"
-      ],
-      "title": "Mavericks 124, Nets 118: Cooper Flagg's 35 Points and 13 Assists Power Dallas Comeback",
-      "desc": "Cooper Flagg scored 35 points and handed out 13 assists to lift Dallas past Brooklyn, which fell to 2-9 at home.",
-      "url": "/nba/pages/mavericks-at-nets-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-sa-tor-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "SA",
-        "TOR"
-      ],
-      "teams_full": [
-        "San Antonio Spurs",
-        "Toronto Raptors"
-      ],
-      "title": "Spurs 106, Raptors 93: Wembanyama's Eight Blocks Anchor San Antonio Past Toronto Without Barnes",
-      "desc": "Victor Wembanyama and Stephon Castle led the Spurs past the Raptors, while Toronto lost Scottie Barnes to a right knee contusion in the third quarter.",
-      "url": "/nba/pages/spurs-at-raptors-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-phx-det-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "PHX",
-        "DET"
-      ],
-      "teams_full": [
-        "Phoenix Suns",
-        "Detroit Pistons"
-      ],
-      "title": "Suns 120, Pistons 108: Booker Scores 40 and Phoenix Forces 17 Turnovers",
-      "desc": "Devin Booker scored 40 and Phoenix forced 17 turnovers to beat Detroit, which dropped a third straight game even with Jalen Duren back from a 23-game absence.",
-      "url": "/nba/pages/suns-at-pistons-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-gs-ind-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "GS",
-        "IND"
-      ],
-      "teams_full": [
-        "Golden State Warriors",
-        "Indiana Pacers"
-      ],
-      "title": "Pacers 129, Warriors 106: Oubre Scores 33 as Golden State Struggles Without Curry",
-      "desc": "Indiana beat Golden State 129-106 behind Kelly Oubre Jr. and 18 threes, while the Warriors' offense sagged again without Stephen Curry.",
-      "url": "/nba/pages/warriors-at-pacers-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-wsh-bos-20261216",
-      "type": "recap",
-      "date": "Dec. 16",
-      "teams": [
-        "WSH",
-        "BOS"
-      ],
-      "teams_full": [
-        "Washington Wizards",
-        "Boston Celtics"
-      ],
-      "title": "Celtics 119, Wizards 114: Tatum Three Sends Boston Past Davis and Washington",
-      "desc": "Jayson Tatum scored 36 points and hit the go-ahead three as Boston beat Washington without Paul George, Derrick White and Payton Pritchard, while Anthony Davis's 31 points were not enough for the Wizards.",
-      "url": "/nba/pages/wizards-at-celtics-recap-20261216.html",
-      "because": null
-    },
-    {
-      "id": "recap-sa-cle-20261215",
-      "type": "recap",
-      "date": "Dec. 15",
-      "teams": [
-        "SA",
-        "CLE"
-      ],
-      "teams_full": [
-        "San Antonio Spurs",
-        "Cleveland Cavaliers"
-      ],
-      "title": "Spurs 117, Cavaliers 113: Wembanyama Takes Over in the Fourth",
-      "desc": "Victor Wembanyama's 15 straight fourth-quarter points carried San Antonio past Cleveland, which lost its fourth straight game and fell to 10-16.",
-      "url": "/nba/pages/spurs-at-cavaliers-recap-20261215.html",
-      "because": null
-    },
-    {
-      "id": "preview-sa-cle-20261215",
-      "type": "preview",
-      "date": "Dec. 15",
-      "teams": [
-        "SA",
-        "CLE"
-      ],
-      "teams_full": [
-        "San Antonio Spurs",
-        "Cleveland Cavaliers"
-      ],
-      "title": "Spurs at Cavaliers",
-      "desc": "The best team in the NBA, San Antonio, tries to end a seven-game losing streak to Cleveland without De’Aaron Fox, while the slumping Cavaliers look for any sign of a turnaround.",
-      "url": "/nba/pages/spurs-at-cavaliers-20261215.html",
-      "because": null
-    },
-    {
-      "id": "preview-den-por-20261215",
-      "type": "preview",
-      "date": "Dec. 15",
-      "teams": [
-        "DEN",
-        "POR"
-      ],
-      "teams_full": [
-        "Denver Nuggets",
-        "Portland Trail Blazers"
-      ],
-      "title": "Nuggets at Trail Blazers",
-      "desc": "Denver tries to prove its Utah win was a turning point against a Portland team that has lost three straight and may again be without Damian Lillard.",
-      "url": "/nba/pages/nuggets-at-trail-blazers-20261215.html",
-      "because": null
-    },
-    {
-      "id": "recap-phi-orl-20261214",
-      "type": "recap",
-      "date": "Dec. 14",
-      "teams": [
-        "PHI",
-        "ORL"
-      ],
-      "teams_full": [
-        "Philadelphia 76ers",
-        "Orlando Magic"
-      ],
-      "title": "Magic 133, 76ers 101: Suggs and Black Lead Orlando Past Philadelphia Without Wagner and Banchero",
-      "desc": "Orlando beat Philadelphia 133-101 without Franz Wagner and Paolo Banchero, and the 76ers fell to 18-9 after their fourth straight loss.",
-      "url": "/nba/pages/76ers-at-magic-recap-20261214.html",
-      "because": null
-    },
-    {
-      "id": "recap-mil-dal-20261214",
-      "type": "recap",
-      "date": "Dec. 14",
-      "teams": [
-        "MIL",
-        "DAL"
-      ],
-      "teams_full": [
-        "Milwaukee Bucks",
-        "Dallas Mavericks"
-      ],
-      "title": "Mavericks 119, Bucks 104: Flagg's 35 Points and a Third-Quarter Run Carry Dallas",
-      "desc": "Cooper Flagg scored 35 points and Dallas outscored Milwaukee 40-24 in the third quarter to beat the Bucks without Kyrie Irving, sending Milwaukee to its fourth straight loss.",
-      "url": "/nba/pages/bucks-at-mavericks-recap-20261214.html",
-      "because": null
-    },
-    {
-      "id": "recap-atl-phx-20261214",
-      "type": "recap",
-      "date": "Dec. 14",
-      "teams": [
-        "ATL",
-        "PHX"
-      ],
-      "teams_full": [
-        "Atlanta Hawks",
-        "Phoenix Suns"
-      ],
-      "title": "Suns 124, Hawks 106: Booker and Gillespie Power Phoenix Past Short-Handed Atlanta",
-      "desc": "Devin Booker scored 33 and Collin Gillespie hit seven threes as the Suns beat the Hawks 124-106, a win that snapped Phoenix's losing streak while Atlanta played without Jalen Johnson.",
-      "url": "/nba/pages/hawks-at-suns-recap-20261214.html",
-      "because": null
-    },
-    {
-      "id": "recap-mia-chi-20261214",
-      "type": "recap",
-      "date": "Dec. 14",
-      "teams": [
-        "MIA",
-        "CHI"
-      ],
-      "teams_full": [
-        "Miami Heat",
-        "Chicago Bulls"
-      ],
-      "title": "Heat 125, Bulls 120: Adebayo and Antetokounmpo Hold Off Chicago's Late Charge",
-      "desc": "Bam Adebayo and Giannis Antetokounmpo led the Heat past the Bulls 125-120 after Norman Powell's 34 points nearly completed a 24-point Chicago comeback.",
-      "url": "/nba/pages/heat-at-bulls-recap-20261214.html",
-      "because": null
-    },
-    {
-      "id": "recap-ny-hou-20261214",
-      "type": "recap",
-      "date": "Dec. 14",
-      "teams": [
-        "NY",
-        "HOU"
-      ],
-      "teams_full": [
-        "New York Knicks",
-        "Houston Rockets"
-      ],
-      "title": "Knicks 113, Rockets 107: Bridges and Shamet Carry New York in Houston",
-      "desc": "The Knicks beat the Rockets 113-107 in Houston behind Mikal Bridges' season-high 30 points, a road win that gave a slumping defending champion a needed lift.",
-      "url": "/nba/pages/knicks-at-rockets-recap-20261214.html",
-      "because": null
-    },
-    {
-      "id": "recap-bkn-det-20261214",
-      "type": "recap",
-      "date": "Dec. 14",
-      "teams": [
-        "BKN",
-        "DET"
-      ],
-      "teams_full": [
-        "Brooklyn Nets",
-        "Detroit Pistons"
-      ],
-      "title": "Nets 108, Pistons 106: Randle's Turnaround at the Buzzer Sinks Detroit",
-      "desc": "Julius Randle's turnaround at the buzzer gave Brooklyn a 108-106 win in Detroit, where injuries and 20 turnovers kept the Pistons from closing it out.",
-      "url": "/nba/pages/nets-at-pistons-recap-20261214.html",
-      "because": null
-    },
-    {
-      "id": "recap-no-lal-20261214",
-      "type": "recap",
-      "date": "Dec. 14",
-      "teams": [
-        "NO",
-        "LAL"
-      ],
-      "teams_full": [
-        "New Orleans Pelicans",
-        "Los Angeles Lakers"
-      ],
-      "title": "Lakers 111, Pelicans 103: Reaves and LaRavia Hold Off New Orleans Without Doncic",
-      "desc": "The Lakers beat the Pelicans 111-103 without Luka Doncic, with Austin Reaves and Jake LaRavia carrying the offense while New Orleans faded again in the fourth quarter.",
-      "url": "/nba/pages/pelicans-at-lakers-recap-20261214.html",
-      "because": null
-    },
-    {
-      "id": "recap-tor-cha-20261214",
-      "type": "recap",
-      "date": "Dec. 14",
-      "teams": [
-        "TOR",
-        "CHA"
-      ],
-      "teams_full": [
-        "Toronto Raptors",
-        "Charlotte Hornets"
-      ],
-      "title": "Hornets 110, Raptors 99: Miller and White Lead Charlotte Past a Thin Toronto Lineup",
-      "desc": "The Hornets beat the Raptors 110-99 in Charlotte, with Brandon Miller and Coby White leading a bench-fueled push while Toronto got little help for Scottie Barnes.",
-      "url": "/nba/pages/raptors-at-hornets-recap-20261214.html",
-      "because": null
-    },
-    {
-      "id": "recap-min-utah-20261214",
-      "type": "recap",
-      "date": "Dec. 14",
-      "teams": [
-        "MIN",
-        "UTAH"
-      ],
-      "teams_full": [
-        "Minnesota Timberwolves",
-        "Utah Jazz"
-      ],
-      "title": "Timberwolves 119, Jazz 115: LaMelo Ball Returns With 29 Points",
-      "desc": "LaMelo Ball's first game back from a left ankle sprain produced 29 points and seven assists, and the Timberwolves held off a late Jazz rally to improve to 20-7 while Utah fell to 7-20.",
-      "url": "/nba/pages/timberwolves-at-jazz-recap-20261214.html",
-      "because": null
-    },
-    {
-      "id": "recap-gs-mem-20261214",
-      "type": "recap",
-      "date": "Dec. 14",
-      "teams": [
-        "GS",
-        "MEM"
-      ],
-      "teams_full": [
-        "Golden State Warriors",
-        "Memphis Grizzlies"
-      ],
-      "title": "Grizzlies 135, Warriors 129: Cedric Coward Outduels Stephen Curry",
-      "desc": "Cedric Coward's career-high 44 points outdueled Stephen Curry's 40 as the Grizzlies beat the Warriors 135-129, moving Memphis to 18-9 and dropping Golden State to 14-11.",
-      "url": "/nba/pages/warriors-at-grizzlies-recap-20261214.html",
-      "because": null
-    },
-    {
-      "id": "recap-wsh-bos-20261214",
-      "type": "recap",
-      "date": "Dec. 14",
-      "teams": [
-        "WSH",
-        "BOS"
-      ],
-      "teams_full": [
-        "Washington Wizards",
-        "Boston Celtics"
-      ],
-      "title": "Celtics 134, Wizards 103: Scheierman and 43 Assists Power a Blowout",
-      "desc": "Baylor Scheierman's 25-point bench night and Boston's 43 assists carried the Celtics past a Wizards team that never led and fell to 9-17.",
-      "url": "/nba/pages/wizards-at-celtics-recap-20261214.html",
-      "because": null
-    },
-    {
-      "id": "preview-sa-bos-20261211",
-      "type": "preview",
-      "date": "Dec. 11",
-      "teams": [
-        "SA",
-        "BOS"
-      ],
-      "teams_full": [
-        "San Antonio Spurs",
-        "Boston Celtics"
-      ],
-      "title": "Spurs vs. Celtics: The NBA Cup Final",
-      "desc": "The Spurs bring the NBA's best record to the final with Victor Wembanyama and Dylan Harper both questionable, while the Celtics arrive on a four-game win streak behind a red-hot Jayson Tatum.",
-      "url": "/nba/pages/spurs-vs-celtics-20261211.html",
-      "because": null
-    },
-    {
-      "id": "preview-chi-orl-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "CHI",
-        "ORL"
-      ],
-      "teams_full": [
-        "Chicago Bulls",
-        "Orlando Magic"
-      ],
-      "title": "Bulls at Magic",
-      "desc": "The Bulls get Norman Powell and likely Josh Giddey back as they try to stop a two-game slide, while the Magic bring a four-game road winning streak home and try to fix a 1-6 record at the Kia Center.",
-      "url": "/nba/pages/bulls-at-magic-20261210.html",
-      "because": null
-    },
-    {
-      "id": "preview-cle-mia-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "CLE",
-        "MIA"
-      ],
-      "teams_full": [
-        "Cleveland Cavaliers",
-        "Miami Heat"
-      ],
-      "title": "Cavaliers at Heat",
-      "desc": "The Heat look to bounce back from a blowout loss in Indiana and finish a season sweep of Cleveland, while the Cavaliers get Evan Mobley back and try to stop a slide of five losses in six games.",
-      "url": "/nba/pages/cavaliers-at-heat-20261210.html",
-      "because": null
-    },
-    {
-      "id": "preview-utah-lal-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "UTAH",
-        "LAL"
-      ],
-      "teams_full": [
-        "Utah Jazz",
-        "Los Angeles Lakers"
-      ],
-      "title": "Jazz at Lakers",
-      "desc": "The Lakers try to stretch their win streak to three without Luka Doncic, while the Jazz bring Lauri Markkanen back and chase a split of the season series.",
-      "url": "/nba/pages/jazz-at-lakers-20261210.html",
-      "because": null
-    },
-    {
-      "id": "preview-ny-cha-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "NY",
-        "CHA"
-      ],
-      "teams_full": [
-        "New York Knicks",
-        "Charlotte Hornets"
-      ],
-      "title": "Knicks at Hornets",
-      "desc": "The defending champion Knicks bring a five-game losing streak and no OG Anunoby to Charlotte, where the 5-16 Hornets try to score enough to beat a team they should, on paper, be overmatched by.",
-      "url": "/nba/pages/knicks-at-hornets-20261210.html",
-      "because": null
-    },
-    {
-      "id": "preview-den-gs-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "DEN",
-        "GS"
-      ],
-      "teams_full": [
-        "Denver Nuggets",
-        "Golden State Warriors"
-      ],
-      "title": "Nuggets at Warriors",
-      "desc": "The Nuggets open a three-game road trip trying to quiet growing questions about their coach and supporting cast, while the Warriors bring Stephen Curry home after his 47-point return and chase back-to-back wins for the first time since November.",
-      "url": "/nba/pages/nuggets-at-warriors-20261210.html",
-      "because": null
-    },
-    {
-      "id": "preview-ind-wsh-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "IND",
-        "WSH"
-      ],
-      "teams_full": [
-        "Indiana Pacers",
-        "Washington Wizards"
-      ],
-      "title": "Pacers at Wizards",
-      "desc": "The Pacers bring a three-game winning streak and a healthy Tyrese Haliburton to Washington, while the Wizards try to build on their upset of the Knicks and climb past Indiana into the final play-in spot.",
-      "url": "/nba/pages/pacers-at-wizards-20261210.html",
-      "because": null
-    },
-    {
-      "id": "preview-no-bkn-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "NO",
-        "BKN"
-      ],
-      "teams_full": [
-        "New Orleans Pelicans",
-        "Brooklyn Nets"
-      ],
-      "title": "Pelicans at Nets",
-      "desc": "The Nets go for their first three-game winning streak of the season and a step toward the play-in, while the Pelicans try to stop a two-game skid with trade talk swirling around nearly every veteran but Zion Williamson.",
-      "url": "/nba/pages/pelicans-at-nets-20261210.html",
-      "because": null
-    },
-    {
-      "id": "preview-det-phi-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "DET",
-        "PHI"
-      ],
-      "teams_full": [
-        "Detroit Pistons",
-        "Philadelphia 76ers"
-      ],
-      "title": "Pistons at 76ers",
-      "desc": "A depleted Pistons team without Cade Cunningham, Jalen Duren, and three other regulars tests its elite defense at Philadelphia, while the East-leading 76ers try to shake off their Cup exit and win the rubber match of the season series without Jaylen Brown.",
-      "url": "/nba/pages/pistons-at-76ers-20261210.html",
-      "because": null
-    },
-    {
-      "id": "preview-tor-mil-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "TOR",
-        "MIL"
-      ],
-      "teams_full": [
-        "Toronto Raptors",
-        "Milwaukee Bucks"
-      ],
-      "title": "Raptors at Bucks",
-      "desc": "The Raptors ride Scottie Barnes and a returning RJ Barrett into Milwaukee chasing a rare winning streak, while the 5-19 Bucks try to protect a home floor where they have won four of their five games.",
-      "url": "/nba/pages/raptors-at-bucks-20261210.html",
-      "because": null
-    },
-    {
-      "id": "preview-hou-lac-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "HOU",
-        "LAC"
-      ],
-      "teams_full": [
-        "Houston Rockets",
-        "LA Clippers"
-      ],
-      "title": "Rockets at Clippers",
-      "desc": "The 18-5 Rockets open a road trip riding a six-game winning streak and the league's top offense, while the 5-17 Clippers try to snap a 1-5 slide as the trade deadline market for their veterans heats up.",
-      "url": "/nba/pages/rockets-at-clippers-20261210.html",
-      "because": null
-    },
-    {
-      "id": "preview-okc-phx-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "OKC",
-        "PHX"
-      ],
-      "teams_full": [
-        "Oklahoma City Thunder",
-        "Phoenix Suns"
-      ],
-      "title": "Thunder at Suns",
-      "desc": "The Thunder try to climb back to .500 after falling below it for the first time since 2022-23, while the Suns are expected to debut new point guard Dejounte Murray in Phoenix.",
-      "url": "/nba/pages/thunder-at-suns-20261210.html",
-      "because": null
-    },
-    {
-      "id": "preview-min-sac-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "MIN",
-        "SAC"
-      ],
-      "teams_full": [
-        "Minnesota Timberwolves",
-        "Sacramento Kings"
-      ],
-      "title": "Timberwolves at Kings",
-      "desc": "The Timberwolves chase a fifth straight win without Anthony Edwards and LaMelo Ball, while the Kings play their first home game under interim coach Mike Woodson in search of a spark.",
-      "url": "/nba/pages/timberwolves-at-kings-20261210.html",
-      "because": null
-    },
-    {
-      "id": "preview-por-dal-20261210",
-      "type": "preview",
-      "date": "Dec. 10",
-      "teams": [
-        "POR",
-        "DAL"
-      ],
-      "teams_full": [
-        "Portland Trail Blazers",
-        "Dallas Mavericks"
-      ],
-      "title": "Trail Blazers at Mavericks",
-      "desc": "The Trail Blazers try to hold their spot near the top of the West without Damian Lillard and Jrue Holiday, while the Mavericks lean on Cooper Flagg to snap a three-game losing streak at home.",
-      "url": "/nba/pages/trail-blazers-at-mavericks-20261210.html",
-      "because": null
-    }
-  ]
+ "updated": "2026-12-18T19:28:18Z",
+ "items": [
+  {
+   "id": "preview-gs-tor-20261218",
+   "type": "preview",
+   "date": "Dec. 18",
+   "teams": [
+    "GS",
+    "TOR"
+   ],
+   "teams_full": [
+    "Golden State Warriors",
+    "Toronto Raptors"
+   ],
+   "title": "Warriors at Raptors",
+   "desc": "Golden State looks to bounce back from a 23-point loss at Indiana while Toronto, 10-16 and without Scottie Barnes and Kawhi Leonard, tries to end a three-game skid.",
+   "url": "/nba/pages/warriors-at-raptors-20261218.html",
+   "because": null
+  },
+  {
+   "id": "preview-okc-cha-20261218",
+   "type": "preview",
+   "date": "Dec. 18",
+   "teams": [
+    "OKC",
+    "CHA"
+   ],
+   "teams_full": [
+    "Oklahoma City Thunder",
+    "Charlotte Hornets"
+   ],
+   "title": "Thunder at Hornets",
+   "desc": "The Thunder try to extend a three-game win streak on a short road trip while the Hornets, also winners of three straight, look to keep rolling without Coby White.",
+   "url": "/nba/pages/thunder-at-hornets-20261218.html",
+   "because": null
+  },
+  {
+   "id": "preview-phx-mil-20261218",
+   "type": "preview",
+   "date": "Dec. 18",
+   "teams": [
+    "PHX",
+    "MIL"
+   ],
+   "teams_full": [
+    "Phoenix Suns",
+    "Milwaukee Bucks"
+   ],
+   "title": "Suns at Bucks",
+   "desc": "Phoenix (12-14) tries to stack a third straight win behind a hot Devin Booker, while Milwaukee (5-23) hosts at home with its roster thin and its defense under fire.",
+   "url": "/nba/pages/suns-at-bucks-20261218.html",
+   "because": null
+  },
+  {
+   "id": "preview-hou-mem-20261218",
+   "type": "preview",
+   "date": "Dec. 18",
+   "teams": [
+    "HOU",
+    "MEM"
+   ],
+   "teams_full": [
+    "Houston Rockets",
+    "Memphis Grizzlies"
+   ],
+   "title": "Rockets at Grizzlies",
+   "desc": "Houston (20-7) brings the league's best offense to Memphis (19-9), where a young, injury-thinned Grizzlies team keeps winning behind Cedric Coward and Cam Spencer.",
+   "url": "/nba/pages/rockets-at-grizzlies-20261218.html",
+   "because": null
+  },
+  {
+   "id": "preview-orl-bkn-20261218",
+   "type": "preview",
+   "date": "Dec. 18",
+   "teams": [
+    "ORL",
+    "BKN"
+   ],
+   "teams_full": [
+    "Orlando Magic",
+    "Brooklyn Nets"
+   ],
+   "title": "Magic at Nets",
+   "desc": "A Magic team without Paolo Banchero and Franz Wagner looks to bounce back from a home loss and protect the East's best road record, while the Nets try to fix a 2-9 home mark with their new-look roster.",
+   "url": "/nba/pages/magic-at-nets-20261218.html",
+   "because": null
+  },
+  {
+   "id": "preview-lal-min-20261218",
+   "type": "preview",
+   "date": "Dec. 18",
+   "teams": [
+    "LAL",
+    "MIN"
+   ],
+   "teams_full": [
+    "Los Angeles Lakers",
+    "Minnesota Timberwolves"
+   ],
+   "title": "Lakers at Timberwolves",
+   "desc": "The Lakers (20-6) try to sweep a two-game set from the shorthanded Timberwolves (20-8), with Luka Doncic's calf the key question on the first night of a back-to-back.",
+   "url": "/nba/pages/lakers-at-timberwolves-20261218.html",
+   "because": null
+  },
+  {
+   "id": "preview-ny-wsh-20261218",
+   "type": "preview",
+   "date": "Dec. 18",
+   "teams": [
+    "NY",
+    "WSH"
+   ],
+   "teams_full": [
+    "New York Knicks",
+    "Washington Wizards"
+   ],
+   "title": "Knicks at Wizards",
+   "desc": "The Knicks look to fix their defense and avenge a Dec. 6 loss on the road, while the Wizards try to stop a three-game skid with Anthony Davis leading the way.",
+   "url": "/nba/pages/knicks-at-wizards-20261218.html",
+   "because": null
+  },
+  {
+   "id": "preview-sac-no-20261218",
+   "type": "preview",
+   "date": "Dec. 18",
+   "teams": [
+    "SAC",
+    "NO"
+   ],
+   "teams_full": [
+    "Sacramento Kings",
+    "New Orleans Pelicans"
+   ],
+   "title": "Kings at Pelicans",
+   "desc": "The league-worst Kings (3-22) lean on rookie Darius Acuff Jr. and a trade-deadline sell-off, while the Pelicans (8-20) look to bounce back from a one-point loss to the Knicks amid arena and relocation uncertainty.",
+   "url": "/nba/pages/kings-at-pelicans-20261218.html",
+   "because": null
+  },
+  {
+   "id": "preview-utah-bos-20261218",
+   "type": "preview",
+   "date": "Dec. 18",
+   "teams": [
+    "UTAH",
+    "BOS"
+   ],
+   "teams_full": [
+    "Utah Jazz",
+    "Boston Celtics"
+   ],
+   "title": "Jazz at Celtics",
+   "desc": "Utah (7-21) tries to reset after a 35-point loss in Chicago, while NBA Cup champion Boston carries a seven-game win streak and a thin backcourt into Friday night.",
+   "url": "/nba/pages/jazz-at-celtics-20261218.html",
+   "because": null
+  },
+  {
+   "id": "preview-lac-mia-20261218",
+   "type": "preview",
+   "date": "Dec. 18",
+   "teams": [
+    "LAC",
+    "MIA"
+   ],
+   "teams_full": [
+    "LA Clippers",
+    "Miami Heat"
+   ],
+   "title": "Clippers at Heat",
+   "desc": "The 5-20 Clippers, fresh off a trade that sent three veterans to Denver for Aaron Gordon and draft picks, visit a Heat team that has won 10 straight at home but is coming off a loss at Memphis.",
+   "url": "/nba/pages/clippers-at-heat-20261218.html",
+   "because": null
+  },
+  {
+   "id": "preview-cle-det-20261218",
+   "type": "preview",
+   "date": "Dec. 18",
+   "teams": [
+    "CLE",
+    "DET"
+   ],
+   "teams_full": [
+    "Cleveland Cavaliers",
+    "Detroit Pistons"
+   ],
+   "title": "Cavaliers at Pistons",
+   "desc": "Cleveland (11-16) tries to build on its first convincing win in weeks, while Detroit (15-11) looks to end a three-game skid with Cade Cunningham still out.",
+   "url": "/nba/pages/cavaliers-at-pistons-20261218.html",
+   "because": null
+  },
+  {
+   "id": "preview-chi-sa-20261218",
+   "type": "preview",
+   "date": "Dec. 18",
+   "teams": [
+    "CHI",
+    "SA"
+   ],
+   "teams_full": [
+    "Chicago Bulls",
+    "San Antonio Spurs"
+   ],
+   "title": "Bulls at Spurs",
+   "desc": "The surging Bulls, winners of three of their last four with a deep bench, visit a Spurs team on a six-game winning streak that is again short-handed without De'Aaron Fox.",
+   "url": "/nba/pages/bulls-at-spurs-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-por-ind-20261217",
+   "type": "recap",
+   "date": "Dec. 17",
+   "teams": [
+    "POR",
+    "IND"
+   ],
+   "teams_full": [
+    "Portland Trail Blazers",
+    "Indiana Pacers"
+   ],
+   "title": "Trail Blazers 108, Pacers 100: Morant and Avdija Snap a Four-Game Skid",
+   "desc": "Portland ended a four-game losing streak behind Ja Morant's 13 assists and Deni Avdija's 22 points, while Indiana played without Tyrese Haliburton on the second night of a back-to-back.",
+   "url": "/nba/pages/trail-blazers-at-pacers-recap-20261217.html",
+   "because": null
+  },
+  {
+   "id": "recap-dal-phi-20261217",
+   "type": "recap",
+   "date": "Dec. 17",
+   "teams": [
+    "DAL",
+    "PHI"
+   ],
+   "teams_full": [
+    "Dallas Mavericks",
+    "Philadelphia 76ers"
+   ],
+   "title": "76ers 111, Mavericks 108: Maxey's Logo Three Sinks Flagg's First Triple-Double",
+   "desc": "Philadelphia snapped a four-game losing streak with a 111-108 win over Dallas, as Tyrese Maxey's late logo three answered Cooper Flagg's first career triple-double.",
+   "url": "/nba/pages/mavericks-at-76ers-recap-20261217.html",
+   "because": null
+  },
+  {
+   "id": "recap-atl-den-20261217",
+   "type": "recap",
+   "date": "Dec. 17",
+   "teams": [
+    "ATL",
+    "DEN"
+   ],
+   "teams_full": [
+    "Atlanta Hawks",
+    "Denver Nuggets"
+   ],
+   "title": "Hawks 122, Nuggets 115: Alexander-Walker Powers a Comeback From 19 Down",
+   "desc": "Atlanta rallied from a 19-point deficit to beat Denver in the Nuggets' first game after trading Aaron Gordon, with Nickeil Alexander-Walker scoring 32.",
+   "url": "/nba/pages/hawks-at-nuggets-recap-20261217.html",
+   "because": null
+  },
+  {
+   "id": "preview-atl-den-20261217",
+   "type": "preview",
+   "date": "Dec. 17",
+   "teams": [
+    "ATL",
+    "DEN"
+   ],
+   "teams_full": [
+    "Atlanta Hawks",
+    "Denver Nuggets"
+   ],
+   "title": "Hawks at Nuggets",
+   "desc": "The shorthanded Hawks try to close their West Coast trip on a high note, while the Nuggets play their first game since trading Aaron Gordon in a bid to keep Nikola Jokic's title window open.",
+   "url": "/nba/pages/hawks-at-nuggets-20261217.html",
+   "because": null
+  },
+  {
+   "id": "preview-dal-phi-20261217",
+   "type": "preview",
+   "date": "Dec. 17",
+   "teams": [
+    "DAL",
+    "PHI"
+   ],
+   "teams_full": [
+    "Dallas Mavericks",
+    "Philadelphia 76ers"
+   ],
+   "title": "Mavericks at 76ers",
+   "desc": "The Mavericks chase a fourth straight win on the second night of a back-to-back, while the 76ers try to end a four-game losing streak with Jaylen Brown possibly returning.",
+   "url": "/nba/pages/mavericks-at-76ers-20261217.html",
+   "because": null
+  },
+  {
+   "id": "preview-por-ind-20261217",
+   "type": "preview",
+   "date": "Dec. 17",
+   "teams": [
+    "POR",
+    "IND"
+   ],
+   "teams_full": [
+    "Portland Trail Blazers",
+    "Indiana Pacers"
+   ],
+   "title": "Trail Blazers at Pacers",
+   "desc": "The Trail Blazers try to stop a four-game losing streak without Damian Lillard, while the surging Pacers play on a second straight night without Tyrese Haliburton.",
+   "url": "/nba/pages/trail-blazers-at-pacers-20261217.html",
+   "because": null
+  },
+  {
+   "id": "recap-mil-hou-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "MIL",
+    "HOU"
+   ],
+   "teams_full": [
+    "Milwaukee Bucks",
+    "Houston Rockets"
+   ],
+   "title": "Rockets 122, Bucks 111: Fast Breaks Sink Milwaukee Before a Late Rally",
+   "desc": "The Rockets beat the Bucks 122-111 after leading by as many as 36 points, and Milwaukee's 45-20 fourth quarter only trimmed a loss that Houston controlled through three quarters.",
+   "url": "/nba/pages/bucks-at-rockets-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-cle-orl-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "CLE",
+    "ORL"
+   ],
+   "teams_full": [
+    "Cleveland Cavaliers",
+    "Orlando Magic"
+   ],
+   "title": "Cavaliers 130, Magic 112: Harden and Mobley Power Cleveland Past Orlando",
+   "desc": "The Cavaliers beat the Magic 130-112 to snap a four-game losing streak, with James Harden and Evan Mobley leading the way while Orlando played without Paolo Banchero and Franz Wagner.",
+   "url": "/nba/pages/cavaliers-at-magic-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-lac-cha-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "LAC",
+    "CHA"
+   ],
+   "teams_full": [
+    "LA Clippers",
+    "Charlotte Hornets"
+   ],
+   "title": "Hornets 109, Clippers 86: Miller and White Power Charlotte Past Los Angeles",
+   "desc": "Brandon Miller and Coby White led the Hornets past the Clippers, 109-86, as Los Angeles lost its fifth straight game on the day it completed a three-veteran trade.",
+   "url": "/nba/pages/clippers-at-hornets-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-mia-mem-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "MIA",
+    "MEM"
+   ],
+   "teams_full": [
+    "Miami Heat",
+    "Memphis Grizzlies"
+   ],
+   "title": "Grizzlies 113, Heat 106: Cedric Coward Scores 17 in the Fourth Quarter",
+   "desc": "Cedric Coward scored 17 of his 27 points in the fourth quarter to lift the shorthanded Grizzlies past the Heat, 113-106, as Bam Adebayo's 30 points were not enough for Miami.",
+   "url": "/nba/pages/heat-at-grizzlies-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-utah-chi-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "UTAH",
+    "CHI"
+   ],
+   "teams_full": [
+    "Utah Jazz",
+    "Chicago Bulls"
+   ],
+   "title": "Bulls 131, Jazz 96: Chicago's bench routs Utah",
+   "desc": "Chicago beat Utah 131-96 behind 62 bench points, and the Jazz, now 7-21, lost their third straight game while their returning starters still have not found a fit.",
+   "url": "/nba/pages/jazz-at-bulls-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-sac-okc-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "SAC",
+    "OKC"
+   ],
+   "teams_full": [
+    "Sacramento Kings",
+    "Oklahoma City Thunder"
+   ],
+   "title": "Thunder 113, Kings 102: Gilgeous-Alexander and Mara power Oklahoma City",
+   "desc": "Oklahoma City beat Sacramento 113-102 for its third straight win behind Shai Gilgeous-Alexander and Aday Mara, while the 3-22 Kings got a 5-for-20 night from rookie Darius Acuff Jr.",
+   "url": "/nba/pages/kings-at-thunder-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-ny-no-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "NY",
+    "NO"
+   ],
+   "teams_full": [
+    "New York Knicks",
+    "New Orleans Pelicans"
+   ],
+   "title": "Knicks 114, Pelicans 113: Brunson's Late Jumper Decides a Close Game in New Orleans",
+   "desc": "Jalen Brunson's 13-foot jumper with 29 seconds left sent the Knicks past the Pelicans, who had Zion Williamson at 28 points and still lost a one-possession game at home.",
+   "url": "/nba/pages/knicks-at-pelicans-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-lal-min-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "LAL",
+    "MIN"
+   ],
+   "teams_full": [
+    "Los Angeles Lakers",
+    "Minnesota Timberwolves"
+   ],
+   "title": "Lakers 121, Timberwolves 118: Doncic's 31-Point Quarter Holds Off a Minnesota Rally",
+   "desc": "Luka Doncic scored 42 and Austin Reaves added 35 as the Lakers held off a Timberwolves comeback, with Walker Kessler's late block on LaMelo Ball sealing it for Los Angeles.",
+   "url": "/nba/pages/lakers-at-timberwolves-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-dal-bkn-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "DAL",
+    "BKN"
+   ],
+   "teams_full": [
+    "Dallas Mavericks",
+    "Brooklyn Nets"
+   ],
+   "title": "Mavericks 124, Nets 118: Cooper Flagg's 35 Points and 13 Assists Power Dallas Comeback",
+   "desc": "Cooper Flagg scored 35 points and handed out 13 assists to lift Dallas past Brooklyn, which fell to 2-9 at home.",
+   "url": "/nba/pages/mavericks-at-nets-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-sa-tor-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "SA",
+    "TOR"
+   ],
+   "teams_full": [
+    "San Antonio Spurs",
+    "Toronto Raptors"
+   ],
+   "title": "Spurs 106, Raptors 93: Wembanyama's Eight Blocks Anchor San Antonio Past Toronto Without Barnes",
+   "desc": "Victor Wembanyama and Stephon Castle led the Spurs past the Raptors, while Toronto lost Scottie Barnes to a right knee contusion in the third quarter.",
+   "url": "/nba/pages/spurs-at-raptors-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-phx-det-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "PHX",
+    "DET"
+   ],
+   "teams_full": [
+    "Phoenix Suns",
+    "Detroit Pistons"
+   ],
+   "title": "Suns 120, Pistons 108: Booker Scores 40 and Phoenix Forces 17 Turnovers",
+   "desc": "Devin Booker scored 40 and Phoenix forced 17 turnovers to beat Detroit, which dropped a third straight game even with Jalen Duren back from a 23-game absence.",
+   "url": "/nba/pages/suns-at-pistons-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-gs-ind-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "GS",
+    "IND"
+   ],
+   "teams_full": [
+    "Golden State Warriors",
+    "Indiana Pacers"
+   ],
+   "title": "Pacers 129, Warriors 106: Oubre Scores 33 as Golden State Struggles Without Curry",
+   "desc": "Indiana beat Golden State 129-106 behind Kelly Oubre Jr. and 18 threes, while the Warriors' offense sagged again without Stephen Curry.",
+   "url": "/nba/pages/warriors-at-pacers-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-wsh-bos-20261216",
+   "type": "recap",
+   "date": "Dec. 16",
+   "teams": [
+    "WSH",
+    "BOS"
+   ],
+   "teams_full": [
+    "Washington Wizards",
+    "Boston Celtics"
+   ],
+   "title": "Celtics 119, Wizards 114: Tatum Three Sends Boston Past Davis and Washington",
+   "desc": "Jayson Tatum scored 36 points and hit the go-ahead three as Boston beat Washington without Paul George, Derrick White and Payton Pritchard, while Anthony Davis's 31 points were not enough for the Wizards.",
+   "url": "/nba/pages/wizards-at-celtics-recap-20261216.html",
+   "because": null
+  },
+  {
+   "id": "recap-sa-cle-20261215",
+   "type": "recap",
+   "date": "Dec. 15",
+   "teams": [
+    "SA",
+    "CLE"
+   ],
+   "teams_full": [
+    "San Antonio Spurs",
+    "Cleveland Cavaliers"
+   ],
+   "title": "Spurs 117, Cavaliers 113: Wembanyama Takes Over in the Fourth",
+   "desc": "Victor Wembanyama's 15 straight fourth-quarter points carried San Antonio past Cleveland, which lost its fourth straight game and fell to 10-16.",
+   "url": "/nba/pages/spurs-at-cavaliers-recap-20261215.html",
+   "because": null
+  },
+  {
+   "id": "preview-sa-cle-20261215",
+   "type": "preview",
+   "date": "Dec. 15",
+   "teams": [
+    "SA",
+    "CLE"
+   ],
+   "teams_full": [
+    "San Antonio Spurs",
+    "Cleveland Cavaliers"
+   ],
+   "title": "Spurs at Cavaliers",
+   "desc": "The best team in the NBA, San Antonio, tries to end a seven-game losing streak to Cleveland without De’Aaron Fox, while the slumping Cavaliers look for any sign of a turnaround.",
+   "url": "/nba/pages/spurs-at-cavaliers-20261215.html",
+   "because": null
+  },
+  {
+   "id": "preview-den-por-20261215",
+   "type": "preview",
+   "date": "Dec. 15",
+   "teams": [
+    "DEN",
+    "POR"
+   ],
+   "teams_full": [
+    "Denver Nuggets",
+    "Portland Trail Blazers"
+   ],
+   "title": "Nuggets at Trail Blazers",
+   "desc": "Denver tries to prove its Utah win was a turning point against a Portland team that has lost three straight and may again be without Damian Lillard.",
+   "url": "/nba/pages/nuggets-at-trail-blazers-20261215.html",
+   "because": null
+  },
+  {
+   "id": "recap-phi-orl-20261214",
+   "type": "recap",
+   "date": "Dec. 14",
+   "teams": [
+    "PHI",
+    "ORL"
+   ],
+   "teams_full": [
+    "Philadelphia 76ers",
+    "Orlando Magic"
+   ],
+   "title": "Magic 133, 76ers 101: Suggs and Black Lead Orlando Past Philadelphia Without Wagner and Banchero",
+   "desc": "Orlando beat Philadelphia 133-101 without Franz Wagner and Paolo Banchero, and the 76ers fell to 18-9 after their fourth straight loss.",
+   "url": "/nba/pages/76ers-at-magic-recap-20261214.html",
+   "because": null
+  },
+  {
+   "id": "recap-mil-dal-20261214",
+   "type": "recap",
+   "date": "Dec. 14",
+   "teams": [
+    "MIL",
+    "DAL"
+   ],
+   "teams_full": [
+    "Milwaukee Bucks",
+    "Dallas Mavericks"
+   ],
+   "title": "Mavericks 119, Bucks 104: Flagg's 35 Points and a Third-Quarter Run Carry Dallas",
+   "desc": "Cooper Flagg scored 35 points and Dallas outscored Milwaukee 40-24 in the third quarter to beat the Bucks without Kyrie Irving, sending Milwaukee to its fourth straight loss.",
+   "url": "/nba/pages/bucks-at-mavericks-recap-20261214.html",
+   "because": null
+  },
+  {
+   "id": "recap-atl-phx-20261214",
+   "type": "recap",
+   "date": "Dec. 14",
+   "teams": [
+    "ATL",
+    "PHX"
+   ],
+   "teams_full": [
+    "Atlanta Hawks",
+    "Phoenix Suns"
+   ],
+   "title": "Suns 124, Hawks 106: Booker and Gillespie Power Phoenix Past Short-Handed Atlanta",
+   "desc": "Devin Booker scored 33 and Collin Gillespie hit seven threes as the Suns beat the Hawks 124-106, a win that snapped Phoenix's losing streak while Atlanta played without Jalen Johnson.",
+   "url": "/nba/pages/hawks-at-suns-recap-20261214.html",
+   "because": null
+  },
+  {
+   "id": "recap-mia-chi-20261214",
+   "type": "recap",
+   "date": "Dec. 14",
+   "teams": [
+    "MIA",
+    "CHI"
+   ],
+   "teams_full": [
+    "Miami Heat",
+    "Chicago Bulls"
+   ],
+   "title": "Heat 125, Bulls 120: Adebayo and Antetokounmpo Hold Off Chicago's Late Charge",
+   "desc": "Bam Adebayo and Giannis Antetokounmpo led the Heat past the Bulls 125-120 after Norman Powell's 34 points nearly completed a 24-point Chicago comeback.",
+   "url": "/nba/pages/heat-at-bulls-recap-20261214.html",
+   "because": null
+  },
+  {
+   "id": "recap-ny-hou-20261214",
+   "type": "recap",
+   "date": "Dec. 14",
+   "teams": [
+    "NY",
+    "HOU"
+   ],
+   "teams_full": [
+    "New York Knicks",
+    "Houston Rockets"
+   ],
+   "title": "Knicks 113, Rockets 107: Bridges and Shamet Carry New York in Houston",
+   "desc": "The Knicks beat the Rockets 113-107 in Houston behind Mikal Bridges' season-high 30 points, a road win that gave a slumping defending champion a needed lift.",
+   "url": "/nba/pages/knicks-at-rockets-recap-20261214.html",
+   "because": null
+  },
+  {
+   "id": "recap-bkn-det-20261214",
+   "type": "recap",
+   "date": "Dec. 14",
+   "teams": [
+    "BKN",
+    "DET"
+   ],
+   "teams_full": [
+    "Brooklyn Nets",
+    "Detroit Pistons"
+   ],
+   "title": "Nets 108, Pistons 106: Randle's Turnaround at the Buzzer Sinks Detroit",
+   "desc": "Julius Randle's turnaround at the buzzer gave Brooklyn a 108-106 win in Detroit, where injuries and 20 turnovers kept the Pistons from closing it out.",
+   "url": "/nba/pages/nets-at-pistons-recap-20261214.html",
+   "because": null
+  },
+  {
+   "id": "recap-no-lal-20261214",
+   "type": "recap",
+   "date": "Dec. 14",
+   "teams": [
+    "NO",
+    "LAL"
+   ],
+   "teams_full": [
+    "New Orleans Pelicans",
+    "Los Angeles Lakers"
+   ],
+   "title": "Lakers 111, Pelicans 103: Reaves and LaRavia Hold Off New Orleans Without Doncic",
+   "desc": "The Lakers beat the Pelicans 111-103 without Luka Doncic, with Austin Reaves and Jake LaRavia carrying the offense while New Orleans faded again in the fourth quarter.",
+   "url": "/nba/pages/pelicans-at-lakers-recap-20261214.html",
+   "because": null
+  },
+  {
+   "id": "recap-tor-cha-20261214",
+   "type": "recap",
+   "date": "Dec. 14",
+   "teams": [
+    "TOR",
+    "CHA"
+   ],
+   "teams_full": [
+    "Toronto Raptors",
+    "Charlotte Hornets"
+   ],
+   "title": "Hornets 110, Raptors 99: Miller and White Lead Charlotte Past a Thin Toronto Lineup",
+   "desc": "The Hornets beat the Raptors 110-99 in Charlotte, with Brandon Miller and Coby White leading a bench-fueled push while Toronto got little help for Scottie Barnes.",
+   "url": "/nba/pages/raptors-at-hornets-recap-20261214.html",
+   "because": null
+  },
+  {
+   "id": "recap-min-utah-20261214",
+   "type": "recap",
+   "date": "Dec. 14",
+   "teams": [
+    "MIN",
+    "UTAH"
+   ],
+   "teams_full": [
+    "Minnesota Timberwolves",
+    "Utah Jazz"
+   ],
+   "title": "Timberwolves 119, Jazz 115: LaMelo Ball Returns With 29 Points",
+   "desc": "LaMelo Ball's first game back from a left ankle sprain produced 29 points and seven assists, and the Timberwolves held off a late Jazz rally to improve to 20-7 while Utah fell to 7-20.",
+   "url": "/nba/pages/timberwolves-at-jazz-recap-20261214.html",
+   "because": null
+  },
+  {
+   "id": "recap-gs-mem-20261214",
+   "type": "recap",
+   "date": "Dec. 14",
+   "teams": [
+    "GS",
+    "MEM"
+   ],
+   "teams_full": [
+    "Golden State Warriors",
+    "Memphis Grizzlies"
+   ],
+   "title": "Grizzlies 135, Warriors 129: Cedric Coward Outduels Stephen Curry",
+   "desc": "Cedric Coward's career-high 44 points outdueled Stephen Curry's 40 as the Grizzlies beat the Warriors 135-129, moving Memphis to 18-9 and dropping Golden State to 14-11.",
+   "url": "/nba/pages/warriors-at-grizzlies-recap-20261214.html",
+   "because": null
+  },
+  {
+   "id": "recap-wsh-bos-20261214",
+   "type": "recap",
+   "date": "Dec. 14",
+   "teams": [
+    "WSH",
+    "BOS"
+   ],
+   "teams_full": [
+    "Washington Wizards",
+    "Boston Celtics"
+   ],
+   "title": "Celtics 134, Wizards 103: Scheierman and 43 Assists Power a Blowout",
+   "desc": "Baylor Scheierman's 25-point bench night and Boston's 43 assists carried the Celtics past a Wizards team that never led and fell to 9-17.",
+   "url": "/nba/pages/wizards-at-celtics-recap-20261214.html",
+   "because": null
+  },
+  {
+   "id": "preview-sa-bos-20261211",
+   "type": "preview",
+   "date": "Dec. 11",
+   "teams": [
+    "SA",
+    "BOS"
+   ],
+   "teams_full": [
+    "San Antonio Spurs",
+    "Boston Celtics"
+   ],
+   "title": "Spurs vs. Celtics: The NBA Cup Final",
+   "desc": "The Spurs bring the NBA's best record to the final with Victor Wembanyama and Dylan Harper both questionable, while the Celtics arrive on a four-game win streak behind a red-hot Jayson Tatum.",
+   "url": "/nba/pages/spurs-vs-celtics-20261211.html",
+   "because": null
+  },
+  {
+   "id": "preview-chi-orl-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "CHI",
+    "ORL"
+   ],
+   "teams_full": [
+    "Chicago Bulls",
+    "Orlando Magic"
+   ],
+   "title": "Bulls at Magic",
+   "desc": "The Bulls get Norman Powell and likely Josh Giddey back as they try to stop a two-game slide, while the Magic bring a four-game road winning streak home and try to fix a 1-6 record at the Kia Center.",
+   "url": "/nba/pages/bulls-at-magic-20261210.html",
+   "because": null
+  },
+  {
+   "id": "preview-cle-mia-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "CLE",
+    "MIA"
+   ],
+   "teams_full": [
+    "Cleveland Cavaliers",
+    "Miami Heat"
+   ],
+   "title": "Cavaliers at Heat",
+   "desc": "The Heat look to bounce back from a blowout loss in Indiana and finish a season sweep of Cleveland, while the Cavaliers get Evan Mobley back and try to stop a slide of five losses in six games.",
+   "url": "/nba/pages/cavaliers-at-heat-20261210.html",
+   "because": null
+  },
+  {
+   "id": "preview-utah-lal-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "UTAH",
+    "LAL"
+   ],
+   "teams_full": [
+    "Utah Jazz",
+    "Los Angeles Lakers"
+   ],
+   "title": "Jazz at Lakers",
+   "desc": "The Lakers try to stretch their win streak to three without Luka Doncic, while the Jazz bring Lauri Markkanen back and chase a split of the season series.",
+   "url": "/nba/pages/jazz-at-lakers-20261210.html",
+   "because": null
+  },
+  {
+   "id": "preview-ny-cha-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "NY",
+    "CHA"
+   ],
+   "teams_full": [
+    "New York Knicks",
+    "Charlotte Hornets"
+   ],
+   "title": "Knicks at Hornets",
+   "desc": "The defending champion Knicks bring a five-game losing streak and no OG Anunoby to Charlotte, where the 5-16 Hornets try to score enough to beat a team they should, on paper, be overmatched by.",
+   "url": "/nba/pages/knicks-at-hornets-20261210.html",
+   "because": null
+  },
+  {
+   "id": "preview-den-gs-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "DEN",
+    "GS"
+   ],
+   "teams_full": [
+    "Denver Nuggets",
+    "Golden State Warriors"
+   ],
+   "title": "Nuggets at Warriors",
+   "desc": "The Nuggets open a three-game road trip trying to quiet growing questions about their coach and supporting cast, while the Warriors bring Stephen Curry home after his 47-point return and chase back-to-back wins for the first time since November.",
+   "url": "/nba/pages/nuggets-at-warriors-20261210.html",
+   "because": null
+  },
+  {
+   "id": "preview-ind-wsh-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "IND",
+    "WSH"
+   ],
+   "teams_full": [
+    "Indiana Pacers",
+    "Washington Wizards"
+   ],
+   "title": "Pacers at Wizards",
+   "desc": "The Pacers bring a three-game winning streak and a healthy Tyrese Haliburton to Washington, while the Wizards try to build on their upset of the Knicks and climb past Indiana into the final play-in spot.",
+   "url": "/nba/pages/pacers-at-wizards-20261210.html",
+   "because": null
+  },
+  {
+   "id": "preview-no-bkn-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "NO",
+    "BKN"
+   ],
+   "teams_full": [
+    "New Orleans Pelicans",
+    "Brooklyn Nets"
+   ],
+   "title": "Pelicans at Nets",
+   "desc": "The Nets go for their first three-game winning streak of the season and a step toward the play-in, while the Pelicans try to stop a two-game skid with trade talk swirling around nearly every veteran but Zion Williamson.",
+   "url": "/nba/pages/pelicans-at-nets-20261210.html",
+   "because": null
+  },
+  {
+   "id": "preview-det-phi-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "DET",
+    "PHI"
+   ],
+   "teams_full": [
+    "Detroit Pistons",
+    "Philadelphia 76ers"
+   ],
+   "title": "Pistons at 76ers",
+   "desc": "A depleted Pistons team without Cade Cunningham, Jalen Duren, and three other regulars tests its elite defense at Philadelphia, while the East-leading 76ers try to shake off their Cup exit and win the rubber match of the season series without Jaylen Brown.",
+   "url": "/nba/pages/pistons-at-76ers-20261210.html",
+   "because": null
+  },
+  {
+   "id": "preview-tor-mil-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "TOR",
+    "MIL"
+   ],
+   "teams_full": [
+    "Toronto Raptors",
+    "Milwaukee Bucks"
+   ],
+   "title": "Raptors at Bucks",
+   "desc": "The Raptors ride Scottie Barnes and a returning RJ Barrett into Milwaukee chasing a rare winning streak, while the 5-19 Bucks try to protect a home floor where they have won four of their five games.",
+   "url": "/nba/pages/raptors-at-bucks-20261210.html",
+   "because": null
+  },
+  {
+   "id": "preview-hou-lac-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "HOU",
+    "LAC"
+   ],
+   "teams_full": [
+    "Houston Rockets",
+    "LA Clippers"
+   ],
+   "title": "Rockets at Clippers",
+   "desc": "The 18-5 Rockets open a road trip riding a six-game winning streak and the league's top offense, while the 5-17 Clippers try to snap a 1-5 slide as the trade deadline market for their veterans heats up.",
+   "url": "/nba/pages/rockets-at-clippers-20261210.html",
+   "because": null
+  },
+  {
+   "id": "preview-okc-phx-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "OKC",
+    "PHX"
+   ],
+   "teams_full": [
+    "Oklahoma City Thunder",
+    "Phoenix Suns"
+   ],
+   "title": "Thunder at Suns",
+   "desc": "The Thunder try to climb back to .500 after falling below it for the first time since 2022-23, while the Suns are expected to debut new point guard Dejounte Murray in Phoenix.",
+   "url": "/nba/pages/thunder-at-suns-20261210.html",
+   "because": null
+  },
+  {
+   "id": "preview-min-sac-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "MIN",
+    "SAC"
+   ],
+   "teams_full": [
+    "Minnesota Timberwolves",
+    "Sacramento Kings"
+   ],
+   "title": "Timberwolves at Kings",
+   "desc": "The Timberwolves chase a fifth straight win without Anthony Edwards and LaMelo Ball, while the Kings play their first home game under interim coach Mike Woodson in search of a spark.",
+   "url": "/nba/pages/timberwolves-at-kings-20261210.html",
+   "because": null
+  },
+  {
+   "id": "preview-por-dal-20261210",
+   "type": "preview",
+   "date": "Dec. 10",
+   "teams": [
+    "POR",
+    "DAL"
+   ],
+   "teams_full": [
+    "Portland Trail Blazers",
+    "Dallas Mavericks"
+   ],
+   "title": "Trail Blazers at Mavericks",
+   "desc": "The Trail Blazers try to hold their spot near the top of the West without Damian Lillard and Jrue Holiday, while the Mavericks lean on Cooper Flagg to snap a three-game losing streak at home.",
+   "url": "/nba/pages/trail-blazers-at-mavericks-20261210.html",
+   "because": null
+  }
+ ]
 }
