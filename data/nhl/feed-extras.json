@@ -1,6 +1,321 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "preview-det-phi-20261218": {
+      "tone": [
+        {
+          "team": "DET",
+          "short": "Red Wings",
+          "color": "#e30526",
+          "home": {
+            "city": "Detroit",
+            "s": 0.04,
+            "n": null
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": 0.01,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": 111
+          }
+        },
+        {
+          "team": "PHI",
+          "short": "Flyers",
+          "color": "#d53201",
+          "home": {
+            "city": "Philadelphia",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Detroit",
+            "s": -0.13,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.05,
+            "n": 111
+          }
+        }
+      ],
+      "published": "2026-12-18T19:28:20Z"
+    },
+    "preview-nsh-nyr-20261218": {
+      "tone": [
+        {
+          "team": "NSH",
+          "short": "Predators",
+          "color": "#966502",
+          "home": {
+            "city": "Nashville",
+            "s": 0.23,
+            "n": null
+          },
+          "opp": {
+            "city": "New York",
+            "s": 0.05,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.07,
+            "n": 78
+          }
+        },
+        {
+          "team": "NYR",
+          "short": "Rangers",
+          "color": "#0056ae",
+          "home": {
+            "city": "New York",
+            "s": 0.09,
+            "n": null
+          },
+          "opp": {
+            "city": "Nashville",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.01,
+            "n": 78
+          }
+        }
+      ],
+      "published": "2026-12-18T19:28:20Z"
+    },
+    "preview-sea-pit-20261218": {
+      "tone": [
+        {
+          "team": "SEA",
+          "short": "Kraken",
+          "color": "#000d33",
+          "home": {
+            "city": "Seattle",
+            "s": 0.04,
+            "n": null
+          },
+          "opp": {
+            "city": "Pittsburgh",
+            "s": -0.16,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.15,
+            "n": 103
+          }
+        },
+        {
+          "team": "PIT",
+          "short": "Penguins",
+          "color": "#000000",
+          "home": {
+            "city": "Pittsburgh",
+            "s": -0.02,
+            "n": null
+          },
+          "opp": {
+            "city": "Seattle",
+            "s": 0.13,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.03,
+            "n": 103
+          }
+        }
+      ],
+      "published": "2026-12-18T19:28:20Z"
+    },
+    "preview-nyi-vgk-20261218": {
+      "tone": [
+        {
+          "team": "NYI",
+          "short": "Islanders",
+          "color": "#00529b",
+          "home": {
+            "city": "New York",
+            "s": -0.22,
+            "n": null
+          },
+          "opp": {
+            "city": "Vegas",
+            "s": -0.16,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": 96
+          }
+        },
+        {
+          "team": "VGK",
+          "short": "Golden Knights",
+          "color": "#846c3c",
+          "home": {
+            "city": "Vegas",
+            "s": -0.07,
+            "n": null
+          },
+          "opp": {
+            "city": "New York",
+            "s": -0.13,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.11,
+            "n": 96
+          }
+        }
+      ],
+      "published": "2026-12-18T19:28:20Z"
+    },
+    "preview-car-col-20261218": {
+      "tone": [
+        {
+          "team": "CAR",
+          "short": "Hurricanes",
+          "color": "#e30426",
+          "home": {
+            "city": "Carolina",
+            "s": 0.66,
+            "n": null
+          },
+          "opp": {
+            "city": "Colorado",
+            "s": 0.28,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.54,
+            "n": 136
+          }
+        },
+        {
+          "team": "COL",
+          "short": "Avalanche",
+          "color": "#860038",
+          "home": {
+            "city": "Colorado",
+            "s": 0.0,
+            "n": null
+          },
+          "opp": {
+            "city": "Carolina",
+            "s": 0.0,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.05,
+            "n": 136
+          }
+        }
+      ],
+      "published": "2026-12-18T19:28:20Z"
+    },
+    "preview-ana-min-20261218": {
+      "tone": [
+        {
+          "team": "ANA",
+          "short": "Ducks",
+          "color": "#cf3d02",
+          "home": {
+            "city": "Anaheim",
+            "s": 0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Minnesota",
+            "s": -0.16,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.01,
+            "n": 75
+          }
+        },
+        {
+          "team": "MIN",
+          "short": "Wild",
+          "color": "#124734",
+          "home": {
+            "city": "Minnesota",
+            "s": 0.47,
+            "n": null
+          },
+          "opp": {
+            "city": "Anaheim",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.21,
+            "n": 75
+          }
+        }
+      ],
+      "published": "2026-12-18T19:28:20Z"
+    },
+    "preview-mtl-buf-20261218": {
+      "tone": [
+        {
+          "team": "MTL",
+          "short": "Canadiens",
+          "color": "#c41230",
+          "home": {
+            "city": "Montreal",
+            "s": 0.32,
+            "n": null
+          },
+          "opp": {
+            "city": "Buffalo",
+            "s": -0.13,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.1,
+            "n": 120
+          }
+        },
+        {
+          "team": "BUF",
+          "short": "Sabres",
+          "color": "#00468b",
+          "home": {
+            "city": "Buffalo",
+            "s": 0.43,
+            "n": null
+          },
+          "opp": {
+            "city": "Montreal",
+            "s": 0.39,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.27,
+            "n": 120
+          }
+        }
+      ],
+      "published": "2026-12-18T19:28:20Z"
+    },
     "recap-stl-bos-20261217": {
       "tone": [
         {
