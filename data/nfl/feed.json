@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "browns-at-giants-w15",
+      "type": "preview",
+      "date": "Sun, Dec. 20 · 1:00 PM ET",
+      "teams": [
+        "CLE",
+        "NYG"
+      ],
+      "teams_full": [
+        "Cleveland Browns",
+        "New York Giants"
+      ],
+      "title": "#11 Cleveland at #16 Giants",
+      "desc": "Shedeur Sanders and the Browns, 8-5 and hot, visit a Giants team that has lost two straight with the NFC East lead on the line",
+      "url": "/nfl/pages/browns-at-giants-w15.html",
+      "because": null
+    },
+    {
       "id": "ravens-at-steelers-w15",
       "type": "preview",
       "date": "Sun, Dec. 20 · 1:00 PM ET",
