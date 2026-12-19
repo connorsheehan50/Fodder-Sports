@@ -1,6 +1,210 @@
 {
- "updated": "2026-12-18T19:28:18Z",
+ "updated": "2026-12-19T17:30:42Z",
  "items": [
+  {
+   "id": "recap-chi-sa-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "CHI",
+    "SA"
+   ],
+   "teams_full": [
+    "Chicago Bulls",
+    "San Antonio Spurs"
+   ],
+   "title": "Bulls 111, Spurs 107: Powell Closes Out San Antonio and Ends Its Six-Game Streak",
+   "desc": "Norman Powell scored 24 points, and Chicago held off a late San Antonio rally to beat the Spurs and end their six-game winning streak.",
+   "url": "/nba/pages/bulls-at-spurs-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-cle-det-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "CLE",
+    "DET"
+   ],
+   "teams_full": [
+    "Cleveland Cavaliers",
+    "Detroit Pistons"
+   ],
+   "title": "Pistons 118, Cavaliers 109: Shorthanded Detroit Beats Cleveland's Struggling Bench",
+   "desc": "Donovan Mitchell scored 26 points for Cleveland, but Detroit, without Cade Cunningham and Jalen Duren, beat the Cavaliers 118-109 behind Ausar Thompson's 18 points and 13 rebounds.",
+   "url": "/nba/pages/cavaliers-at-pistons-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-lac-mia-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "LAC",
+    "MIA"
+   ],
+   "teams_full": [
+    "LA Clippers",
+    "Miami Heat"
+   ],
+   "title": "Heat 117, Clippers 106: Antetokounmpo Leads Miami Past Banged-Up Clippers",
+   "desc": "Giannis Antetokounmpo scored 30 points and Miami rallied from an early 10-point deficit to beat the Clippers, who lost Brandon Ingram and Isaiah Jackson to head injuries.",
+   "url": "/nba/pages/clippers-at-heat-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-utah-bos-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "UTAH",
+    "BOS"
+   ],
+   "teams_full": [
+    "Utah Jazz",
+    "Boston Celtics"
+   ],
+   "title": "Celtics 144, Jazz 129: Boston Buries Utah Under 28 Threes",
+   "desc": "Jayson Tatum scored 35 and Boston hit 28 threes to win its eighth straight game, while Utah dropped its fourth straight behind 20 turnovers.",
+   "url": "/nba/pages/jazz-at-celtics-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-sac-no-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "SAC",
+    "NO"
+   ],
+   "teams_full": [
+    "Sacramento Kings",
+    "New Orleans Pelicans"
+   ],
+   "title": "Kings 123, Pelicans 112: Sabonis and Achiuwa Power Sacramento Past New Orleans",
+   "desc": "Sacramento beat New Orleans 123-112 behind Domantas Sabonis and Precious Achiuwa, while Michael Porter Jr. scored 24 in a losing effort for the Pelicans.",
+   "url": "/nba/pages/kings-at-pelicans-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-ny-wsh-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "NY",
+    "WSH"
+   ],
+   "teams_full": [
+    "New York Knicks",
+    "Washington Wizards"
+   ],
+   "title": "Wizards 108, Knicks 105: Slow Start and Late Misses Doom New York",
+   "desc": "The Wizards beat the Knicks 108-105 without Anthony Davis, while New York's starters drew sharp criticism from coach Mike Brown after Washington scored 35 points in the first quarter.",
+   "url": "/nba/pages/knicks-at-wizards-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-lal-min-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "LAL",
+    "MIN"
+   ],
+   "teams_full": [
+    "Los Angeles Lakers",
+    "Minnesota Timberwolves"
+   ],
+   "title": "Lakers 131, Timberwolves 116: Doncic and Reaves Sweep Minnesota",
+   "desc": "The Lakers completed a two-game sweep of the Timberwolves with a 131-116 win in Minneapolis, as Luka Doncic and Austin Reaves combined for 77 points while Minnesota played without Anthony Edwards.",
+   "url": "/nba/pages/lakers-at-timberwolves-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-orl-bkn-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "ORL",
+    "BKN"
+   ],
+   "teams_full": [
+    "Orlando Magic",
+    "Brooklyn Nets"
+   ],
+   "title": "Magic 101, Nets 97: Jalen Suggs Scores Career-High 45",
+   "desc": "The Magic beat the Nets 101-97 in Brooklyn as Jalen Suggs scored a career-high 45 points, holding on without Paolo Banchero and Franz Wagner, while Brooklyn dropped to 9-18.",
+   "url": "/nba/pages/magic-at-nets-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-hou-mem-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "HOU",
+    "MEM"
+   ],
+   "teams_full": [
+    "Houston Rockets",
+    "Memphis Grizzlies"
+   ],
+   "title": "Rockets 131, Grizzlies 104: Sengun Leads Houston's Wire-to-Wire Rout",
+   "desc": "Houston led wire to wire in a 131-104 win at Memphis, ending the Grizzlies' three-game winning streak.",
+   "url": "/nba/pages/rockets-at-grizzlies-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-phx-mil-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "PHX",
+    "MIL"
+   ],
+   "teams_full": [
+    "Phoenix Suns",
+    "Milwaukee Bucks"
+   ],
+   "title": "Suns 119, Bucks 113: Booker Scores 34 as Phoenix Holds Off a Late Rally",
+   "desc": "Devin Booker scored 34 points as Phoenix held off a late Milwaukee rally, and the short-handed Bucks lost their sixth straight game.",
+   "url": "/nba/pages/suns-at-bucks-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-okc-cha-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "OKC",
+    "CHA"
+   ],
+   "teams_full": [
+    "Oklahoma City Thunder",
+    "Charlotte Hornets"
+   ],
+   "title": "Hornets 121, Thunder 109: Charlotte's Bench Carries a Win Over Oklahoma City",
+   "desc": "Charlotte beat Oklahoma City behind 59 bench points and Grayson Allen's 28, while the Thunder lost Ajay Mitchell to a knee injury in the second quarter.",
+   "url": "/nba/pages/thunder-at-hornets-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-gs-tor-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "GS",
+    "TOR"
+   ],
+   "teams_full": [
+    "Golden State Warriors",
+    "Toronto Raptors"
+   ],
+   "title": "Raptors 115, Warriors 112: Quickley's Season-High 30 Holds Off Golden State",
+   "desc": "Toronto ended a three-game skid by beating Golden State 115-112 without Scottie Barnes and Kawhi Leonard, with Immanuel Quickley's season-high 30 points carrying the Raptors.",
+   "url": "/nba/pages/warriors-at-raptors-recap-20261218.html",
+   "because": null
+  },
   {
    "id": "preview-gs-tor-20261218",
    "type": "preview",

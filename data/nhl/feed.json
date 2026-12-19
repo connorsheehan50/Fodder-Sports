@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-18T19:28:19Z",
+ "updated": "2026-12-19T17:30:42Z",
  "items": [
+  {
+   "id": "recap-chi-ott-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "CHI",
+    "OTT"
+   ],
+   "teams_full": [
+    "Chicago Blackhawks",
+    "Ottawa Senators"
+   ],
+   "title": "Blackhawks 5, Senators 1: Moore Scores Twice as Chicago Snaps Six-Game Skid in Düsseldorf",
+   "desc": "Chicago snapped a six-game losing streak with a 5-1 win over the Senators in Düsseldorf, the opener of the NHL Global Series, leaving Ottawa to regroup before Sunday's rematch.",
+   "url": "/nhl/pages/blackhawks-vs-senators-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-mtl-buf-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "MTL",
+    "BUF"
+   ],
+   "teams_full": [
+    "Montreal Canadiens",
+    "Buffalo Sabres"
+   ],
+   "title": "Sabres 4, Canadiens 3: Benson Scores 13 Seconds Into Overtime as Buffalo Makes NHL History",
+   "desc": "Buffalo rallied from a two-goal deficit to beat Montreal in overtime, its fourth straight overtime win and an NHL first, leaving the Canadiens to regroup before Saturday at Minnesota.",
+   "url": "/nhl/pages/canadiens-at-sabres-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-ana-min-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "ANA",
+    "MIN"
+   ],
+   "teams_full": [
+    "Anaheim Ducks",
+    "Minnesota Wild"
+   ],
+   "title": "Wild 3, Ducks 2: Three Power-Play Goals Carry Minnesota Past Anaheim",
+   "desc": "Minnesota beat Anaheim 3-2 at home, with three power-play goals and a third-period tip by Joel Eriksson Ek overcoming two Anaheim leads.",
+   "url": "/nhl/pages/ducks-at-wild-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-car-col-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "CAR",
+    "COL"
+   ],
+   "teams_full": [
+    "Carolina Hurricanes",
+    "Colorado Avalanche"
+   ],
+   "title": "Hurricanes 4, Avalanche 3: Gostisbehere Ends Overtime Thriller in Denver",
+   "desc": "Carolina beat Colorado 4-3 in overtime when Shayne Gostisbehere scored late, after Cale Makar tied the game for the Avalanche in the final seconds of regulation.",
+   "url": "/nhl/pages/hurricanes-at-avalanche-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-nyi-vgk-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "NYI",
+    "VGK"
+   ],
+   "teams_full": [
+    "New York Islanders",
+    "Vegas Golden Knights"
+   ],
+   "title": "Islanders 3, Golden Knights 2: Barzal Scores in Overtime as Sorokin Holds Off Vegas",
+   "desc": "The Islanders finish a four-game road trip with a 3-2 overtime win in Vegas, and the Golden Knights drop their fourth straight game despite outshooting New York 38-30.",
+   "url": "/nhl/pages/islanders-at-golden-knights-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-sea-pit-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "SEA",
+    "PIT"
+   ],
+   "teams_full": [
+    "Seattle Kraken",
+    "Pittsburgh Penguins"
+   ],
+   "title": "Penguins 5, Kraken 4: Karlsson Scores Twice, Including the Overtime Winner",
+   "desc": "The Penguins beat the Kraken 5-4 in overtime, as Erik Karlsson's second goal of the night settled it after Seattle's Jordan Eberle and Matty Beniers kept pace on the top line.",
+   "url": "/nhl/pages/kraken-at-penguins-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-nsh-nyr-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "NSH",
+    "NYR"
+   ],
+   "teams_full": [
+    "Nashville Predators",
+    "New York Rangers"
+   ],
+   "title": "Predators 5, Rangers 1: Penalty Kill and Rangers Mistakes Decide It",
+   "desc": "Nashville beat New York at Madison Square Garden as the Predators' top-ranked penalty kill shut down the Rangers' power play, and New York's mistakes sent it to a second straight loss.",
+   "url": "/nhl/pages/predators-at-rangers-recap-20261218.html",
+   "because": null
+  },
+  {
+   "id": "recap-det-phi-20261218",
+   "type": "recap",
+   "date": "Dec. 18",
+   "teams": [
+    "DET",
+    "PHI"
+   ],
+   "teams_full": [
+    "Detroit Red Wings",
+    "Philadelphia Flyers"
+   ],
+   "title": "Flyers 5, Red Wings 2: Barkey's Two Goals Power a Fourth Straight Win",
+   "desc": "Philadelphia beat Detroit 5-2 to extend its winning streak to four games, with Denver Barkey scoring twice, while the Red Wings lost after back-to-back wins with John Gibson struggling in net.",
+   "url": "/nhl/pages/red-wings-at-flyers-recap-20261218.html",
+   "because": null
+  },
   {
    "id": "preview-det-phi-20261218",
    "type": "preview",
