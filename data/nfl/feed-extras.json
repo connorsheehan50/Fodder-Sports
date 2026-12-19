@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "dolphins-at-packers-w15": {
+      "tone": [
+        {
+          "team": "MIA",
+          "short": "Dolphins",
+          "color": "#008088",
+          "home": {
+            "city": "Miami",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Green Bay",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        },
+        {
+          "team": "GB",
+          "short": "Packers",
+          "color": "#203731",
+          "home": {
+            "city": "Green Bay",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Miami",
+            "s": 0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-19T19:58:47Z"
+    },
     "colts-at-titans-w15": {
       "tone": [
         {
