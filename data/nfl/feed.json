@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "patriots-at-chiefs-w15",
+      "type": "preview",
+      "date": "Mon, Dec. 21 · 8:15 PM ET",
+      "teams": [
+        "NE",
+        "KC"
+      ],
+      "teams_full": [
+        "New England Patriots",
+        "Kansas City Chiefs"
+      ],
+      "title": "#17 New England at #8 Kansas City",
+      "desc": "The Patriots, led by backup Tommy DeVito, try to keep their playoff hopes alive at Arrowhead against a Chiefs team coming off a sloppy loss",
+      "url": "/nfl/pages/patriots-at-chiefs-w15.html",
+      "because": null
+    },
+    {
       "id": "lions-at-vikings-w15",
       "type": "preview",
       "date": "Sun, Dec. 20 · 8:20 PM ET",
