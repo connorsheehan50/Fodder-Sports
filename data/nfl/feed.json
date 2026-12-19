@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "colts-at-titans-w15",
+      "type": "preview",
+      "date": "Sun, Dec. 20 · 1:00 PM ET",
+      "teams": [
+        "IND",
+        "TEN"
+      ],
+      "teams_full": [
+        "Indianapolis Colts",
+        "Tennessee Titans"
+      ],
+      "title": "#25 Indianapolis at #31 Tennessee",
+      "desc": "Anthony Richardson and the Colts, fresh off a shutout, try to avoid a season sweep by the 2-11 Titans",
+      "url": "/nfl/pages/colts-at-titans-w15.html",
+      "because": null
+    },
+    {
       "id": "browns-at-giants-w15",
       "type": "preview",
       "date": "Sun, Dec. 20 · 1:00 PM ET",
