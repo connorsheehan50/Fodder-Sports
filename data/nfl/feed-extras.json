@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "saints-at-buccaneers-w15": {
+      "tone": [
+        {
+          "team": "NO",
+          "short": "Saints",
+          "color": "#876c34",
+          "home": {
+            "city": "New Orleans",
+            "s": -0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Tampa Bay",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.4,
+            "n": null
+          }
+        },
+        {
+          "team": "TB",
+          "short": "Buccaneers",
+          "color": "#D50A0A",
+          "home": {
+            "city": "Tampa Bay",
+            "s": 0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "New Orleans",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-19T20:00:15Z"
+    },
     "dolphins-at-packers-w15": {
       "tone": [
         {
