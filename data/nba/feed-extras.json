@@ -1,6 +1,546 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-chi-sa-20261218": {
+      "tone": [
+        {
+          "team": "CHI",
+          "short": "Bulls",
+          "color": "#ce1141",
+          "home": {
+            "city": "Chicago",
+            "s": 0.79,
+            "n": null
+          },
+          "opp": {
+            "city": "San Antonio",
+            "s": 0.34,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.27,
+            "n": 5
+          }
+        },
+        {
+          "team": "SA",
+          "short": "Spurs",
+          "color": "#000000",
+          "home": {
+            "city": "San Antonio",
+            "s": -0.42,
+            "n": null
+          },
+          "opp": {
+            "city": "Chicago",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.41,
+            "n": 5
+          }
+        }
+      ],
+      "published": "2026-12-19T17:30:54Z"
+    },
+    "recap-cle-det-20261218": {
+      "tone": [
+        {
+          "team": "CLE",
+          "short": "Cavaliers",
+          "color": "#860038",
+          "home": {
+            "city": "Cleveland",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Detroit",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.48,
+            "n": 4
+          }
+        },
+        {
+          "team": "DET",
+          "short": "Pistons",
+          "color": "#1d428a",
+          "home": {
+            "city": "Detroit",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Cleveland",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.06,
+            "n": 4
+          }
+        }
+      ],
+      "published": "2026-12-19T17:30:54Z"
+    },
+    "recap-lac-mia-20261218": {
+      "tone": [
+        {
+          "team": "LAC",
+          "short": "Clippers",
+          "color": "#12173f",
+          "home": {
+            "city": "LA",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Miami",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.54,
+            "n": 6
+          }
+        },
+        {
+          "team": "MIA",
+          "short": "Heat",
+          "color": "#98002e",
+          "home": {
+            "city": "Miami",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "LA",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.25,
+            "n": 6
+          }
+        }
+      ],
+      "published": "2026-12-19T17:30:54Z"
+    },
+    "recap-utah-bos-20261218": {
+      "tone": [
+        {
+          "team": "UTAH",
+          "short": "Jazz",
+          "color": "#4e008e",
+          "home": {
+            "city": "Utah",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Boston",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.47,
+            "n": 8
+          }
+        },
+        {
+          "team": "BOS",
+          "short": "Celtics",
+          "color": "#008348",
+          "home": {
+            "city": "Boston",
+            "s": 0.53,
+            "n": null
+          },
+          "opp": {
+            "city": "Utah",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.49,
+            "n": 8
+          }
+        }
+      ],
+      "published": "2026-12-19T17:30:54Z"
+    },
+    "recap-sac-no-20261218": {
+      "tone": [
+        {
+          "team": "SAC",
+          "short": "Kings",
+          "color": "#5a2d81",
+          "home": {
+            "city": "Sacramento",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "New Orleans",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.22,
+            "n": 1
+          }
+        },
+        {
+          "team": "NO",
+          "short": "Pelicans",
+          "color": "#0a2240",
+          "home": {
+            "city": "New Orleans",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Sacramento",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.35,
+            "n": 1
+          }
+        }
+      ],
+      "published": "2026-12-19T17:30:54Z"
+    },
+    "recap-ny-wsh-20261218": {
+      "tone": [
+        {
+          "team": "NY",
+          "short": "Knicks",
+          "color": "#1d428a",
+          "home": {
+            "city": "New York",
+            "s": -0.78,
+            "n": null
+          },
+          "opp": {
+            "city": "Washington",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.66,
+            "n": 12
+          }
+        },
+        {
+          "team": "WSH",
+          "short": "Wizards",
+          "color": "#e31837",
+          "home": {
+            "city": "Washington",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "New York",
+            "s": -0.33,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.08,
+            "n": 12
+          }
+        }
+      ],
+      "published": "2026-12-19T17:30:54Z"
+    },
+    "recap-lal-min-20261218": {
+      "tone": [
+        {
+          "team": "LAL",
+          "short": "Lakers",
+          "color": "#552583",
+          "home": {
+            "city": "Los Angeles",
+            "s": 0.45,
+            "n": null
+          },
+          "opp": {
+            "city": "Minnesota",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.35,
+            "n": 19
+          }
+        },
+        {
+          "team": "MIN",
+          "short": "Timberwolves",
+          "color": "#266092",
+          "home": {
+            "city": "Minnesota",
+            "s": 0.03,
+            "n": null
+          },
+          "opp": {
+            "city": "Los Angeles",
+            "s": -0.04,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.23,
+            "n": 19
+          }
+        }
+      ],
+      "published": "2026-12-19T17:30:54Z"
+    },
+    "recap-orl-bkn-20261218": {
+      "tone": [
+        {
+          "team": "ORL",
+          "short": "Magic",
+          "color": "#0150b5",
+          "home": {
+            "city": "Orlando",
+            "s": 0.09,
+            "n": null
+          },
+          "opp": {
+            "city": "Brooklyn",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.51,
+            "n": 5
+          }
+        },
+        {
+          "team": "BKN",
+          "short": "Nets",
+          "color": "#000000",
+          "home": {
+            "city": "Brooklyn",
+            "s": -0.24,
+            "n": null
+          },
+          "opp": {
+            "city": "Orlando",
+            "s": -0.39,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.18,
+            "n": 5
+          }
+        }
+      ],
+      "published": "2026-12-19T17:30:54Z"
+    },
+    "recap-hou-mem-20261218": {
+      "tone": [
+        {
+          "team": "HOU",
+          "short": "Rockets",
+          "color": "#ce0e2d",
+          "home": {
+            "city": "Houston",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Memphis",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.32,
+            "n": 1
+          }
+        },
+        {
+          "team": "MEM",
+          "short": "Grizzlies",
+          "color": "#5d76a9",
+          "home": {
+            "city": "Memphis",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Houston",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.41,
+            "n": 1
+          }
+        }
+      ],
+      "published": "2026-12-19T17:30:54Z"
+    },
+    "recap-phx-mil-20261218": {
+      "tone": [
+        {
+          "team": "PHX",
+          "short": "Suns",
+          "color": "#29127a",
+          "home": {
+            "city": "Phoenix",
+            "s": 0.31,
+            "n": null
+          },
+          "opp": {
+            "city": "Milwaukee",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.07,
+            "n": 4
+          }
+        },
+        {
+          "team": "MIL",
+          "short": "Bucks",
+          "color": "#00471b",
+          "home": {
+            "city": "Milwaukee",
+            "s": 0.04,
+            "n": null
+          },
+          "opp": {
+            "city": "Phoenix",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.53,
+            "n": 4
+          }
+        }
+      ],
+      "published": "2026-12-19T17:30:54Z"
+    },
+    "recap-okc-cha-20261218": {
+      "tone": [
+        {
+          "team": "OKC",
+          "short": "Thunder",
+          "color": "#007ac1",
+          "home": {
+            "city": "Oklahoma City",
+            "s": -0.27,
+            "n": null
+          },
+          "opp": {
+            "city": "Charlotte",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.02,
+            "n": 3
+          }
+        },
+        {
+          "team": "CHA",
+          "short": "Hornets",
+          "color": "#1d1060",
+          "home": {
+            "city": "Charlotte",
+            "s": 0.37,
+            "n": null
+          },
+          "opp": {
+            "city": "Oklahoma City",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.36,
+            "n": 3
+          }
+        }
+      ],
+      "published": "2026-12-19T17:30:54Z"
+    },
+    "recap-gs-tor-20261218": {
+      "tone": [
+        {
+          "team": "GS",
+          "short": "Warriors",
+          "color": "#9b6b02",
+          "home": {
+            "city": "Golden State",
+            "s": -0.22,
+            "n": null
+          },
+          "opp": {
+            "city": "Toronto",
+            "s": -0.09,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.33,
+            "n": 12
+          }
+        },
+        {
+          "team": "TOR",
+          "short": "Raptors",
+          "color": "#d91244",
+          "home": {
+            "city": "Toronto",
+            "s": 0.11,
+            "n": null
+          },
+          "opp": {
+            "city": "Golden State",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.12,
+            "n": 12
+          }
+        }
+      ],
+      "published": "2026-12-19T17:30:54Z"
+    },
     "preview-gs-tor-20261218": {
       "tone": [
         {
