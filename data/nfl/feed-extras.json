@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "colts-at-titans-w15": {
+      "tone": [
+        {
+          "team": "IND",
+          "short": "Colts",
+          "color": "#002C5F",
+          "home": {
+            "city": "Indianapolis",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Tennessee",
+            "s": -0.7,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.4,
+            "n": null
+          }
+        },
+        {
+          "team": "TEN",
+          "short": "Titans",
+          "color": "#2772c0",
+          "home": {
+            "city": "Tennessee",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Indianapolis",
+            "s": -0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-19T19:55:08Z"
+    },
     "browns-at-giants-w15": {
       "tone": [
         {
