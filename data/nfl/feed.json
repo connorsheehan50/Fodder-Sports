@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "cowboys-at-rams-w15",
+      "type": "preview",
+      "date": "Sun, Dec. 20 · 4:25 PM ET",
+      "teams": [
+        "DAL",
+        "LAR"
+      ],
+      "teams_full": [
+        "Dallas Cowboys",
+        "Los Angeles Rams"
+      ],
+      "title": "#22 Dallas at #13 Rams",
+      "desc": "Dallas's historic offense and bottom-tier defense come off the bye to face a Rams team fighting for a playoff spot",
+      "url": "/nfl/pages/cowboys-at-rams-w15.html",
+      "because": null
+    },
+    {
       "id": "jets-at-cardinals-w15",
       "type": "preview",
       "date": "Sun, Dec. 20 · 4:05 PM ET",
