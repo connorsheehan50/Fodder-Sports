@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "saints-at-buccaneers-w15",
+      "type": "preview",
+      "date": "Sun, Dec. 20 · 1:00 PM ET",
+      "teams": [
+        "NO",
+        "TB"
+      ],
+      "teams_full": [
+        "New Orleans Saints",
+        "Tampa Bay Buccaneers"
+      ],
+      "title": "#29 New Orleans at #19 Tampa Bay",
+      "desc": "Eliminated New Orleans, on a five-game skid, faces a Tampa Bay team without Bucky Irving that needs to win out",
+      "url": "/nfl/pages/saints-at-buccaneers-w15.html",
+      "because": null
+    },
+    {
       "id": "dolphins-at-packers-w15",
       "type": "preview",
       "date": "Sun, Dec. 20 · 1:00 PM ET",
