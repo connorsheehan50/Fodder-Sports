@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "ravens-at-steelers-w15",
+      "type": "preview",
+      "date": "Sun, Dec. 20 · 1:00 PM ET",
+      "teams": [
+        "BAL",
+        "PIT"
+      ],
+      "teams_full": [
+        "Baltimore Ravens",
+        "Pittsburgh Steelers"
+      ],
+      "title": "#24 Baltimore at #12 Pittsburgh",
+      "desc": "The Steelers can end Baltimore's playoff hopes at home, while the Ravens try to stop an eight-game losing streak",
+      "url": "/nfl/pages/ravens-at-steelers-w15.html",
+      "because": null
+    },
+    {
       "id": "falcons-at-commanders-w15",
       "type": "preview",
       "date": "Sun, Dec. 20 · 1:00 PM ET",
