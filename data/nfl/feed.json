@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "jets-at-cardinals-w15",
+      "type": "preview",
+      "date": "Sun, Dec. 20 · 4:05 PM ET",
+      "teams": [
+        "NYJ",
+        "ARI"
+      ],
+      "teams_full": [
+        "New York Jets",
+        "Arizona Cardinals"
+      ],
+      "title": "#23 Jets at #26 Arizona",
+      "desc": "The 4-9 Jets, stung by a last-second loss, face a 4-9 Cardinals team starting Kedon Slovis again",
+      "url": "/nfl/pages/jets-at-cardinals-w15.html",
+      "because": null
+    },
+    {
       "id": "saints-at-buccaneers-w15",
       "type": "preview",
       "date": "Sun, Dec. 20 · 1:00 PM ET",
