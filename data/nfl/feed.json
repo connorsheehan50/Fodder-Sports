@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "bengals-at-panthers-w15",
+      "type": "preview",
+      "date": "Sun, Dec. 20 · 1:00 PM ET",
+      "teams": [
+        "CIN",
+        "CAR"
+      ],
+      "teams_full": [
+        "Cincinnati Bengals",
+        "Carolina Panthers"
+      ],
+      "title": "#7 Cincinnati at #15 Carolina",
+      "desc": "Joe Burrow's Bengals visit a Panthers team that scored 52 and is chasing an NFC South title",
+      "url": "/nfl/pages/bengals-at-panthers-w15.html",
+      "because": null
+    },
+    {
       "id": "bears-at-bills-w15",
       "type": "preview",
       "date": "Sat, Dec. 19 · 8:20 PM ET",
