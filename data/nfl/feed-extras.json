@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "patriots-at-chiefs-w15": {
+      "tone": [
+        {
+          "team": "NE",
+          "short": "Patriots",
+          "color": "#002244",
+          "home": {
+            "city": "New England",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Kansas City",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": null
+          }
+        },
+        {
+          "team": "KC",
+          "short": "Chiefs",
+          "color": "#E31837",
+          "home": {
+            "city": "Kansas City",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "New England",
+            "s": 0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-19T20:17:30Z"
+    },
     "lions-at-vikings-w15": {
       "tone": [
         {
