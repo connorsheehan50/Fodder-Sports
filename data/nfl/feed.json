@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "lions-at-vikings-w15",
+      "type": "preview",
+      "date": "Sun, Dec. 20 · 8:20 PM ET",
+      "teams": [
+        "DET",
+        "MIN"
+      ],
+      "teams_full": [
+        "Detroit Lions",
+        "Minnesota Vikings"
+      ],
+      "title": "#4 Detroit at #5 Minnesota",
+      "desc": "The 10-3 Lions, short three of their top four tackles, visit the 10-3 Vikings with the NFC North race on the line",
+      "url": "/nfl/pages/lions-at-vikings-w15.html",
+      "because": null
+    },
+    {
       "id": "broncos-at-raiders-w15",
       "type": "preview",
       "date": "Sun, Dec. 20 · 4:25 PM ET",
