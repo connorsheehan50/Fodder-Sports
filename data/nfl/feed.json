@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "falcons-at-commanders-w15",
+      "type": "preview",
+      "date": "Sun, Dec. 20 · 1:00 PM ET",
+      "teams": [
+        "ATL",
+        "WAS"
+      ],
+      "teams_full": [
+        "Atlanta Falcons",
+        "Washington Commanders"
+      ],
+      "title": "#27 Atlanta at #18 Washington",
+      "desc": "Eliminated Atlanta, 3-10 and on a six-game skid, visits a Washington team that needs a win to stay in the NFC East race",
+      "url": "/nfl/pages/falcons-at-commanders-w15.html",
+      "because": null
+    },
+    {
       "id": "jaguars-at-texans-w15",
       "type": "preview",
       "date": "Sun, Dec. 20 · 1:00 PM ET",
