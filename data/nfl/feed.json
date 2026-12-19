@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "broncos-at-raiders-w15",
+      "type": "preview",
+      "date": "Sun, Dec. 20 · 4:25 PM ET",
+      "teams": [
+        "DEN",
+        "LV"
+      ],
+      "teams_full": [
+        "Denver Broncos",
+        "Las Vegas Raiders"
+      ],
+      "title": "#6 Denver at #21 Las Vegas",
+      "desc": "The Broncos, 10-3 and 17 straight in one-score games, visit a Raiders team reeling from a 41-18 loss",
+      "url": "/nfl/pages/broncos-at-raiders-w15.html",
+      "because": null
+    },
+    {
       "id": "cowboys-at-rams-w15",
       "type": "preview",
       "date": "Sun, Dec. 20 · 4:25 PM ET",
