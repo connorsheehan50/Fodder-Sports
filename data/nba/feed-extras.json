@@ -1,6 +1,186 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "preview-por-cha-20261219": {
+      "tone": [
+        {
+          "team": "POR",
+          "short": "Trail Blazers",
+          "color": "#de2d31",
+          "home": {
+            "city": "Portland",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Charlotte",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.17,
+            "n": 81
+          }
+        },
+        {
+          "team": "CHA",
+          "short": "Hornets",
+          "color": "#007f99",
+          "home": {
+            "city": "Charlotte",
+            "s": 0.38,
+            "n": null
+          },
+          "opp": {
+            "city": "Portland",
+            "s": 0.24,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.24,
+            "n": 81
+          }
+        }
+      ],
+      "published": "2026-12-19T19:27:21Z"
+    },
+    "preview-orl-atl-20261219": {
+      "tone": [
+        {
+          "team": "ORL",
+          "short": "Magic",
+          "color": "#0150b5",
+          "home": {
+            "city": "Orlando",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Atlanta",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.03,
+            "n": 73
+          }
+        },
+        {
+          "team": "ATL",
+          "short": "Hawks",
+          "color": "#c8102e",
+          "home": {
+            "city": "Atlanta",
+            "s": 0.13,
+            "n": null
+          },
+          "opp": {
+            "city": "Orlando",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.08,
+            "n": 73
+          }
+        }
+      ],
+      "published": "2026-12-19T19:27:21Z"
+    },
+    "preview-lal-den-20261219": {
+      "tone": [
+        {
+          "team": "LAL",
+          "short": "Lakers",
+          "color": "#552583",
+          "home": {
+            "city": "Los Angeles",
+            "s": 0.22,
+            "n": null
+          },
+          "opp": {
+            "city": "Denver",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.06,
+            "n": 289
+          }
+        },
+        {
+          "team": "DEN",
+          "short": "Nuggets",
+          "color": "#0e2240",
+          "home": {
+            "city": "Denver",
+            "s": 0.11,
+            "n": null
+          },
+          "opp": {
+            "city": "Los Angeles",
+            "s": 0.17,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.08,
+            "n": 289
+          }
+        }
+      ],
+      "published": "2026-12-19T19:27:21Z"
+    },
+    "preview-chi-dal-20261219": {
+      "tone": [
+        {
+          "team": "CHI",
+          "short": "Bulls",
+          "color": "#ce1141",
+          "home": {
+            "city": "Chicago",
+            "s": 0.34,
+            "n": null
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": 0.16,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.18,
+            "n": 135
+          }
+        },
+        {
+          "team": "DAL",
+          "short": "Mavericks",
+          "color": "#0064b1",
+          "home": {
+            "city": "Dallas",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Chicago",
+            "s": 0.18,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.15,
+            "n": 135
+          }
+        }
+      ],
+      "published": "2026-12-19T19:27:21Z"
+    },
     "recap-chi-sa-20261218": {
       "tone": [
         {
