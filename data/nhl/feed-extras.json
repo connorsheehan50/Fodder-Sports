@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-cgy-fla-20261219": {
+      "tone": [
+        {
+          "team": "CGY",
+          "short": "Flames",
+          "color": "#dd1a32",
+          "home": {
+            "city": "Calgary",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Florida",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": null,
+            "n": null
+          }
+        },
+        {
+          "team": "FLA",
+          "short": "Panthers",
+          "color": "#002d62",
+          "home": {
+            "city": "Florida",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Calgary",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": null,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-20T20:20:59Z"
+    },
     "preview-dal-wpg-20261219": {
       "tone": [
         {

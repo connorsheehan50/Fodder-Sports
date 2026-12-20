@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-lal-den-20261219": {
+      "tone": [
+        {
+          "team": "LAL",
+          "short": "Lakers",
+          "color": "#552583",
+          "home": {
+            "city": "Los Angeles",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Denver",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": null,
+            "n": null
+          }
+        },
+        {
+          "team": "DEN",
+          "short": "Nuggets",
+          "color": "#0e2240",
+          "home": {
+            "city": "Denver",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Los Angeles",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": null,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-20T20:20:59Z"
+    },
     "preview-por-cha-20261219": {
       "tone": [
         {
