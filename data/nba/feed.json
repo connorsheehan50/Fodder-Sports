@@ -1,6 +1,176 @@
 {
-  "updated": "2026-12-20T20:20:58Z",
+  "updated": "2026-12-21T19:28:02Z",
   "items": [
+    {
+      "id": "preview-phi-cha-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "PHI",
+        "CHA"
+      ],
+      "teams_full": [
+        "Philadelphia 76ers",
+        "Charlotte Hornets"
+      ],
+      "title": "76ers at Hornets: Philadelphia Looks to Build on a Snapped Skid",
+      "desc": "The 76ers look to build on the win that ended their four-game losing streak at a Hornets team that won four straight before its last loss.",
+      "url": "/nba/pages/76ers-at-hornets-20261221.html",
+      "because": null
+    },
+    {
+      "id": "preview-mil-sa-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "MIL",
+        "SA"
+      ],
+      "teams_full": [
+        "Milwaukee Bucks",
+        "San Antonio Spurs"
+      ],
+      "title": "Bucks at Spurs",
+      "desc": "Milwaukee arrives in San Antonio at 5-25 and under NBA penalties for its Gary Trent Jr. contract, while the 24-7 Spurs look to keep Victor Wembanyama's run going.",
+      "url": "/nba/pages/bucks-at-spurs-20261221.html",
+      "because": null
+    },
+    {
+      "id": "preview-chi-mia-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "CHI",
+        "MIA"
+      ],
+      "teams_full": [
+        "Chicago Bulls",
+        "Miami Heat"
+      ],
+      "title": "Bulls at Heat",
+      "desc": "The Bulls try to build on a climb out of a 1-9 start at Miami, where the Heat have won 11 straight home games behind Giannis Antetokounmpo.",
+      "url": "/nba/pages/bulls-at-heat-20261221.html",
+      "because": null
+    },
+    {
+      "id": "preview-mem-no-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "MEM",
+        "NO"
+      ],
+      "teams_full": [
+        "Memphis Grizzlies",
+        "New Orleans Pelicans"
+      ],
+      "title": "Grizzlies at Pelicans",
+      "desc": "Memphis (19-11) visits New Orleans (8-22) with Cedric Coward's scoring carrying the Grizzlies' young core, while the Pelicans reshape their roster midseason.",
+      "url": "/nba/pages/grizzlies-at-pelicans-20261221.html",
+      "because": null
+    },
+    {
+      "id": "preview-sac-orl-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "SAC",
+        "ORL"
+      ],
+      "teams_full": [
+        "Sacramento Kings",
+        "Orlando Magic"
+      ],
+      "title": "Kings at Magic: Sacramento Visits Orlando as a Heavy Underdog",
+      "desc": "Sacramento visits Orlando as an 11.5-point underdog that is weighing its veteran trade options, while the Magic, missing Paolo Banchero and Franz Wagner, look to stay in the East playoff race.",
+      "url": "/nba/pages/kings-at-magic-20261221.html",
+      "because": null
+    },
+    {
+      "id": "preview-ny-cle-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "NY",
+        "CLE"
+      ],
+      "teams_full": [
+        "New York Knicks",
+        "Cleveland Cavaliers"
+      ],
+      "title": "Knicks at Cavaliers",
+      "desc": "The defending champion Knicks, who have lost seven of their last 10, visit a Cavaliers team trying to climb back into the East play-in race after its own slide.",
+      "url": "/nba/pages/knicks-at-cavaliers-20261221.html",
+      "because": null
+    },
+    {
+      "id": "preview-den-lac-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "DEN",
+        "LAC"
+      ],
+      "teams_full": [
+        "Denver Nuggets",
+        "LA Clippers"
+      ],
+      "title": "Nuggets at Clippers",
+      "desc": "Denver, reshaped by the Aaron Gordon trade, visits a Clippers team that has won one of its last 10 games and is in the middle of a rebuild.",
+      "url": "/nba/pages/nuggets-at-clippers-20261221.html",
+      "because": null
+    },
+    {
+      "id": "preview-ind-lal-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "IND",
+        "LAL"
+      ],
+      "teams_full": [
+        "Indiana Pacers",
+        "Los Angeles Lakers"
+      ],
+      "title": "Indiana Pacers at Los Angeles Lakers",
+      "desc": "The Indiana Pacers visit the Los Angeles Lakers with Tyrese Haliburton out again, while the Lakers aim to keep their 22-6 start rolling behind Luka Doncic and Austin Reaves.",
+      "url": "/nba/pages/pacers-at-lakers-20261221.html",
+      "because": null
+    },
+    {
+      "id": "preview-phx-min-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "PHX",
+        "MIN"
+      ],
+      "teams_full": [
+        "Phoenix Suns",
+        "Minnesota Timberwolves"
+      ],
+      "title": "Suns at Timberwolves",
+      "desc": "Phoenix (14-14) closes a four-game road trip in Minnesota (20-9), where Devin Booker's scoring meets a Timberwolves team playing without Anthony Edwards.",
+      "url": "/nba/pages/suns-at-timberwolves-20261221.html",
+      "because": null
+    },
+    {
+      "id": "preview-por-bkn-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "POR",
+        "BKN"
+      ],
+      "teams_full": [
+        "Portland Trail Blazers",
+        "Brooklyn Nets"
+      ],
+      "title": "Trail Blazers at Nets",
+      "desc": "Portland brings a guard group without Damian Lillard to Brooklyn, where the Nets hope Mikel Brown Jr. can help turn around a 2-10 home record.",
+      "url": "/nba/pages/trail-blazers-at-nets-20261221.html",
+      "because": null
+    },
     {
       "id": "recap-lal-den-20261219",
       "type": "recap",

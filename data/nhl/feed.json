@@ -1,6 +1,74 @@
 {
-  "updated": "2026-12-20T20:20:58Z",
+  "updated": "2026-12-21T19:28:02Z",
   "items": [
+    {
+      "id": "preview-cbj-phi-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "CBJ",
+        "PHI"
+      ],
+      "teams_full": [
+        "Columbus Blue Jackets",
+        "Philadelphia Flyers"
+      ],
+      "title": "Blue Jackets at Flyers",
+      "desc": "Columbus, which is without head coach Rick Bowness again, visits a Flyers team riding a four-game winning streak and a strong run from Joseph Woll in goal.",
+      "url": "/nhl/pages/blue-jackets-at-flyers-20261221.html",
+      "because": null
+    },
+    {
+      "id": "preview-stl-fla-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "STL",
+        "FLA"
+      ],
+      "teams_full": [
+        "St. Louis Blues",
+        "Florida Panthers"
+      ],
+      "title": "Blues at Panthers",
+      "desc": "St. Louis carries a two-game winning streak into Sunrise, where Florida looks to bounce back from two straight one-goal losses.",
+      "url": "/nhl/pages/blues-at-panthers-20261221.html",
+      "because": null
+    },
+    {
+      "id": "preview-car-vgk-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "CAR",
+        "VGK"
+      ],
+      "teams_full": [
+        "Carolina Hurricanes",
+        "Vegas Golden Knights"
+      ],
+      "title": "Hurricanes at Golden Knights",
+      "desc": "Carolina, which leads the NHL in points, visits Vegas on Monday night, while the Golden Knights try to end a four-game losing streak.",
+      "url": "/nhl/pages/hurricanes-at-golden-knights-20261221.html",
+      "because": null
+    },
+    {
+      "id": "preview-utah-van-20261221",
+      "type": "preview",
+      "date": "Dec. 21",
+      "teams": [
+        "UTA",
+        "VAN"
+      ],
+      "teams_full": [
+        "Utah Mammoth",
+        "Vancouver Canucks"
+      ],
+      "title": "Utah Mammoth at Vancouver Canucks",
+      "desc": "The Utah Mammoth visit the Vancouver Canucks in the last game before the NHL Christmas break, with Utah riding a six-game point streak and Vancouver working around injuries to Elias Pettersson, Jake DeBrusk and Guillaume Brisebois.",
+      "url": "/nhl/pages/mammoth-at-canucks-20261221.html",
+      "because": null
+    },
     {
       "id": "recap-cgy-fla-20261219",
       "type": "recap",
