@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-18T21:41:50Z",
+  "updated": "2026-12-21T18:44:12Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-sea-phi-w15",
+      "type": "recap",
+      "date": "Dec. 19",
+      "teams": [
+        "SEA",
+        "PHI"
+      ],
+      "teams_full": [
+        "Seattle Seahawks",
+        "Philadelphia Eagles"
+      ],
+      "title": "Seahawks 25, Eagles 17: Seahawks Rally From Eight Down as Eagles Fade Late",
+      "desc": "Seattle trailed 17-9 in the third quarter before two Sam Darnold touchdown passes, a guard's fumble recovery, and a fourth-down sack turned the game and eliminated Philadelphia from the playoffs.",
+      "url": "/nfl/pages/seahawks-at-eagles-recap-w15.html",
+      "because": null
+    },
     {
       "id": "patriots-at-chiefs-w15",
       "type": "preview",
