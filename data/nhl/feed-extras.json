@@ -1,6 +1,186 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "preview-cbj-phi-20261221": {
+      "tone": [
+        {
+          "team": "CBJ",
+          "short": "Blue Jackets",
+          "color": "#002d62",
+          "home": {
+            "city": "Columbus",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": -0.05,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.09,
+            "n": 67
+          }
+        },
+        {
+          "team": "PHI",
+          "short": "Flyers",
+          "color": "#d53201",
+          "home": {
+            "city": "Philadelphia",
+            "s": 0.34,
+            "n": null
+          },
+          "opp": {
+            "city": "Columbus",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.09,
+            "n": 67
+          }
+        }
+      ],
+      "published": "2026-12-21T19:28:20Z"
+    },
+    "preview-stl-fla-20261221": {
+      "tone": [
+        {
+          "team": "STL",
+          "short": "Blues",
+          "color": "#0070b9",
+          "home": {
+            "city": "St. Louis",
+            "s": 0.05,
+            "n": null
+          },
+          "opp": {
+            "city": "Florida",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.03,
+            "n": 58
+          }
+        },
+        {
+          "team": "FLA",
+          "short": "Panthers",
+          "color": "#e51937",
+          "home": {
+            "city": "Florida",
+            "s": 0.07,
+            "n": null
+          },
+          "opp": {
+            "city": "St. Louis",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": 58
+          }
+        }
+      ],
+      "published": "2026-12-21T19:28:20Z"
+    },
+    "preview-car-vgk-20261221": {
+      "tone": [
+        {
+          "team": "CAR",
+          "short": "Hurricanes",
+          "color": "#e30426",
+          "home": {
+            "city": "Carolina",
+            "s": 0.62,
+            "n": null
+          },
+          "opp": {
+            "city": "Vegas",
+            "s": 0.08,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.48,
+            "n": 82
+          }
+        },
+        {
+          "team": "VGK",
+          "short": "Golden Knights",
+          "color": "#344043",
+          "home": {
+            "city": "Vegas",
+            "s": -0.12,
+            "n": null
+          },
+          "opp": {
+            "city": "Carolina",
+            "s": -0.25,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.16,
+            "n": 82
+          }
+        }
+      ],
+      "published": "2026-12-21T19:28:20Z"
+    },
+    "preview-utah-van-20261221": {
+      "tone": [
+        {
+          "team": "UTA",
+          "short": "Mammoth",
+          "color": "#000000",
+          "home": {
+            "city": "Utah",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Vancouver",
+            "s": -0.13,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.03,
+            "n": 111
+          }
+        },
+        {
+          "team": "VAN",
+          "short": "Canucks",
+          "color": "#003e7e",
+          "home": {
+            "city": "Vancouver",
+            "s": -0.27,
+            "n": null
+          },
+          "opp": {
+            "city": "Utah",
+            "s": -0.66,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.42,
+            "n": 111
+          }
+        }
+      ],
+      "published": "2026-12-21T19:28:20Z"
+    },
     "recap-cgy-fla-20261219": {
       "tone": [
         {
