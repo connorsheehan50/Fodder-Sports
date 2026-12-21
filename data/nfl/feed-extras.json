@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-sea-phi-w15": {
+      "tone": [
+        {
+          "team": "SEA",
+          "short": "Seahawks",
+          "color": "#002244",
+          "home": {
+            "city": "Seattle",
+            "s": 0.1,
+            "n": 35
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": -0.18,
+            "n": 21
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.04,
+            "n": 59
+          }
+        },
+        {
+          "team": "PHI",
+          "short": "Eagles",
+          "color": "#004C54",
+          "home": {
+            "city": "Philadelphia",
+            "s": -0.7,
+            "n": 21
+          },
+          "opp": {
+            "city": "Seattle",
+            "s": -0.52,
+            "n": 35
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.69,
+            "n": 59
+          }
+        }
+      ],
+      "published": "2026-12-21T18:44:13Z"
+    },
     "patriots-at-chiefs-w15": {
       "tone": [
         {
