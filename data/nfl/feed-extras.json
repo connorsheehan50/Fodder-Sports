@@ -1,6 +1,231 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-det-min-w15": {
+      "tone": [
+        {
+          "team": "DET",
+          "short": "Lions",
+          "color": "#0076B6",
+          "home": {
+            "city": "Detroit",
+            "s": 0.37,
+            "n": 26
+          },
+          "opp": {
+            "city": "Minnesota",
+            "s": 0.21,
+            "n": 22
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.32,
+            "n": 113
+          }
+        },
+        {
+          "team": "MIN",
+          "short": "Vikings",
+          "color": "#4F2683",
+          "home": {
+            "city": "Minnesota",
+            "s": -0.25,
+            "n": 22
+          },
+          "opp": {
+            "city": "Detroit",
+            "s": 0.05,
+            "n": 26
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": 113
+          }
+        }
+      ],
+      "published": "2026-12-22T22:48:18Z"
+    },
+    "recap-nyj-ari-w15": {
+      "tone": [
+        {
+          "team": "NYJ",
+          "short": "Jets",
+          "color": "#125740",
+          "home": {
+            "city": "Jets",
+            "s": 0.01,
+            "n": 18
+          },
+          "opp": {
+            "city": "Arizona",
+            "s": -0.47,
+            "n": 17
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.01,
+            "n": 49
+          }
+        },
+        {
+          "team": "ARI",
+          "short": "Cardinals",
+          "color": "#97233F",
+          "home": {
+            "city": "Arizona",
+            "s": -0.32,
+            "n": 17
+          },
+          "opp": {
+            "city": "Jets",
+            "s": -0.11,
+            "n": 18
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.37,
+            "n": 49
+          }
+        }
+      ],
+      "published": "2026-12-22T22:48:18Z"
+    },
+    "recap-den-lv-w15": {
+      "tone": [
+        {
+          "team": "DEN",
+          "short": "Broncos",
+          "color": "#cf3704",
+          "home": {
+            "city": "Denver",
+            "s": 0.11,
+            "n": 28
+          },
+          "opp": {
+            "city": "Las Vegas",
+            "s": 0.1,
+            "n": 23
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.19,
+            "n": 89
+          }
+        },
+        {
+          "team": "LV",
+          "short": "Raiders",
+          "color": "#000000",
+          "home": {
+            "city": "Las Vegas",
+            "s": 0.04,
+            "n": 23
+          },
+          "opp": {
+            "city": "Denver",
+            "s": -0.12,
+            "n": 28
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.07,
+            "n": 89
+          }
+        }
+      ],
+      "published": "2026-12-22T22:48:18Z"
+    },
+    "recap-dal-lar-w15": {
+      "tone": [
+        {
+          "team": "LAR",
+          "short": "Rams",
+          "color": "#a56700",
+          "home": {
+            "city": "Rams",
+            "s": 0.2,
+            "n": 19
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": -0.26,
+            "n": 41
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.03,
+            "n": 115
+          }
+        },
+        {
+          "team": "DAL",
+          "short": "Cowboys",
+          "color": "#003594",
+          "home": {
+            "city": "Dallas",
+            "s": -0.5,
+            "n": 41
+          },
+          "opp": {
+            "city": "Rams",
+            "s": -0.24,
+            "n": 19
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.57,
+            "n": 115
+          }
+        }
+      ],
+      "published": "2026-12-22T22:48:18Z"
+    },
+    "recap-ind-ten-w15": {
+      "tone": [
+        {
+          "team": "TEN",
+          "short": "Titans",
+          "color": "#2772c0",
+          "home": {
+            "city": "Tennessee",
+            "s": -0.02,
+            "n": 21
+          },
+          "opp": {
+            "city": "Indianapolis",
+            "s": -0.48,
+            "n": 24
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": 37
+          }
+        },
+        {
+          "team": "IND",
+          "short": "Colts",
+          "color": "#002C5F",
+          "home": {
+            "city": "Indianapolis",
+            "s": -0.46,
+            "n": 24
+          },
+          "opp": {
+            "city": "Tennessee",
+            "s": -0.18,
+            "n": 21
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.48,
+            "n": 37
+          }
+        }
+      ],
+      "published": "2026-12-22T22:48:18Z"
+    },
     "recap-no-tb-w15": {
       "tone": [
         {
