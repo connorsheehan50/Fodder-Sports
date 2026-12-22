@@ -1,8 +1,93 @@
 {
-  "updated": "2026-12-22T21:54:50Z",
+  "updated": "2026-12-22T22:22:42Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-no-tb-w15",
+      "type": "recap",
+      "date": "Dec. 20",
+      "teams": [
+        "NO",
+        "TB"
+      ],
+      "teams_full": [
+        "New Orleans Saints",
+        "Tampa Bay Buccaneers"
+      ],
+      "title": "Saints 32, Buccaneers 20: Saints Force Five Turnovers and End Tampa Bay's Playoff Hopes",
+      "desc": "New Orleans erased an 11-point deficit, broke a five-game losing streak, and helped hand Carolina the NFC South.",
+      "url": "/nfl/pages/saints-at-buccaneers-recap-w15.html",
+      "because": null
+    },
+    {
+      "id": "recap-atl-was-w15",
+      "type": "recap",
+      "date": "Dec. 20",
+      "teams": [
+        "ATL",
+        "WAS"
+      ],
+      "teams_full": [
+        "Atlanta Falcons",
+        "Washington Commanders"
+      ],
+      "title": "Falcons 22, Commanders 21: Dalton Leads an 80-Yard Rally as Falcons Stun the Commanders",
+      "desc": "Atlanta scored a fourth-down touchdown and a two-point conversion in the final minutes to snap a six-game losing streak and hurt Washington's playoff hopes.",
+      "url": "/nfl/pages/falcons-at-commanders-recap-w15.html",
+      "because": null
+    },
+    {
+      "id": "recap-bal-pit-w15",
+      "type": "recap",
+      "date": "Dec. 20",
+      "teams": [
+        "BAL",
+        "PIT"
+      ],
+      "teams_full": [
+        "Baltimore Ravens",
+        "Pittsburgh Steelers"
+      ],
+      "title": "Ravens 13, Steelers 13 (OT): Ravens and Steelers Play to a 13-13 Overtime Tie",
+      "desc": "A first tie in the rivalry ended Baltimore's eight-game losing streak and eliminated the Ravens, and it left Pittsburgh angry at coach Mike McCarthy.",
+      "url": "/nfl/pages/ravens-at-steelers-recap-w15.html",
+      "because": null
+    },
+    {
+      "id": "recap-cle-nyg-w15",
+      "type": "recap",
+      "date": "Dec. 20",
+      "teams": [
+        "CLE",
+        "NYG"
+      ],
+      "teams_full": [
+        "Cleveland Browns",
+        "New York Giants"
+      ],
+      "title": "Giants 21, Browns 13: Giants Erase a 10-0 Deficit and Run Over the Browns",
+      "desc": "New York scored three straight second-half touchdowns, two of them on the ground, after Cleveland's three turnovers flipped the game.",
+      "url": "/nfl/pages/browns-at-giants-recap-w15.html",
+      "because": null
+    },
+    {
+      "id": "recap-jax-hou-w15",
+      "type": "recap",
+      "date": "Dec. 20",
+      "teams": [
+        "JAX",
+        "HOU"
+      ],
+      "teams_full": [
+        "Jacksonville Jaguars",
+        "Houston Texans"
+      ],
+      "title": "Jaguars 16, Texans 10: Jaguars Win AFC South Again as Defense Buries Stroud's Texans",
+      "desc": "Rookie Quinn Ewers started in place of Trevor Lawrence, and Jacksonville's defense forced three turnovers in a 16-10 win.",
+      "url": "/nfl/pages/jaguars-at-texans-recap-w15.html",
+      "because": null
+    },
     {
       "id": "recap-mia-gb-w15",
       "type": "recap",
