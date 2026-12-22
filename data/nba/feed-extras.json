@@ -1,6 +1,141 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "preview-tor-wsh-20261222": {
+      "tone": [
+        {
+          "team": "TOR",
+          "short": "Raptors",
+          "color": "#d91244",
+          "home": {
+            "city": "Toronto",
+            "s": -0.27,
+            "n": null
+          },
+          "opp": {
+            "city": "Washington",
+            "s": -0.66,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.49,
+            "n": 140
+          }
+        },
+        {
+          "team": "WSH",
+          "short": "Wizards",
+          "color": "#002b5c",
+          "home": {
+            "city": "Washington",
+            "s": -0.23,
+            "n": null
+          },
+          "opp": {
+            "city": "Toronto",
+            "s": -0.22,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.19,
+            "n": 140
+          }
+        }
+      ],
+      "published": "2026-12-22T19:30:17Z"
+    },
+    "preview-det-okc-20261222": {
+      "tone": [
+        {
+          "team": "DET",
+          "short": "Pistons",
+          "color": "#1d428a",
+          "home": {
+            "city": "Detroit",
+            "s": -0.23,
+            "n": null
+          },
+          "opp": {
+            "city": "Oklahoma City",
+            "s": 0.09,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.18,
+            "n": 39
+          }
+        },
+        {
+          "team": "OKC",
+          "short": "Thunder",
+          "color": "#e42811",
+          "home": {
+            "city": "Oklahoma City",
+            "s": 0.03,
+            "n": null
+          },
+          "opp": {
+            "city": "Detroit",
+            "s": 0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": 39
+          }
+        }
+      ],
+      "published": "2026-12-22T19:30:17Z"
+    },
+    "preview-dal-gs-20261222": {
+      "tone": [
+        {
+          "team": "DAL",
+          "short": "Mavericks",
+          "color": "#0064b1",
+          "home": {
+            "city": "Dallas",
+            "s": 0.17,
+            "n": null
+          },
+          "opp": {
+            "city": "Golden State",
+            "s": 0.28,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.13,
+            "n": 142
+          }
+        },
+        {
+          "team": "GS",
+          "short": "Warriors",
+          "color": "#9b6b02",
+          "home": {
+            "city": "Golden State",
+            "s": -0.34,
+            "n": null
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": -0.27,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.29,
+            "n": 142
+          }
+        }
+      ],
+      "published": "2026-12-22T19:30:17Z"
+    },
     "preview-phi-cha-20261221": {
       "tone": [
         {
