@@ -1,8 +1,59 @@
 {
-  "updated": "2026-12-22T17:50:00Z",
+  "updated": "2026-12-22T21:54:50Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-mia-gb-w15",
+      "type": "recap",
+      "date": "Dec. 20",
+      "teams": [
+        "MIA",
+        "GB"
+      ],
+      "teams_full": [
+        "Miami Dolphins",
+        "Green Bay Packers"
+      ],
+      "title": "Packers 28, Dolphins 7: Packers Run Past Hafley's Dolphins to Stay in the Playoff Race",
+      "desc": "Green Bay rushed for a season-high 163 yards and pitched a second-half shutout to move to 8-6.",
+      "url": "/nfl/pages/dolphins-at-packers-recap-w15.html",
+      "because": null
+    },
+    {
+      "id": "recap-ne-kc-w15",
+      "type": "recap",
+      "date": "Dec. 21",
+      "teams": [
+        "NE",
+        "KC"
+      ],
+      "teams_full": [
+        "New England Patriots",
+        "Kansas City Chiefs"
+      ],
+      "title": "Patriots 23, Chiefs 20: DeVito Hits Henry With 8 Seconds Left to Stun the Chiefs",
+      "desc": "A backup quarterback playing through a rib injury led a 59-yard drive after the Patriots defense stopped Kansas City on fourth down.",
+      "url": "/nfl/pages/patriots-at-chiefs-recap-w15.html",
+      "because": null
+    },
+    {
+      "id": "recap-cin-car-w15",
+      "type": "recap",
+      "date": "Dec. 20",
+      "teams": [
+        "CIN",
+        "CAR"
+      ],
+      "teams_full": [
+        "Cincinnati Bengals",
+        "Carolina Panthers"
+      ],
+      "title": "Panthers 45, Bengals 20: Panthers Clinch a Second Straight NFC South Title in a Rout",
+      "desc": "Bryce Young threw for 340 yards and four touchdowns, and Carolina led 31-13 at the half before clinching the division when Tampa Bay lost.",
+      "url": "/nfl/pages/bengals-at-panthers-recap-w15.html",
+      "because": null
+    },
     {
       "id": "rankings-w16",
       "type": "rankings",
