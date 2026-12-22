@@ -1,6 +1,193 @@
 {
-  "updated": "2026-12-21T19:28:02Z",
+  "updated": "2026-12-22T19:30:11Z",
   "items": [
+    {
+      "id": "preview-stl-tb-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "STL",
+        "TB"
+      ],
+      "teams_full": [
+        "St. Louis Blues",
+        "Tampa Bay Lightning"
+      ],
+      "title": "Blues at Lightning",
+      "desc": "St. Louis finishes a four-game road trip in Tampa Bay, where the Lightning have leaned on captain Victor Hedman at forward while injuries thin their lineup.",
+      "url": "/nhl/pages/blues-at-lightning-20261222.html",
+      "because": null
+    },
+    {
+      "id": "preview-bos-nyi-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "BOS",
+        "NYI"
+      ],
+      "teams_full": [
+        "Boston Bruins",
+        "New York Islanders"
+      ],
+      "title": "Bruins at Islanders",
+      "desc": "Boston is trying to stop a slide that has it barely staying afloat in the wild-card race, while New York works to keep its Metro position without captain Bo Horvat and with the status of goalie Ilya Sorokin in doubt.",
+      "url": "/nhl/pages/bruins-at-islanders-20261222.html",
+      "because": null
+    },
+    {
+      "id": "preview-mtl-cbj-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "MTL",
+        "CBJ"
+      ],
+      "teams_full": [
+        "Montreal Canadiens",
+        "Columbus Blue Jackets"
+      ],
+      "title": "Canadiens at Blue Jackets",
+      "desc": "Montreal, which has won three of its last five, visits Columbus, where the Blue Jackets are 7-3 over their last 10 without head coach Rick Bowness on the bench.",
+      "url": "/nhl/pages/canadiens-at-blue-jackets-20261222.html",
+      "because": null
+    },
+    {
+      "id": "preview-nj-nyr-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "NJ",
+        "NYR"
+      ],
+      "teams_full": [
+        "New Jersey Devils",
+        "New York Rangers"
+      ],
+      "title": "Devils at Rangers",
+      "desc": "The Devils, a 27-10-0 team with the second-best record in the Eastern Conference, visit a Rangers team that needs a bounce-back after a 1-2-1 week.",
+      "url": "/nhl/pages/devils-at-rangers-20261222.html",
+      "because": null
+    },
+    {
+      "id": "preview-buf-pit-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "BUF",
+        "PIT"
+      ],
+      "teams_full": [
+        "Buffalo Sabres",
+        "Pittsburgh Penguins"
+      ],
+      "title": "Sabres at Penguins",
+      "desc": "Buffalo brings a five-game winning streak into Pittsburgh, where a young Penguins group has gone 8-3-1 over its last 12 games and is working back into the Metro race.",
+      "url": "/nhl/pages/sabres-at-penguins-20261222.html",
+      "because": null
+    },
+    {
+      "id": "preview-tor-det-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "TOR",
+        "DET"
+      ],
+      "teams_full": [
+        "Toronto Maple Leafs",
+        "Detroit Red Wings"
+      ],
+      "title": "Maple Leafs at Red Wings",
+      "desc": "Toronto, 2-8 over its last 10 and facing fan frustration with coach Jim Hiller, visits a Detroit team that has leaned on rookie defensemen and Michal Postava to stay in games.",
+      "url": "/nhl/pages/maple-leafs-at-red-wings-20261222.html",
+      "because": null
+    },
+    {
+      "id": "preview-wpg-nsh-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "WPG",
+        "NSH"
+      ],
+      "teams_full": [
+        "Winnipeg Jets",
+        "Nashville Predators"
+      ],
+      "title": "Jets at Predators",
+      "desc": "Winnipeg visits Nashville in a Central Division game with wild-card stakes for both teams, as the Jets look for steadier scoring and the Predators look for a tighter defensive effort.",
+      "url": "/nhl/pages/jets-at-predators-20261222.html",
+      "because": null
+    },
+    {
+      "id": "preview-cgy-dal-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "CGY",
+        "DAL"
+      ],
+      "teams_full": [
+        "Calgary Flames",
+        "Dallas Stars"
+      ],
+      "title": "Flames at Stars",
+      "desc": "Calgary visits Dallas with its defense and offense both in question, while the Stars try to find consistent scoring without injured forwards Mikko Rantanen and Tyler Seguin.",
+      "url": "/nhl/pages/flames-at-stars-20261222.html",
+      "because": null
+    },
+    {
+      "id": "preview-la-min-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "LA",
+        "MIN"
+      ],
+      "teams_full": [
+        "Los Angeles Kings",
+        "Minnesota Wild"
+      ],
+      "title": "Kings at Wild",
+      "desc": "The Los Angeles Kings try to steady a roller-coaster season with Anton Forsberg likely to carry the net, while the Minnesota Wild look to hold their Central Division lead with Kirill Kaprizov back from injury.",
+      "url": "/nhl/pages/kings-at-wild-20261222.html",
+      "because": null
+    },
+    {
+      "id": "preview-vgk-ana-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "VGK",
+        "ANA"
+      ],
+      "teams_full": [
+        "Vegas Golden Knights",
+        "Anaheim Ducks"
+      ],
+      "title": "Golden Knights at Ducks",
+      "desc": "The Golden Knights try to end three straight extra-time losses against an Anaheim team with the NHL's best power play and a goaltending rotation between Ville Husso and Lukas Dostal.",
+      "url": "/nhl/pages/golden-knights-at-ducks-20261222.html",
+      "because": null
+    },
+    {
+      "id": "preview-sj-sea-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "SJ",
+        "SEA"
+      ],
+      "teams_full": [
+        "San Jose Sharks",
+        "Seattle Kraken"
+      ],
+      "title": "Sharks at Kraken",
+      "desc": "The Sharks arrive on a four-game winning streak powered by Macklin Celebrini, Will Smith, and Ivar Stenberg, while the Kraken look to close out games after overtime losses to Columbus and Pittsburgh.",
+      "url": "/nhl/pages/sharks-at-kraken-20261222.html",
+      "because": null
+    },
     {
       "id": "preview-cbj-phi-20261221",
       "type": "preview",

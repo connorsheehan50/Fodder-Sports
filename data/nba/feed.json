@@ -1,6 +1,57 @@
 {
-  "updated": "2026-12-21T19:28:02Z",
+  "updated": "2026-12-22T19:30:11Z",
   "items": [
+    {
+      "id": "preview-tor-wsh-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "TOR",
+        "WSH"
+      ],
+      "teams_full": [
+        "Toronto Raptors",
+        "Washington Wizards"
+      ],
+      "title": "Raptors at Wizards",
+      "desc": "Toronto visits Washington on a two-game win streak without Kawhi Leonard or Scottie Barnes, while the Wizards hope their young bench can steady a 10-19 season.",
+      "url": "/nba/pages/raptors-at-wizards-20261222.html",
+      "because": null
+    },
+    {
+      "id": "preview-det-okc-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "DET",
+        "OKC"
+      ],
+      "teams_full": [
+        "Detroit Pistons",
+        "Oklahoma City Thunder"
+      ],
+      "title": "Pistons at Thunder",
+      "desc": "Detroit, without Cade Cunningham and Jalen Duren, visits an Oklahoma City team missing Ajay Mitchell, Alex Caruso, and Chet Holmgren, with Shai Gilgeous-Alexander carrying the load.",
+      "url": "/nba/pages/pistons-at-thunder-20261222.html",
+      "because": null
+    },
+    {
+      "id": "preview-dal-gs-20261222",
+      "type": "preview",
+      "date": "Dec. 22",
+      "teams": [
+        "DAL",
+        "GS"
+      ],
+      "teams_full": [
+        "Dallas Mavericks",
+        "Golden State Warriors"
+      ],
+      "title": "Mavericks at Warriors",
+      "desc": "Dallas comes in after Cooper Flagg's 48-point game against Chicago, while Golden State needs steadier defense whether or not Stephen Curry plays.",
+      "url": "/nba/pages/mavericks-at-warriors-20261222.html",
+      "because": null
+    },
     {
       "id": "preview-phi-cha-20261221",
       "type": "preview",
