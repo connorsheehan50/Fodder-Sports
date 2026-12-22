@@ -1,6 +1,141 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-mia-gb-w15": {
+      "tone": [
+        {
+          "team": "GB",
+          "short": "Packers",
+          "color": "#203731",
+          "home": {
+            "city": "Green Bay",
+            "s": 0.39,
+            "n": 36
+          },
+          "opp": {
+            "city": "Miami",
+            "s": 0.15,
+            "n": 23
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.14,
+            "n": 64
+          }
+        },
+        {
+          "team": "MIA",
+          "short": "Dolphins",
+          "color": "#008088",
+          "home": {
+            "city": "Miami",
+            "s": -0.28,
+            "n": 23
+          },
+          "opp": {
+            "city": "Green Bay",
+            "s": 0.23,
+            "n": 36
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.25,
+            "n": 64
+          }
+        }
+      ],
+      "published": "2026-12-22T21:54:51Z"
+    },
+    "recap-ne-kc-w15": {
+      "tone": [
+        {
+          "team": "NE",
+          "short": "Patriots",
+          "color": "#002244",
+          "home": {
+            "city": "New England",
+            "s": 0.3,
+            "n": 6
+          },
+          "opp": {
+            "city": "Kansas City",
+            "s": 0.0,
+            "n": 4
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.25,
+            "n": 76
+          }
+        },
+        {
+          "team": "KC",
+          "short": "Chiefs",
+          "color": "#E31837",
+          "home": {
+            "city": "Kansas City",
+            "s": -0.3,
+            "n": 4
+          },
+          "opp": {
+            "city": "New England",
+            "s": 0.0,
+            "n": 6
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.25,
+            "n": 76
+          }
+        }
+      ],
+      "published": "2026-12-22T21:54:51Z"
+    },
+    "recap-cin-car-w15": {
+      "tone": [
+        {
+          "team": "CAR",
+          "short": "Panthers",
+          "color": "#007bbb",
+          "home": {
+            "city": "Carolina",
+            "s": 0.5,
+            "n": 24
+          },
+          "opp": {
+            "city": "Cincinnati",
+            "s": 0.22,
+            "n": 19
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.27,
+            "n": 96
+          }
+        },
+        {
+          "team": "CIN",
+          "short": "Bengals",
+          "color": "#cf3704",
+          "home": {
+            "city": "Cincinnati",
+            "s": -0.3,
+            "n": 19
+          },
+          "opp": {
+            "city": "Carolina",
+            "s": 0.2,
+            "n": 24
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.25,
+            "n": 96
+          }
+        }
+      ],
+      "published": "2026-12-22T21:54:51Z"
+    },
     "rankings-w16": {
       "published": "2026-12-22T17:43:22Z"
     },
