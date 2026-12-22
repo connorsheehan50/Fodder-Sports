@@ -4,6 +4,91 @@
   "season": 2026,
   "items": [
     {
+      "id": "recap-det-min-w15",
+      "type": "recap",
+      "date": "Dec. 20",
+      "teams": [
+        "DET",
+        "MIN"
+      ],
+      "teams_full": [
+        "Detroit Lions",
+        "Minnesota Vikings"
+      ],
+      "title": "Lions 27, Vikings 24: Lions Sack Cousins Seven Times, Pick Him Twice to Sweep Vikings",
+      "desc": "Detroit played without its two starting tackles and Amon-Ra St. Brown for most of the night and still won on a seven-sack defensive effort and Jahmyr Gibbs' two touchdowns.",
+      "url": "/nfl/pages/lions-at-vikings-recap-w15.html",
+      "because": null
+    },
+    {
+      "id": "recap-nyj-ari-w15",
+      "type": "recap",
+      "date": "Dec. 20",
+      "teams": [
+        "NYJ",
+        "ARI"
+      ],
+      "teams_full": [
+        "New York Jets",
+        "Arizona Cardinals"
+      ],
+      "title": "Jets 35, Cardinals 14: Jets Dominate Cardinals Wire to Wire in Arizona",
+      "desc": "New York built a 17-0 halftime lead on early tight end touchdowns and a defense that took the ball away three times against a Cardinals team coming off a bye.",
+      "url": "/nfl/pages/jets-at-cardinals-recap-w15.html",
+      "because": null
+    },
+    {
+      "id": "recap-den-lv-w15",
+      "type": "recap",
+      "date": "Dec. 20",
+      "teams": [
+        "DEN",
+        "LV"
+      ],
+      "teams_full": [
+        "Denver Broncos",
+        "Las Vegas Raiders"
+      ],
+      "title": "Broncos 31, Raiders 30: Broncos Rally Again as Nix Leads Late Drive Past Raiders",
+      "desc": "Bo Nix led an 86-yard touchdown drive in the final minutes and Riley Moss intercepted Fernando Mendoza to seal it, after the Raiders ran out of offense and chose to punt.",
+      "url": "/nfl/pages/broncos-at-raiders-recap-w15.html",
+      "because": null
+    },
+    {
+      "id": "recap-dal-lar-w15",
+      "type": "recap",
+      "date": "Dec. 20",
+      "teams": [
+        "DAL",
+        "LAR"
+      ],
+      "teams_full": [
+        "Dallas Cowboys",
+        "Los Angeles Rams"
+      ],
+      "title": "Rams 30, Cowboys 23: Rams Run Past Cowboys, Who Are Eliminated After a Third-Quarter Collapse",
+      "desc": "Two Myles Garrett strip-sacks and a 191-yard rushing day carried Los Angeles to a 30-23 win that ended Dallas' playoff hopes.",
+      "url": "/nfl/pages/cowboys-at-rams-recap-w15.html",
+      "because": null
+    },
+    {
+      "id": "recap-ind-ten-w15",
+      "type": "recap",
+      "date": "Dec. 20",
+      "teams": [
+        "IND",
+        "TEN"
+      ],
+      "teams_full": [
+        "Indianapolis Colts",
+        "Tennessee Titans"
+      ],
+      "title": "Titans 20, Colts 14: Titans Build a 20-0 Lead and Hold Off Colts to Sweep the Series",
+      "desc": "Tennessee's fast start and a Colts offense that could not run or throw deep decided a game Indianapolis nearly rescued.",
+      "url": "/nfl/pages/colts-at-titans-recap-w15.html",
+      "because": null
+    },
+    {
       "id": "recap-no-tb-w15",
       "type": "recap",
       "date": "Dec. 20",
