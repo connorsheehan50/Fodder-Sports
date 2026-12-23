@@ -1,6 +1,57 @@
 {
-  "updated": "2026-12-22T19:30:11Z",
+  "updated": "2026-12-23T17:28:59Z",
   "items": [
+    {
+      "id": "recap-dal-gs-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "DAL",
+        "GS"
+      ],
+      "teams_full": [
+        "Dallas Mavericks",
+        "Golden State Warriors"
+      ],
+      "title": "Mavericks 128, Warriors 118: Dallas Beats the Box-and-One as Flagg and Christie Lead",
+      "desc": "Dallas beat a shorthanded Golden State team that put a box-and-one on Cooper Flagg, and Brandin Podziemski's 29 points were not enough for the Warriors.",
+      "url": "/nba/pages/mavericks-at-warriors-recap-20261222.html",
+      "because": null
+    },
+    {
+      "id": "recap-det-okc-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "DET",
+        "OKC"
+      ],
+      "teams_full": [
+        "Detroit Pistons",
+        "Oklahoma City Thunder"
+      ],
+      "title": "Pistons 127, Thunder 117: Depth and 20 Threes Carry Detroit Past a Shorthanded Oklahoma City",
+      "desc": "Detroit beat a shorthanded Oklahoma City team with 20 threes and Ausar Thompson's career-high 13 assists, and the Thunder, missing several rotation players, fell to 15-14.",
+      "url": "/nba/pages/pistons-at-thunder-recap-20261222.html",
+      "because": null
+    },
+    {
+      "id": "recap-tor-wsh-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "TOR",
+        "WSH"
+      ],
+      "teams_full": [
+        "Toronto Raptors",
+        "Washington Wizards"
+      ],
+      "title": "Wizards 109, Raptors 102: Young Wizards Rally Past Short-Handed Toronto",
+      "desc": "Immanuel Quickley matched a career-high 40 points, but a shorthanded Raptors team led entering the fourth quarter and then watched Washington's young wings close out a 109-102 win.",
+      "url": "/nba/pages/raptors-at-wizards-recap-20261222.html",
+      "because": null
+    },
     {
       "id": "preview-tor-wsh-20261222",
       "type": "preview",

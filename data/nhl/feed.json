@@ -1,6 +1,193 @@
 {
-  "updated": "2026-12-22T19:30:11Z",
+  "updated": "2026-12-23T17:28:59Z",
   "items": [
+    {
+      "id": "recap-stl-tb-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "STL",
+        "TB"
+      ],
+      "teams_full": [
+        "St. Louis Blues",
+        "Tampa Bay Lightning"
+      ],
+      "title": "Blues 2, Lightning 1 (SO): Hofer Outduels Vasilevskiy in a Shootout",
+      "desc": "Joel Hofer outdueled Andrei Vasilevskiy in a shootout as St. Louis beat a Tampa Bay team that is short up front and has moved Victor Hedman to forward.",
+      "url": "/nhl/pages/blues-at-lightning-recap-20261222.html",
+      "because": null
+    },
+    {
+      "id": "recap-bos-nyi-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "BOS",
+        "NYI"
+      ],
+      "teams_full": [
+        "Boston Bruins",
+        "New York Islanders"
+      ],
+      "title": "Islanders 5, Bruins 2: Schaefer Scores Twice in 2:32 as Boston Chases",
+      "desc": "The Islanders beat the Bruins 5-2 on Tuesday, with Matthew Schaefer's two goals in the first 2:32 setting the tone and Boston dropping its fourth straight before the holiday break.",
+      "url": "/nhl/pages/bruins-at-islanders-recap-20261222.html",
+      "because": null
+    },
+    {
+      "id": "recap-mtl-cbj-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "MTL",
+        "CBJ"
+      ],
+      "teams_full": [
+        "Montreal Canadiens",
+        "Columbus Blue Jackets"
+      ],
+      "title": "Blue Jackets 4, Canadiens 3: Coyle Wins It in Overtime",
+      "desc": "Charlie Coyle scored 2:11 into overtime to give the Blue Jackets a 4-3 win over the Canadiens, as Montreal again failed to hold a lead.",
+      "url": "/nhl/pages/canadiens-at-blue-jackets-recap-20261222.html",
+      "because": null
+    },
+    {
+      "id": "recap-nj-nyr-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "NJ",
+        "NYR"
+      ],
+      "teams_full": [
+        "New Jersey Devils",
+        "New York Rangers"
+      ],
+      "title": "Rangers 3, Devils 2: Three Second-Period Goals Hold Off New Jersey's Late Push",
+      "desc": "The Rangers scored three second-period goals to beat the Devils 3-2 at Madison Square Garden and end their own three-game slide, while New Jersey, which enters the holiday break on a two-game skid, went 0 for 4 on the power play.",
+      "url": "/nhl/pages/devils-at-rangers-recap-20261222.html",
+      "because": null
+    },
+    {
+      "id": "recap-cgy-dal-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "CGY",
+        "DAL"
+      ],
+      "teams_full": [
+        "Calgary Flames",
+        "Dallas Stars"
+      ],
+      "title": "Stars 5, Flames 2: Johnston and Harley Lead Dallas Past Calgary",
+      "desc": "Dallas beat Calgary 5-2 behind Wyatt Johnston and Thomas Harley, and Jason Robertson's early exit clouded the win for the Stars while the Flames managed only 25 shots.",
+      "url": "/nhl/pages/flames-at-stars-recap-20261222.html",
+      "because": null
+    },
+    {
+      "id": "recap-vgk-ana-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "VGK",
+        "ANA"
+      ],
+      "teams_full": [
+        "Vegas Golden Knights",
+        "Anaheim Ducks"
+      ],
+      "title": "Ducks 3, Golden Knights 1: Gauthier Scores Twice and Anaheim Holds On",
+      "desc": "Cutter Gauthier scored twice in the first period as the Ducks beat Vegas 3-1, extending the Golden Knights' slide to five losses in six games heading into the holiday break.",
+      "url": "/nhl/pages/golden-knights-at-ducks-recap-20261222.html",
+      "because": null
+    },
+    {
+      "id": "recap-wpg-nsh-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "WPG",
+        "NSH"
+      ],
+      "teams_full": [
+        "Winnipeg Jets",
+        "Nashville Predators"
+      ],
+      "title": "Jets 3, Predators 2: Scheifele's Shootout Winner Marks His 1,000th Game",
+      "desc": "Mark Scheifele's shootout goal in his 1,000th game gave the Jets a 3-2 win over the Predators, who had tied it on Nino Niederreiter's goal early in the third period.",
+      "url": "/nhl/pages/jets-at-predators-recap-20261222.html",
+      "because": null
+    },
+    {
+      "id": "recap-la-min-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "LA",
+        "MIN"
+      ],
+      "teams_full": [
+        "Los Angeles Kings",
+        "Minnesota Wild"
+      ],
+      "title": "Kings 9, Wild 3: Kempe Hat Trick Powers Los Angeles Rout",
+      "desc": "Los Angeles routed Minnesota 9-3 behind Adrian Kempe's hat trick and five points, and the Wild took what is reported as their worst home loss in franchise history.",
+      "url": "/nhl/pages/kings-at-wild-recap-20261222.html",
+      "because": null
+    },
+    {
+      "id": "recap-tor-det-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "TOR",
+        "DET"
+      ],
+      "teams_full": [
+        "Toronto Maple Leafs",
+        "Detroit Red Wings"
+      ],
+      "title": "Red Wings 6, Maple Leafs 3: Detroit Depth Scoring Sinks Toronto's Sixth Straight Loss",
+      "desc": "Detroit's depth scoring carried the Red Wings past the Maple Leafs 6-3, sending Toronto into the Christmas break on a six-game losing streak.",
+      "url": "/nhl/pages/maple-leafs-at-red-wings-recap-20261222.html",
+      "because": null
+    },
+    {
+      "id": "recap-buf-pit-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "BUF",
+        "PIT"
+      ],
+      "teams_full": [
+        "Buffalo Sabres",
+        "Pittsburgh Penguins"
+      ],
+      "title": "Sabres 4, Penguins 3: Zach Benson's Third-Period Goal Gives Buffalo Its Sixth Straight Win",
+      "desc": "Zach Benson scored the go-ahead goal in the third period to lift the Sabres past the Penguins 4-3 at PPG Paints Arena and extend Buffalo's winning streak to six, while Pittsburgh's young forwards carried the offense without Evgeni Malkin and Rickard Rakell.",
+      "url": "/nhl/pages/sabres-at-penguins-recap-20261222.html",
+      "because": null
+    },
+    {
+      "id": "recap-sj-sea-20261222",
+      "type": "recap",
+      "date": "Dec. 22",
+      "teams": [
+        "SJ",
+        "SEA"
+      ],
+      "teams_full": [
+        "San Jose Sharks",
+        "Seattle Kraken"
+      ],
+      "title": "Sharks 5, Kraken 2: Sherwood Scores Twice as San Jose Wins Fifth Straight",
+      "desc": "Kiefer Sherwood scored twice as San Jose beat Seattle 5-2 for its fifth straight win, while the Kraken dropped their fourth straight and fell four points behind the Sharks in the Pacific.",
+      "url": "/nhl/pages/sharks-at-kraken-recap-20261222.html",
+      "because": null
+    },
     {
       "id": "preview-stl-tb-20261222",
       "type": "preview",
