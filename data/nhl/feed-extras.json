@@ -1,6 +1,501 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-stl-tb-20261222": {
+      "tone": [
+        {
+          "team": "STL",
+          "short": "Blues",
+          "color": "#0070b9",
+          "home": {
+            "city": "St. Louis",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Tampa Bay",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.22,
+            "n": 5
+          }
+        },
+        {
+          "team": "TB",
+          "short": "Lightning",
+          "color": "#6f6f6f",
+          "home": {
+            "city": "Tampa Bay",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "St. Louis",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.09,
+            "n": 5
+          }
+        }
+      ],
+      "published": "2026-12-23T17:29:00Z"
+    },
+    "recap-bos-nyi-20261222": {
+      "tone": [
+        {
+          "team": "BOS",
+          "short": "Bruins",
+          "color": "#231f20",
+          "home": {
+            "city": "Boston",
+            "s": -0.41,
+            "n": null
+          },
+          "opp": {
+            "city": "New York",
+            "s": -0.16,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.41,
+            "n": 18
+          }
+        },
+        {
+          "team": "NYI",
+          "short": "Islanders",
+          "color": "#00529b",
+          "home": {
+            "city": "New York",
+            "s": 0.11,
+            "n": null
+          },
+          "opp": {
+            "city": "Boston",
+            "s": 0.02,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.16,
+            "n": 18
+          }
+        }
+      ],
+      "published": "2026-12-23T17:29:00Z"
+    },
+    "recap-mtl-cbj-20261222": {
+      "tone": [
+        {
+          "team": "MTL",
+          "short": "Canadiens",
+          "color": "#c41230",
+          "home": {
+            "city": "Montreal",
+            "s": 0.0,
+            "n": null
+          },
+          "opp": {
+            "city": "Columbus",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.01,
+            "n": 7
+          }
+        },
+        {
+          "team": "CBJ",
+          "short": "Blue Jackets",
+          "color": "#002d62",
+          "home": {
+            "city": "Columbus",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Montreal",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.25,
+            "n": 7
+          }
+        }
+      ],
+      "published": "2026-12-23T17:29:00Z"
+    },
+    "recap-nj-nyr-20261222": {
+      "tone": [
+        {
+          "team": "NJ",
+          "short": "Devils",
+          "color": "#e30b2b",
+          "home": {
+            "city": "New Jersey",
+            "s": -0.16,
+            "n": null
+          },
+          "opp": {
+            "city": "New York",
+            "s": -0.23,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.08,
+            "n": 10
+          }
+        },
+        {
+          "team": "NYR",
+          "short": "Rangers",
+          "color": "#0056ae",
+          "home": {
+            "city": "New York",
+            "s": 0.28,
+            "n": null
+          },
+          "opp": {
+            "city": "New Jersey",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.07,
+            "n": 10
+          }
+        }
+      ],
+      "published": "2026-12-23T17:29:00Z"
+    },
+    "recap-cgy-dal-20261222": {
+      "tone": [
+        {
+          "team": "CGY",
+          "short": "Flames",
+          "color": "#dd1a32",
+          "home": {
+            "city": "Calgary",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.28,
+            "n": 7
+          }
+        },
+        {
+          "team": "DAL",
+          "short": "Stars",
+          "color": "#20864c",
+          "home": {
+            "city": "Dallas",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Calgary",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.12,
+            "n": 7
+          }
+        }
+      ],
+      "published": "2026-12-23T17:29:00Z"
+    },
+    "recap-vgk-ana-20261222": {
+      "tone": [
+        {
+          "team": "VGK",
+          "short": "Golden Knights",
+          "color": "#344043",
+          "home": {
+            "city": "Vegas",
+            "s": -0.33,
+            "n": null
+          },
+          "opp": {
+            "city": "Anaheim",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.25,
+            "n": 8
+          }
+        },
+        {
+          "team": "ANA",
+          "short": "Ducks",
+          "color": "#cf3d02",
+          "home": {
+            "city": "Anaheim",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Vegas",
+            "s": -0.18,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.07,
+            "n": 8
+          }
+        }
+      ],
+      "published": "2026-12-23T17:29:00Z"
+    },
+    "recap-wpg-nsh-20261222": {
+      "tone": [
+        {
+          "team": "WPG",
+          "short": "Jets",
+          "color": "#002d62",
+          "home": {
+            "city": "Winnipeg",
+            "s": 0.51,
+            "n": null
+          },
+          "opp": {
+            "city": "Nashville",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.34,
+            "n": 7
+          }
+        },
+        {
+          "team": "NSH",
+          "short": "Predators",
+          "color": "#966502",
+          "home": {
+            "city": "Nashville",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Winnipeg",
+            "s": -0.02,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.0,
+            "n": 7
+          }
+        }
+      ],
+      "published": "2026-12-23T17:29:00Z"
+    },
+    "recap-la-min-20261222": {
+      "tone": [
+        {
+          "team": "LA",
+          "short": "Kings",
+          "color": "#121212",
+          "home": {
+            "city": "Los Angeles",
+            "s": 0.27,
+            "n": null
+          },
+          "opp": {
+            "city": "Minnesota",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.26,
+            "n": 4
+          }
+        },
+        {
+          "team": "MIN",
+          "short": "Wild",
+          "color": "#124734",
+          "home": {
+            "city": "Minnesota",
+            "s": null,
+            "n": null
+          },
+          "opp": {
+            "city": "Los Angeles",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.11,
+            "n": 4
+          }
+        }
+      ],
+      "published": "2026-12-23T17:29:00Z"
+    },
+    "recap-tor-det-20261222": {
+      "tone": [
+        {
+          "team": "TOR",
+          "short": "Maple Leafs",
+          "color": "#003e7e",
+          "home": {
+            "city": "Toronto",
+            "s": -0.79,
+            "n": null
+          },
+          "opp": {
+            "city": "Detroit",
+            "s": -0.37,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.58,
+            "n": 20
+          }
+        },
+        {
+          "team": "DET",
+          "short": "Red Wings",
+          "color": "#e30526",
+          "home": {
+            "city": "Detroit",
+            "s": 0.48,
+            "n": null
+          },
+          "opp": {
+            "city": "Toronto",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.04,
+            "n": 20
+          }
+        }
+      ],
+      "published": "2026-12-23T17:29:00Z"
+    },
+    "recap-buf-pit-20261222": {
+      "tone": [
+        {
+          "team": "BUF",
+          "short": "Sabres",
+          "color": "#00468b",
+          "home": {
+            "city": "Buffalo",
+            "s": 0.63,
+            "n": null
+          },
+          "opp": {
+            "city": "Pittsburgh",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.53,
+            "n": 14
+          }
+        },
+        {
+          "team": "PIT",
+          "short": "Penguins",
+          "color": "#000000",
+          "home": {
+            "city": "Pittsburgh",
+            "s": -0.17,
+            "n": null
+          },
+          "opp": {
+            "city": "Buffalo",
+            "s": -0.32,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.18,
+            "n": 14
+          }
+        }
+      ],
+      "published": "2026-12-23T17:29:00Z"
+    },
+    "recap-sj-sea-20261222": {
+      "tone": [
+        {
+          "team": "SJ",
+          "short": "Sharks",
+          "color": "#00788a",
+          "home": {
+            "city": "San Jose",
+            "s": 0.21,
+            "n": null
+          },
+          "opp": {
+            "city": "Seattle",
+            "s": -0.12,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.21,
+            "n": 6
+          }
+        },
+        {
+          "team": "SEA",
+          "short": "Kraken",
+          "color": "#000d33",
+          "home": {
+            "city": "Seattle",
+            "s": -0.45,
+            "n": null
+          },
+          "opp": {
+            "city": "San Jose",
+            "s": -0.27,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.51,
+            "n": 6
+          }
+        }
+      ],
+      "published": "2026-12-23T17:29:00Z"
+    },
     "preview-stl-tb-20261222": {
       "tone": [
         {
