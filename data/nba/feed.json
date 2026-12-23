@@ -1,6 +1,261 @@
 {
-  "updated": "2026-12-23T17:28:59Z",
+  "updated": "2026-12-23T19:35:31Z",
   "items": [
+    {
+      "id": "preview-gs-lac-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "GS",
+        "LAC"
+      ],
+      "teams_full": [
+        "Golden State Warriors",
+        "LA Clippers"
+      ],
+      "title": "Warriors at Clippers",
+      "desc": "Golden State visits a Clippers team that is 5-23 and in the middle of a fire sale, and Stephen Curry's availability is the main question for the Warriors.",
+      "url": "/nba/pages/warriors-at-clippers-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-por-bos-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "POR",
+        "BOS"
+      ],
+      "teams_full": [
+        "Portland Trail Blazers",
+        "Boston Celtics"
+      ],
+      "title": "Trail Blazers at Celtics: Boston Looks to Keep Rolling Against a Shorthanded Portland",
+      "desc": "The Celtics host Portland, which is missing Damian Lillard, Shaedon Sharpe and Vit Krejci while Ja Morant is in doubt, with Boston riding a long winning streak into the game.",
+      "url": "/nba/pages/trail-blazers-at-celtics-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-min-mil-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "MIN",
+        "MIL"
+      ],
+      "teams_full": [
+        "Minnesota Timberwolves",
+        "Milwaukee Bucks"
+      ],
+      "title": "Timberwolves at Bucks",
+      "desc": "Minnesota tries to snap a three-game losing streak without Anthony Edwards, while Milwaukee steadies itself after firing its general manager and losing two first-round picks.",
+      "url": "/nba/pages/timberwolves-at-bucks-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-okc-no-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "OKC",
+        "NO"
+      ],
+      "teams_full": [
+        "Oklahoma City Thunder",
+        "New Orleans Pelicans"
+      ],
+      "title": "Thunder at Pelicans",
+      "desc": "Oklahoma City, 15-14 and without several rotation players, visits a New Orleans team that is 8-23 and 2-8 over its last 10, with Shai Gilgeous-Alexander leading the Thunder's offense.",
+      "url": "/nba/pages/thunder-at-pelicans-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-sa-bkn-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "SA",
+        "BKN"
+      ],
+      "teams_full": [
+        "San Antonio Spurs",
+        "Brooklyn Nets"
+      ],
+      "title": "Spurs at Nets: Wembanyama Returns as San Antonio Plays Without Fox",
+      "desc": "The Spurs visit Brooklyn with Victor Wembanyama back from a rest night and De'Aaron Fox still out, while the Nets look for three straight home wins for the first time since February 2025.",
+      "url": "/nba/pages/spurs-at-nets-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-hou-phi-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "HOU",
+        "PHI"
+      ],
+      "teams_full": [
+        "Houston Rockets",
+        "Philadelphia 76ers"
+      ],
+      "title": "Rockets at 76ers",
+      "desc": "Houston visits a 76ers team that has lost five of six and is missing LeBron James and Joel Embiid, while the Rockets try to keep their 7-3 run going.",
+      "url": "/nba/pages/rockets-at-76ers-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-tor-mem-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "TOR",
+        "MEM"
+      ],
+      "teams_full": [
+        "Toronto Raptors",
+        "Memphis Grizzlies"
+      ],
+      "title": "Raptors at Grizzlies",
+      "desc": "Toronto, without Kawhi Leonard and Scottie Barnes, leans on Immanuel Quickley and Collin Murray-Boyles against a Memphis team that is 20-11 and getting Cameron Boozer back.",
+      "url": "/nba/pages/raptors-at-grizzlies-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-det-atl-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "DET",
+        "ATL"
+      ],
+      "teams_full": [
+        "Detroit Pistons",
+        "Atlanta Hawks"
+      ],
+      "title": "Pistons at Hawks",
+      "desc": "The shorthanded Pistons, missing Cade Cunningham and Jalen Duren, visit an Atlanta team that is also without Jalen Johnson as the Hawks try to hold the No. 4 seed in the East.",
+      "url": "/nba/pages/pistons-at-hawks-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-ind-phx-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "IND",
+        "PHX"
+      ],
+      "teams_full": [
+        "Indiana Pacers",
+        "Phoenix Suns"
+      ],
+      "title": "Pacers at Suns",
+      "desc": "Indiana visits a Phoenix team riding a five-game winning streak and a surge from Devin Booker, while Tyrese Haliburton remains out for the Pacers.",
+      "url": "/nba/pages/pacers-at-suns-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-den-lal-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "DEN",
+        "LAL"
+      ],
+      "teams_full": [
+        "Denver Nuggets",
+        "Los Angeles Lakers"
+      ],
+      "title": "Nuggets at Lakers",
+      "desc": "The Nuggets (15-12) visit the Lakers (23-6), who have won five straight behind Luka Doncic, while Denver works to fit its new bench players around Nikola Jokic and Jamal Murray.",
+      "url": "/nba/pages/nuggets-at-lakers-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-dal-sac-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "DAL",
+        "SAC"
+      ],
+      "teams_full": [
+        "Dallas Mavericks",
+        "Sacramento Kings"
+      ],
+      "title": "Mavericks at Kings",
+      "desc": "The Mavericks (17-11), in sole possession of sixth place in the West, try to finish a California trip at Sacramento (4-24), where the Kings are reportedly open to trading their veterans.",
+      "url": "/nba/pages/mavericks-at-kings-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-utah-ny-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "UTAH",
+        "NY"
+      ],
+      "teams_full": [
+        "Utah Jazz",
+        "New York Knicks"
+      ],
+      "title": "Jazz at Knicks",
+      "desc": "The 7-23 Jazz visit the 15-14 Knicks at Madison Square Garden, with Utah searching for answers and New York trying to stop a slide that has seen it lose eight of its last 11 games.",
+      "url": "/nba/pages/jazz-at-knicks-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-cha-orl-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "CHA",
+        "ORL"
+      ],
+      "teams_full": [
+        "Charlotte Hornets",
+        "Orlando Magic"
+      ],
+      "title": "Hornets at Magic",
+      "desc": "Charlotte, 10-18 and winning six of its last 10, visits an Orlando team that is without Paolo Banchero and Franz Wagner and still needs a third scoring option.",
+      "url": "/nba/pages/hornets-at-magic-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-cle-wsh-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "CLE",
+        "WSH"
+      ],
+      "teams_full": [
+        "Cleveland Cavaliers",
+        "Washington Wizards"
+      ],
+      "title": "Cavaliers at Wizards",
+      "desc": "Cleveland, 13-17 and winning three of its last four, visits a Washington team that leans on Trae Young late in games while it waits to see whether Anthony Davis is available.",
+      "url": "/nba/pages/cavaliers-at-wizards-20261223.html",
+      "because": null
+    },
+    {
+      "id": "preview-chi-mia-20261223",
+      "type": "preview",
+      "date": "Dec. 23",
+      "teams": [
+        "CHI",
+        "MIA"
+      ],
+      "teams_full": [
+        "Chicago Bulls",
+        "Miami Heat"
+      ],
+      "title": "Bulls at Heat",
+      "desc": "Chicago visits Miami for the third meeting in a 10-day span, with the Bulls trying to keep their turnaround going without Caleb Wilson and the Heat trying to extend a 13-game home winning streak.",
+      "url": "/nba/pages/bulls-at-heat-20261223.html",
+      "because": null
+    },
     {
       "id": "recap-dal-gs-20261222",
       "type": "recap",
