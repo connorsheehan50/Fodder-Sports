@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "texans-at-eagles-w16",
+      "type": "preview",
+      "date": "Thu, Dec. 24 · 8:15 PM ET",
+      "teams": [
+        "HOU",
+        "PHI"
+      ],
+      "teams_full": [
+        "Houston Texans",
+        "Philadelphia Eagles"
+      ],
+      "title": "#19 Houston at #27 Philadelphia",
+      "desc": "Seven-point favorite Texans visit an Eagles team starting Tanner McKee on Christmas Eve",
+      "url": "/nfl/pages/texans-at-eagles-w16.html",
+      "because": null
+    },
+    {
       "id": "recap-det-min-w15",
       "type": "recap",
       "date": "Dec. 20",
