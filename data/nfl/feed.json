@@ -4,6 +4,57 @@
   "season": 2026,
   "items": [
     {
+      "id": "packers-at-bears-w16",
+      "type": "preview",
+      "date": "Fri, Dec. 25 · 1:00 PM ET",
+      "teams": [
+        "GB",
+        "CHI"
+      ],
+      "teams_full": [
+        "Green Bay Packers",
+        "Chicago Bears"
+      ],
+      "title": "#12 Green Bay at #3 Chicago",
+      "desc": "Packers need a Christmas win at Soldier Field to stay alive while the Bears can clinch a playoff spot",
+      "url": "/nfl/pages/packers-at-bears-w16.html",
+      "because": null
+    },
+    {
+      "id": "bills-at-broncos-w16",
+      "type": "preview",
+      "date": "Fri, Dec. 25 · 4:30 PM ET",
+      "teams": [
+        "BUF",
+        "DEN"
+      ],
+      "teams_full": [
+        "Buffalo Bills",
+        "Denver Broncos"
+      ],
+      "title": "#2 Buffalo at #5 Denver",
+      "desc": "Bills and Broncos meet on Christmas with the AFC's No. 1 seed in play and a playoff rematch on the line",
+      "url": "/nfl/pages/bills-at-broncos-w16.html",
+      "because": null
+    },
+    {
+      "id": "rams-at-seahawks-w16",
+      "type": "preview",
+      "date": "Fri, Dec. 25 · 8:15 PM ET",
+      "teams": [
+        "LAR",
+        "SEA"
+      ],
+      "teams_full": [
+        "Los Angeles Rams",
+        "Seattle Seahawks"
+      ],
+      "title": "#13 Rams at #8 Seattle",
+      "desc": "Rams must beat the Seahawks on Christmas night to keep their season alive, and Seattle can all but end it",
+      "url": "/nfl/pages/rams-at-seahawks-w16.html",
+      "because": null
+    },
+    {
       "id": "texans-at-eagles-w16",
       "type": "preview",
       "date": "Thu, Dec. 24 · 8:15 PM ET",
