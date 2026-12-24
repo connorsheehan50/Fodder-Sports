@@ -1,6 +1,261 @@
 {
-  "updated": "2026-12-23T19:35:31Z",
+  "updated": "2026-12-24T17:28:56Z",
   "items": [
+    {
+      "id": "recap-chi-mia-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "CHI",
+        "MIA"
+      ],
+      "teams_full": [
+        "Chicago Bulls",
+        "Miami Heat"
+      ],
+      "title": "Bulls 143, Heat 110: Bench Ends Miami's 13-Game Home Streak",
+      "desc": "Chicago's bench outscored Miami 93-41 to end the Heat's 13-game home winning streak, and Miami now turns its attention to a Christmas Day game at Boston.",
+      "url": "/nba/pages/bulls-at-heat-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-cle-wsh-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "CLE",
+        "WSH"
+      ],
+      "teams_full": [
+        "Cleveland Cavaliers",
+        "Washington Wizards"
+      ],
+      "title": "Cavaliers 125, Wizards 112: Harden's Late Run Seals a Third Straight Win",
+      "desc": "Harden and Donovan Mitchell combined for 47 points to carry Cleveland past Washington, and the Wizards, without Anthony Davis, face the Cavaliers again on Sunday.",
+      "url": "/nba/pages/cavaliers-at-wizards-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-cha-orl-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "CHA",
+        "ORL"
+      ],
+      "teams_full": [
+        "Charlotte Hornets",
+        "Orlando Magic"
+      ],
+      "title": "Hornets 129, Magic 114: Brandon Miller Scores 35 as Charlotte Pulls Away",
+      "desc": "Brandon Miller's 35 points and a bench that outscored Orlando 57-35 carried Charlotte past the Magic, while Orlando played without Franz Wagner and Paolo Banchero.",
+      "url": "/nba/pages/hornets-at-magic-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-utah-ny-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "UTAH",
+        "NY"
+      ],
+      "teams_full": [
+        "Utah Jazz",
+        "New York Knicks"
+      ],
+      "title": "Jazz 127, Knicks 114: Ace Bailey's Late Run Ends Utah's Losing Streak",
+      "desc": "Ace Bailey's late run and Lauri Markkanen's 30 points carried Utah past New York, snapping the Jazz's five-game losing streak and leaving the Knicks at .500 before a Christmas Day Finals rematch with San Antonio.",
+      "url": "/nba/pages/jazz-at-knicks-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-dal-sac-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "DAL",
+        "SAC"
+      ],
+      "teams_full": [
+        "Dallas Mavericks",
+        "Sacramento Kings"
+      ],
+      "title": "Mavericks 117, Kings 111: Cooper Flagg's 39 Points and 15 Assists Power Dallas Past Sacramento",
+      "desc": "Dallas won its third straight game behind Cooper Flagg's career-high 15 assists and Caleb Martin's fourth-quarter scoring, while Sacramento, now 4-25, lost despite 28 points from rookie Darius Acuff Jr.",
+      "url": "/nba/pages/mavericks-at-kings-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-den-lal-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "DEN",
+        "LAL"
+      ],
+      "teams_full": [
+        "Denver Nuggets",
+        "Los Angeles Lakers"
+      ],
+      "title": "Nuggets 132, Lakers 110: Jamal Murray's 39 Points and 22 Threes Rout Los Angeles",
+      "desc": "Denver used a 41-point first quarter and 22 three-pointers to rout the Lakers, while Los Angeles lost Luka Doncic to a right quad contusion in the third quarter.",
+      "url": "/nba/pages/nuggets-at-lakers-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-ind-phx-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "IND",
+        "PHX"
+      ],
+      "teams_full": [
+        "Indiana Pacers",
+        "Phoenix Suns"
+      ],
+      "title": "Pacers 111, Suns 82: Indiana Ends Phoenix's Five-Game Streak With a Second-Quarter Run",
+      "desc": "Indiana beat Phoenix 111-82 to end the Suns' five-game winning streak, while Phoenix's offense stalled without Dillon Brooks and Collin Gillespie.",
+      "url": "/nba/pages/pacers-at-suns-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-det-atl-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "DET",
+        "ATL"
+      ],
+      "teams_full": [
+        "Detroit Pistons",
+        "Atlanta Hawks"
+      ],
+      "title": "Hawks 129, Pistons 102: Dort Scores 27 as Atlanta Leads Wire to Wire",
+      "desc": "Atlanta beat Detroit 129-102 behind Lu Dort's 27 points and an 80-point first half, while the Pistons played without Cade Cunningham and Jalen Duren.",
+      "url": "/nba/pages/pistons-at-hawks-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-tor-mem-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "TOR",
+        "MEM"
+      ],
+      "teams_full": [
+        "Toronto Raptors",
+        "Memphis Grizzlies"
+      ],
+      "title": "Grizzlies 141, Raptors 104: Memphis Routs a Shorthanded Toronto",
+      "desc": "Memphis made 22 threes and won by 37, its largest margin of the season, while Toronto, missing Scottie Barnes and Kawhi Leonard, fell to 12-18.",
+      "url": "/nba/pages/raptors-at-grizzlies-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-hou-phi-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "HOU",
+        "PHI"
+      ],
+      "teams_full": [
+        "Houston Rockets",
+        "Philadelphia 76ers"
+      ],
+      "title": "Rockets 124, 76ers 97: Houston Routs a Short-Handed Philadelphia",
+      "desc": "Houston beat a Philadelphia team missing LeBron James and Joel Embiid by 27 points, and the 76ers have now lost six of their last seven games.",
+      "url": "/nba/pages/rockets-at-76ers-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-sa-bkn-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "SA",
+        "BKN"
+      ],
+      "teams_full": [
+        "San Antonio Spurs",
+        "Brooklyn Nets"
+      ],
+      "title": "Spurs 94, Nets 90: Wembanyama and Harper Rally From a Nine-Point First Quarter",
+      "desc": "The Spurs rallied from a 21-9 deficit to beat the Nets in Brooklyn, while the Nets saw a second-quarter collapse and 12 first-half turnovers cost them a game they had controlled early.",
+      "url": "/nba/pages/spurs-at-nets-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-okc-no-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "OKC",
+        "NO"
+      ],
+      "teams_full": [
+        "Oklahoma City Thunder",
+        "New Orleans Pelicans"
+      ],
+      "title": "Thunder 108, Pelicans 98: Aday Mara Scores a Career-High 25 Off the Bench",
+      "desc": "Oklahoma City beat New Orleans 108-98 with much of its roster sidelined, while the Pelicans, who have lost six straight, fell short without Zion Williamson, who is 0-4 without him this season.",
+      "url": "/nba/pages/thunder-at-pelicans-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-min-mil-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "MIN",
+        "MIL"
+      ],
+      "teams_full": [
+        "Minnesota Timberwolves",
+        "Milwaukee Bucks"
+      ],
+      "title": "Timberwolves 104, Bucks 96: Gobert Dominates, Then Hack-a-Rudy Nearly Works",
+      "desc": "Minnesota snapped a three-game losing streak with a 104-96 win over a Milwaukee team that has the worst record in the East and is missing several rotation players.",
+      "url": "/nba/pages/timberwolves-at-bucks-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-por-bos-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "POR",
+        "BOS"
+      ],
+      "teams_full": [
+        "Portland Trail Blazers",
+        "Boston Celtics"
+      ],
+      "title": "Celtics 107, Trail Blazers 104: Tatum Carries Boston in Overtime for 10th Straight Win",
+      "desc": "Boston extended its win streak to 10 games with a 107-104 overtime win over Portland, which played without Damian Lillard and Ja Morant and fell to 17-13.",
+      "url": "/nba/pages/trail-blazers-at-celtics-recap-20261223.html",
+      "because": null
+    },
+    {
+      "id": "recap-gs-lac-20261223",
+      "type": "recap",
+      "date": "Dec. 23",
+      "teams": [
+        "GS",
+        "LAC"
+      ],
+      "teams_full": [
+        "Golden State Warriors",
+        "LA Clippers"
+      ],
+      "title": "Clippers 114, Warriors 109: Curry's late surge falls short",
+      "desc": "The Clippers ended an eight-game losing streak with a 114-109 win over the Warriors, whose late run fell short even with Stephen Curry's 32 points.",
+      "url": "/nba/pages/warriors-at-clippers-recap-20261223.html",
+      "because": null
+    },
     {
       "id": "preview-gs-lac-20261223",
       "type": "preview",
