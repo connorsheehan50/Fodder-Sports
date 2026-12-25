@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "buccaneers-at-falcons-w16": {
+      "tone": [
+        {
+          "team": "TB",
+          "short": "Buccaneers",
+          "color": "#D50A0A",
+          "home": {
+            "city": "Tampa Bay",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Atlanta",
+            "s": -0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": null
+          }
+        },
+        {
+          "team": "ATL",
+          "short": "Falcons",
+          "color": "#000000",
+          "home": {
+            "city": "Atlanta",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Tampa Bay",
+            "s": -0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-25T21:53:13Z"
+    },
     "bengals-at-colts-w16": {
       "tone": [
         {
