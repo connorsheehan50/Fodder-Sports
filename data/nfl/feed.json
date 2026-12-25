@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "chargers-at-dolphins-w16",
+      "type": "preview",
+      "date": "Sun, Dec. 27 · 1 p.m. ET",
+      "teams": [
+        "LAC",
+        "MIA"
+      ],
+      "teams_full": [
+        "Los Angeles Chargers",
+        "Miami Dolphins"
+      ],
+      "title": "#31 Chargers at #32 Miami",
+      "desc": "The NFL's two worst teams meet in the \"Tank Bowl,\" with the No. 1 pick in the 2027 draft in play and the Chargers' interim offensive coordinator pushing ball security",
+      "url": "/nfl/pages/chargers-at-dolphins-w16.html",
+      "because": null
+    },
+    {
       "id": "cardinals-at-saints-w16",
       "type": "preview",
       "date": "Sun, Dec. 27 · 1 p.m. ET",
