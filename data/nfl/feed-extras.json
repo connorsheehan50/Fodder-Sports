@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "49ers-at-chiefs-w16": {
+      "tone": [
+        {
+          "team": "SF",
+          "short": "49ers",
+          "color": "#AA0000",
+          "home": {
+            "city": "San Francisco",
+            "s": 0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "Kansas City",
+            "s": 0.5,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.4,
+            "n": null
+          }
+        },
+        {
+          "team": "KC",
+          "short": "Chiefs",
+          "color": "#E31837",
+          "home": {
+            "city": "Kansas City",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "San Francisco",
+            "s": -0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-25T21:58:02Z"
+    },
     "titans-at-raiders-w16": {
       "tone": [
         {
