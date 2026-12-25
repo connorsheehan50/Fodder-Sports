@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "bengals-at-colts-w16",
+      "type": "preview",
+      "date": "Sat, Dec. 26 · 4:30 p.m. ET",
+      "teams": [
+        "CIN",
+        "IND"
+      ],
+      "teams_full": [
+        "Cincinnati Bengals",
+        "Indianapolis Colts"
+      ],
+      "title": "#10 Cincinnati at #28 Indianapolis",
+      "desc": "Bengals need to bounce back from a 45-20 loss to hold the AFC North lead against an eliminated Colts team with a thin defense",
+      "url": "/nfl/pages/bengals-at-colts-w16.html",
+      "because": null
+    },
+    {
       "id": "commanders-at-vikings-w16",
       "type": "preview",
       "date": "Sat, Dec. 26 · 8 p.m. ET",
