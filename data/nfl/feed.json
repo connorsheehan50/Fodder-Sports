@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "49ers-at-chiefs-w16",
+      "type": "preview",
+      "date": "Sun, Dec. 27 · 4:25 p.m. ET",
+      "teams": [
+        "SF",
+        "KC"
+      ],
+      "teams_full": [
+        "San Francisco 49ers",
+        "Kansas City Chiefs"
+      ],
+      "title": "#1 San Francisco at #9 Kansas City",
+      "desc": "The NFC's top seed, led by MVP favorite Brock Purdy, visits a Chiefs team coming off its first home loss with a patchwork offensive line and Mike Evans' Achilles in question",
+      "url": "/nfl/pages/49ers-at-chiefs-w16.html",
+      "because": null
+    },
+    {
       "id": "titans-at-raiders-w16",
       "type": "preview",
       "date": "Sun, Dec. 27 · 4:05 p.m. ET",
