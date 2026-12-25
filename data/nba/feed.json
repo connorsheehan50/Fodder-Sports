@@ -1,6 +1,57 @@
 {
-  "updated": "2026-12-24T17:28:56Z",
+  "updated": "2026-12-25T19:28:25Z",
   "items": [
+    {
+      "id": "preview-phi-lal-20261225",
+      "type": "preview",
+      "date": "Dec. 25",
+      "teams": [
+        "PHI",
+        "LAL"
+      ],
+      "teams_full": [
+        "Philadelphia 76ers",
+        "Los Angeles Lakers"
+      ],
+      "title": "76ers at Lakers",
+      "desc": "LeBron James returns to Los Angeles for the first time since joining the 76ers, while Philadelphia tries to stop a six-of-seven skid without Joel Embiid and the Lakers try to keep winning without Luka Doncic.",
+      "url": "/nba/pages/76ers-at-lakers-20261225.html",
+      "because": null
+    },
+    {
+      "id": "preview-okc-min-20261225",
+      "type": "preview",
+      "date": "Dec. 25",
+      "teams": [
+        "OKC",
+        "MIN"
+      ],
+      "teams_full": [
+        "Oklahoma City Thunder",
+        "Minnesota Timberwolves"
+      ],
+      "title": "Thunder at Timberwolves",
+      "desc": "Oklahoma City's injury-hit roster visits a Minnesota team getting Donte DiVincenzo back for Christmas, with Shai Gilgeous-Alexander and LaMelo Ball the marquee names.",
+      "url": "/nba/pages/thunder-at-timberwolves-20261225.html",
+      "because": null
+    },
+    {
+      "id": "preview-den-gs-20261225",
+      "type": "preview",
+      "date": "Dec. 25",
+      "teams": [
+        "DEN",
+        "GS"
+      ],
+      "teams_full": [
+        "Denver Nuggets",
+        "Golden State Warriors"
+      ],
+      "title": "Nuggets at Warriors",
+      "desc": "Denver, reshaped by the Aaron Gordon trade and a 132-110 win at the Lakers, visits a 15-15 Golden State team that is waiting on Stephen Curry's right elbow.",
+      "url": "/nba/pages/nuggets-at-warriors-20261225.html",
+      "because": null
+    },
     {
       "id": "recap-chi-mia-20261223",
       "type": "recap",
@@ -1629,7 +1680,7 @@
         "Cleveland Cavaliers"
       ],
       "title": "Spurs at Cavaliers",
-      "desc": "The best team in the NBA, San Antonio, tries to end a seven-game losing streak to Cleveland without De’Aaron Fox, while the slumping Cavaliers look for any sign of a turnaround.",
+      "desc": "The best team in the NBA, San Antonio, tries to end a seven-game losing streak to Cleveland without De\u2019Aaron Fox, while the slumping Cavaliers look for any sign of a turnaround.",
       "url": "/nba/pages/spurs-at-cavaliers-20261215.html",
       "because": null
     },
