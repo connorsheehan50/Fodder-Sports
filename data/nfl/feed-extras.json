@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "giants-at-lions-w16": {
+      "tone": [
+        {
+          "team": "NYG",
+          "short": "Giants",
+          "color": "#0B2265",
+          "home": {
+            "city": "Giants",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Detroit",
+            "s": 0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.2,
+            "n": null
+          }
+        },
+        {
+          "team": "DET",
+          "short": "Lions",
+          "color": "#0076B6",
+          "home": {
+            "city": "Detroit",
+            "s": 0.3,
+            "n": null
+          },
+          "opp": {
+            "city": "Giants",
+            "s": 0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.3,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-25T21:59:38Z"
+    },
     "jaguars-at-cowboys-w16": {
       "tone": [
         {
