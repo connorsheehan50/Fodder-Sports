@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "commanders-at-vikings-w16",
+      "type": "preview",
+      "date": "Sat, Dec. 26 · 8 p.m. ET",
+      "teams": [
+        "WAS",
+        "MIN"
+      ],
+      "teams_full": [
+        "Washington Commanders",
+        "Minnesota Vikings"
+      ],
+      "title": "#18 Washington at #7 Minnesota",
+      "desc": "Washington needs a miracle on the road while Minnesota can clinch a playoff berth with its offense under fire",
+      "url": "/nfl/pages/commanders-at-vikings-w16.html",
+      "because": null
+    },
+    {
       "id": "panthers-at-steelers-w16",
       "type": "preview",
       "date": "Sun, Dec. 27 · 1 p.m. ET",
