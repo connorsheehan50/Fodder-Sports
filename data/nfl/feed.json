@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "patriots-at-jets-w16",
+      "type": "preview",
+      "date": "Sun, Dec. 27 · 1 p.m. ET",
+      "teams": [
+        "NE",
+        "NYJ"
+      ],
+      "teams_full": [
+        "New England Patriots",
+        "New York Jets"
+      ],
+      "title": "#15 New England at #21 Jets",
+      "desc": "A Patriots team riding a Monday night comeback with backup quarterback Tommy DeVito visits a Jets team that has won three of four and is chasing rookie sack history",
+      "url": "/nfl/pages/patriots-at-jets-w16.html",
+      "because": null
+    },
+    {
       "id": "buccaneers-at-falcons-w16",
       "type": "preview",
       "date": "Sun, Dec. 27 · 1 p.m. ET",
