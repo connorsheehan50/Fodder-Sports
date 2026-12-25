@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "panthers-at-steelers-w16",
+      "type": "preview",
+      "date": "Sun, Dec. 27 · 1 p.m. ET",
+      "teams": [
+        "CAR",
+        "PIT"
+      ],
+      "teams_full": [
+        "Carolina Panthers",
+        "Pittsburgh Steelers"
+      ],
+      "title": "#11 Carolina at #17 Pittsburgh",
+      "desc": "Carolina's 97-point two-game run visits a Pittsburgh team in turmoil, with Will Howard making his first start",
+      "url": "/nfl/pages/panthers-at-steelers-w16.html",
+      "because": null
+    },
+    {
       "id": "recap-hou-phi-w16",
       "type": "recap",
       "date": "Dec. 24",
