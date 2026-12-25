@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "titans-at-raiders-w16",
+      "type": "preview",
+      "date": "Sun, Dec. 27 · 4:05 p.m. ET",
+      "teams": [
+        "TEN",
+        "LV"
+      ],
+      "teams_full": [
+        "Tennessee Titans",
+        "Las Vegas Raiders"
+      ],
+      "title": "#29 Tennessee at #20 Las Vegas",
+      "desc": "Back-to-back No. 1 overall picks Cam Ward and Fernando Mendoza meet in a game between two eliminated teams, with rookie receiver Carnell Tate's ankle the key injury",
+      "url": "/nfl/pages/titans-at-raiders-w16.html",
+      "because": null
+    },
+    {
       "id": "browns-at-ravens-w16",
       "type": "preview",
       "date": "Sun, Dec. 27 · 1 p.m. ET",
