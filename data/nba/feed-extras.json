@@ -1,6 +1,141 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "preview-phi-lal-20261225": {
+      "tone": [
+        {
+          "team": "PHI",
+          "short": "76ers",
+          "color": "#1d428a",
+          "home": {
+            "city": "Philadelphia",
+            "s": -0.52,
+            "n": null
+          },
+          "opp": {
+            "city": "Los Angeles",
+            "s": -0.18,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.5,
+            "n": 277
+          }
+        },
+        {
+          "team": "LAL",
+          "short": "Lakers",
+          "color": "#552583",
+          "home": {
+            "city": "Los Angeles",
+            "s": 0.26,
+            "n": null
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": -0.05,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.03,
+            "n": 277
+          }
+        }
+      ],
+      "published": "2026-12-25T19:28:26Z"
+    },
+    "preview-okc-min-20261225": {
+      "tone": [
+        {
+          "team": "OKC",
+          "short": "Thunder",
+          "color": "#007ac1",
+          "home": {
+            "city": "Oklahoma City",
+            "s": -0.12,
+            "n": null
+          },
+          "opp": {
+            "city": "Minnesota",
+            "s": -0.26,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.19,
+            "n": 96
+          }
+        },
+        {
+          "team": "MIN",
+          "short": "Timberwolves",
+          "color": "#4f7a2b",
+          "home": {
+            "city": "Minnesota",
+            "s": 0.02,
+            "n": null
+          },
+          "opp": {
+            "city": "Oklahoma City",
+            "s": 0.06,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.07,
+            "n": 96
+          }
+        }
+      ],
+      "published": "2026-12-25T19:28:26Z"
+    },
+    "preview-den-gs-20261225": {
+      "tone": [
+        {
+          "team": "DEN",
+          "short": "Nuggets",
+          "color": "#0e2240",
+          "home": {
+            "city": "Denver",
+            "s": -0.03,
+            "n": null
+          },
+          "opp": {
+            "city": "Golden State",
+            "s": 0.02,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.05,
+            "n": 195
+          }
+        },
+        {
+          "team": "GS",
+          "short": "Warriors",
+          "color": "#9b6b02",
+          "home": {
+            "city": "Golden State",
+            "s": -0.07,
+            "n": null
+          },
+          "opp": {
+            "city": "Denver",
+            "s": 0.02,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.14,
+            "n": 195
+          }
+        }
+      ],
+      "published": "2026-12-25T19:28:26Z"
+    },
     "recap-chi-mia-20261223": {
       "tone": [
         {
