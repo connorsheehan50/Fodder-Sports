@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "cardinals-at-saints-w16": {
+      "tone": [
+        {
+          "team": "ARI",
+          "short": "Cardinals",
+          "color": "#97233F",
+          "home": {
+            "city": "Arizona",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "New Orleans",
+            "s": -0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": null
+          }
+        },
+        {
+          "team": "NO",
+          "short": "Saints",
+          "color": "#876c34",
+          "home": {
+            "city": "New Orleans",
+            "s": -0.1,
+            "n": null
+          },
+          "opp": {
+            "city": "Arizona",
+            "s": -0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.2,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-25T21:54:50Z"
+    },
     "patriots-at-jets-w16": {
       "tone": [
         {
