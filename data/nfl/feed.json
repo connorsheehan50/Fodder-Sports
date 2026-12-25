@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "giants-at-lions-w16",
+      "type": "preview",
+      "date": "Mon, Dec. 28 · 8:15 p.m. ET",
+      "teams": [
+        "NYG",
+        "DET"
+      ],
+      "teams_full": [
+        "New York Giants",
+        "Detroit Lions"
+      ],
+      "title": "#13 Giants at #4 Detroit",
+      "desc": "The NFC East-leading Giants, who can clinch with help, visit the 11-3 Lions on Monday night with Amon-Ra St. Brown's broken rib the key injury question",
+      "url": "/nfl/pages/giants-at-lions-w16.html",
+      "because": null
+    },
+    {
       "id": "jaguars-at-cowboys-w16",
       "type": "preview",
       "date": "Sun, Dec. 27 · 8:20 p.m. ET",
