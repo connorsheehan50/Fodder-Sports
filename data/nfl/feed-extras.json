@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-hou-phi-w16": {
+      "tone": [
+        {
+          "team": "HOU",
+          "short": "Texans",
+          "color": "#03202F",
+          "home": {
+            "city": "Houston",
+            "s": -0.37,
+            "n": 4
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": -0.26,
+            "n": 16
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.31,
+            "n": 91
+          }
+        },
+        {
+          "team": "PHI",
+          "short": "Eagles",
+          "color": "#677174",
+          "home": {
+            "city": "Philadelphia",
+            "s": -0.62,
+            "n": 16
+          },
+          "opp": {
+            "city": "Houston",
+            "s": -0.4,
+            "n": 4
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.58,
+            "n": 91
+          }
+        }
+      ],
+      "published": "2026-12-25T21:43:10Z"
+    },
     "packers-at-bears-w16": {
       "tone": [
         {
