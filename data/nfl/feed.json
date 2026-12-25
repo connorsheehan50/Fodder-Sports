@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-22T22:22:42Z",
+  "updated": "2026-12-25T21:41:18Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-hou-phi-w16",
+      "type": "recap",
+      "date": "Dec. 24",
+      "teams": [
+        "HOU",
+        "PHI"
+      ],
+      "teams_full": [
+        "Houston Texans",
+        "Philadelphia Eagles"
+      ],
+      "title": "Texans 17, Eagles 13: Harrison's Late Catch Sinks Eagles in the Rain",
+      "desc": "Marvin Harrison Jr.'s 29-yard touchdown catch with 46 seconds left ended Houston's three-game skid after the Eagles had taken a 13-10 lead in the fourth quarter.",
+      "url": "/nfl/pages/texans-at-eagles-recap-w16.html",
+      "because": null
+    },
     {
       "id": "packers-at-bears-w16",
       "type": "preview",
