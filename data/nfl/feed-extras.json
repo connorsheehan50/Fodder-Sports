@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "titans-at-raiders-w16": {
+      "tone": [
+        {
+          "team": "TEN",
+          "short": "Titans",
+          "color": "#0C2340",
+          "home": {
+            "city": "Tennessee",
+            "s": 0.0,
+            "n": null
+          },
+          "opp": {
+            "city": "Las Vegas",
+            "s": -0.3,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": null
+          }
+        },
+        {
+          "team": "LV",
+          "short": "Raiders",
+          "color": "#000000",
+          "home": {
+            "city": "Las Vegas",
+            "s": 0.0,
+            "n": null
+          },
+          "opp": {
+            "city": "Tennessee",
+            "s": -0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.0,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-25T21:57:10Z"
+    },
     "browns-at-ravens-w16": {
       "tone": [
         {
