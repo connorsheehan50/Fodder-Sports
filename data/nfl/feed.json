@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "buccaneers-at-falcons-w16",
+      "type": "preview",
+      "date": "Sun, Dec. 27 · 1 p.m. ET",
+      "teams": [
+        "TB",
+        "ATL"
+      ],
+      "teams_full": [
+        "Tampa Bay Buccaneers",
+        "Atlanta Falcons"
+      ],
+      "title": "#22 Tampa Bay at #24 Atlanta",
+      "desc": "Two eliminated NFC South teams meet with Daniel Jones making his first start for Atlanta and Todd Bowles's job in question in Tampa",
+      "url": "/nfl/pages/buccaneers-at-falcons-w16.html",
+      "because": null
+    },
+    {
       "id": "bengals-at-colts-w16",
       "type": "preview",
       "date": "Sat, Dec. 26 · 4:30 p.m. ET",
