@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "jaguars-at-cowboys-w16",
+      "type": "preview",
+      "date": "Sun, Dec. 27 · 8:20 p.m. ET",
+      "teams": [
+        "JAX",
+        "DAL"
+      ],
+      "teams_full": [
+        "Jacksonville Jaguars",
+        "Dallas Cowboys"
+      ],
+      "title": "#6 Jacksonville at #23 Dallas",
+      "desc": "Trevor Lawrence returns for the AFC South champion Jaguars, who are playing for seeding against a Cowboys team that is eliminated, with the franchise's direction under question",
+      "url": "/nfl/pages/jaguars-at-cowboys-w16.html",
+      "because": null
+    },
+    {
       "id": "49ers-at-chiefs-w16",
       "type": "preview",
       "date": "Sun, Dec. 27 · 4:25 p.m. ET",
