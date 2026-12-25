@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "browns-at-ravens-w16",
+      "type": "preview",
+      "date": "Sun, Dec. 27 · 1 p.m. ET",
+      "teams": [
+        "CLE",
+        "BAL"
+      ],
+      "teams_full": [
+        "Cleveland Browns",
+        "Baltimore Ravens"
+      ],
+      "title": "#16 Cleveland at #26 Baltimore",
+      "desc": "The Browns, fighting for a wild-card spot with rookie Shedeur Sanders after a three-turnover loss, visit an eliminated Ravens team whose coach has vowed to \"wreck their seasons\"",
+      "url": "/nfl/pages/browns-at-ravens-w16.html",
+      "because": null
+    },
+    {
       "id": "chargers-at-dolphins-w16",
       "type": "preview",
       "date": "Sun, Dec. 27 · 1 p.m. ET",
