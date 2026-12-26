@@ -1,6 +1,91 @@
 {
-  "updated": "2026-12-25T19:28:25Z",
+  "updated": "2026-12-26T17:30:00Z",
   "items": [
+    {
+      "id": "recap-sa-ny-20261225",
+      "type": "recap",
+      "date": "Dec. 25",
+      "teams": [
+        "SA",
+        "NY"
+      ],
+      "teams_full": [
+        "San Antonio Spurs",
+        "New York Knicks"
+      ],
+      "title": "Spurs 93, Knicks 91: Wembanyama Scores 41 in Finals Rematch",
+      "desc": "The Spurs beat the Knicks 93-91 in the Finals rematch, with Victor Wembanyama scoring 41 points while New York's late rally fell short.",
+      "url": "/nba/pages/spurs-at-knicks-recap-20261225.html",
+      "because": null
+    },
+    {
+      "id": "recap-mia-bos-20261225",
+      "type": "recap",
+      "date": "Dec. 25",
+      "teams": [
+        "MIA",
+        "BOS"
+      ],
+      "teams_full": [
+        "Miami Heat",
+        "Boston Celtics"
+      ],
+      "title": "Celtics 131, Heat 85: Tatum and Boston Rout Miami on Christmas",
+      "desc": "The Celtics routed the Heat 131-85 at TD Garden, with Jayson Tatum scoring 30 and Boston's defense holding Giannis Antetokounmpo to 21 points.",
+      "url": "/nba/pages/heat-at-celtics-recap-20261225.html",
+      "because": null
+    },
+    {
+      "id": "recap-phi-lal-20261225",
+      "type": "recap",
+      "date": "Dec. 25",
+      "teams": [
+        "PHI",
+        "LAL"
+      ],
+      "teams_full": [
+        "Philadelphia 76ers",
+        "Los Angeles Lakers"
+      ],
+      "title": "76ers 126, Lakers 104: LeBron Returns to Los Angeles and Bronny Gets the Stop",
+      "desc": "The 76ers beat the Lakers 126-104 on Christmas Day, with LeBron James returning to Crypto.com Arena and facing his son Bronny for the first time as opponents.",
+      "url": "/nba/pages/76ers-at-lakers-recap-20261225.html",
+      "because": null
+    },
+    {
+      "id": "recap-den-gs-20261225",
+      "type": "recap",
+      "date": "Dec. 25",
+      "teams": [
+        "DEN",
+        "GS"
+      ],
+      "teams_full": [
+        "Denver Nuggets",
+        "Golden State Warriors"
+      ],
+      "title": "Nuggets 116, Warriors 108: Jokic Triple-Double and Murray's 27 Lead Christmas Road Win",
+      "desc": "The Nuggets beat the Warriors 116-108 on Christmas night at Chase Center, with Nikola Jokic's triple-double and Jamal Murray's 27 points holding off a Golden State team its coach says is tired.",
+      "url": "/nba/pages/nuggets-at-warriors-recap-20261225.html",
+      "because": null
+    },
+    {
+      "id": "recap-okc-min-20261225",
+      "type": "recap",
+      "date": "Dec. 25",
+      "teams": [
+        "OKC",
+        "MIN"
+      ],
+      "teams_full": [
+        "Oklahoma City Thunder",
+        "Minnesota Timberwolves"
+      ],
+      "title": "Thunder 114, Timberwolves 107: Gilgeous-Alexander and McCain Power Oklahoma City Past Minnesota",
+      "desc": "Shai Gilgeous-Alexander scored 38 and Jared McCain added 31 as the Thunder beat the Timberwolves 114-107, while Donte DiVincenzo's return gave Minnesota a bright spot without Anthony Edwards.",
+      "url": "/nba/pages/thunder-at-timberwolves-recap-20261225.html",
+      "because": null
+    },
     {
       "id": "preview-phi-lal-20261225",
       "type": "preview",
@@ -1680,7 +1765,7 @@
         "Cleveland Cavaliers"
       ],
       "title": "Spurs at Cavaliers",
-      "desc": "The best team in the NBA, San Antonio, tries to end a seven-game losing streak to Cleveland without De\u2019Aaron Fox, while the slumping Cavaliers look for any sign of a turnaround.",
+      "desc": "The best team in the NBA, San Antonio, tries to end a seven-game losing streak to Cleveland without De’Aaron Fox, while the slumping Cavaliers look for any sign of a turnaround.",
       "url": "/nba/pages/spurs-at-cavaliers-20261215.html",
       "because": null
     },
