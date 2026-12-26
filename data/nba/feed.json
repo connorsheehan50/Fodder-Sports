@@ -1,6 +1,125 @@
 {
-  "updated": "2026-12-26T17:30:00Z",
+  "updated": "2026-12-26T19:27:40Z",
   "items": [
+    {
+      "id": "preview-cha-atl-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "CHA",
+        "ATL"
+      ],
+      "teams_full": [
+        "Charlotte Hornets",
+        "Atlanta Hawks"
+      ],
+      "title": "Hornets at Hawks: Charlotte's Hot Run Meets an Injury-Hit Atlanta Roster",
+      "desc": "Charlotte arrives on a hot run without Coby White, Kon Knueppel and Moussa Diabate, while Atlanta, 18-11 and fourth in the East, is missing Jalen Johnson and Aaron Wiggins.",
+      "url": "/nba/pages/hornets-at-hawks-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-ind-utah-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "IND",
+        "UTAH"
+      ],
+      "teams_full": [
+        "Indiana Pacers",
+        "Utah Jazz"
+      ],
+      "title": "Pacers at Jazz: Indiana Plays Without Haliburton as Utah Chases Momentum",
+      "desc": "Indiana visits Utah with Tyrese Haliburton out for an extended stretch, while the Jazz, 8-23, try to build on their road win over the Knicks.",
+      "url": "/nba/pages/pacers-at-jazz-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-no-bkn-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "NO",
+        "BKN"
+      ],
+      "teams_full": [
+        "New Orleans Pelicans",
+        "Brooklyn Nets"
+      ],
+      "title": "Pelicans at Nets",
+      "desc": "New Orleans (8-24) visits Brooklyn (11-19), which has gone 6-4 over its last 10 games while the Pelicans have gone 1-9, with Mikel Brown Jr. and Trey Murphy III leading the Nets.",
+      "url": "/nba/pages/pelicans-at-nets-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-tor-orl-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "TOR",
+        "ORL"
+      ],
+      "teams_full": [
+        "Toronto Raptors",
+        "Orlando Magic"
+      ],
+      "title": "Raptors at Magic",
+      "desc": "Toronto (12-18) visits Orlando (15-14) on Boxing Day in a shorthanded matchup, with the Raptors trying to finish a three-game road trip without Scottie Barnes or Kawhi Leonard.",
+      "url": "/nba/pages/raptors-at-magic-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-det-chi-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "DET",
+        "CHI"
+      ],
+      "teams_full": [
+        "Detroit Pistons",
+        "Chicago Bulls"
+      ],
+      "title": "Pistons at Bulls",
+      "desc": "Detroit visits Chicago with Cade Cunningham and Jalen Duren still sidelined, while the Bulls look to build on a 12-8 stretch that came while rookie Caleb Wilson was out.",
+      "url": "/nba/pages/pistons-at-bulls-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-phx-dal-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "PHX",
+        "DAL"
+      ],
+      "teams_full": [
+        "Phoenix Suns",
+        "Dallas Mavericks"
+      ],
+      "title": "Phoenix Suns at Dallas Mavericks",
+      "desc": "Phoenix visits Dallas with both teams riding recent winning streaks, while Devin Booker and Cooper Flagg carry the spotlight and the Mavericks play without Kyrie Irving.",
+      "url": "/nba/pages/suns-at-mavericks-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-mem-lac-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "MEM",
+        "LAC"
+      ],
+      "teams_full": [
+        "Memphis Grizzlies",
+        "LA Clippers"
+      ],
+      "title": "Memphis Grizzlies at LA Clippers",
+      "desc": "Memphis, fifth in the West at 21-11, visits a 6-23 Clippers team that is dealing veterans and fielding trade questions about Darius Garland.",
+      "url": "/nba/pages/grizzlies-at-clippers-20261226.html",
+      "because": null
+    },
     {
       "id": "recap-sa-ny-20261225",
       "type": "recap",

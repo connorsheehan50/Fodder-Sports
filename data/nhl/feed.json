@@ -1,6 +1,193 @@
 {
-  "updated": "2026-12-23T17:28:59Z",
+  "updated": "2026-12-26T19:27:40Z",
   "items": [
+    {
+      "id": "preview-tb-fla-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "TB",
+        "FLA"
+      ],
+      "teams_full": [
+        "Tampa Bay Lightning",
+        "Florida Panthers"
+      ],
+      "title": "Lightning at Panthers",
+      "desc": "Tampa Bay visits Florida for the Battle of Florida, with Nikita Kucherov back in the lineup and Victor Hedman playing forward for a Lightning group thinned by injuries.",
+      "url": "/nhl/pages/lightning-at-panthers-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-nj-buf-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "NJ",
+        "BUF"
+      ],
+      "teams_full": [
+        "New Jersey Devils",
+        "Buffalo Sabres"
+      ],
+      "title": "Devils at Sabres",
+      "desc": "New Jersey (27-11-0) visits Buffalo (19-13-5), which has won six straight, as the Devils try to bounce back from two straight one-goal losses.",
+      "url": "/nhl/pages/devils-at-sabres-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-nyi-bos-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "NYI",
+        "BOS"
+      ],
+      "teams_full": [
+        "New York Islanders",
+        "Boston Bruins"
+      ],
+      "title": "Islanders at Bruins",
+      "desc": "The Islanders visit Boston with Ilya Sorokin's status unsettled and Bo Horvat out, while the Bruins try to stop a four-game losing streak.",
+      "url": "/nhl/pages/islanders-at-bruins-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-wpg-min-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "WPG",
+        "MIN"
+      ],
+      "teams_full": [
+        "Winnipeg Jets",
+        "Minnesota Wild"
+      ],
+      "title": "Jets at Wild",
+      "desc": "Winnipeg closes its seven-game Central Division stretch at Minnesota, where the Wild try to keep their Central Division lead over Colorado.",
+      "url": "/nhl/pages/jets-at-wild-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-tor-mtl-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "TOR",
+        "MTL"
+      ],
+      "teams_full": [
+        "Toronto Maple Leafs",
+        "Montreal Canadiens"
+      ],
+      "title": "Maple Leafs at Canadiens",
+      "desc": "The last-place Toronto Maple Leafs visit the wild-card Montreal Canadiens, who have earned points in six straight games, while Toronto looks to snap a long slide.",
+      "url": "/nhl/pages/maple-leafs-at-canadiens-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-pit-car-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "PIT",
+        "CAR"
+      ],
+      "teams_full": [
+        "Pittsburgh Penguins",
+        "Carolina Hurricanes"
+      ],
+      "title": "Penguins at Hurricanes",
+      "desc": "The Pittsburgh Penguins visit the Carolina Hurricanes, first in the Metropolitan Division, as Pittsburgh tries to end a 10-game winless streak in Raleigh with its lineup thinned by injuries.",
+      "url": "/nhl/pages/penguins-at-hurricanes-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-det-nsh-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "DET",
+        "NSH"
+      ],
+      "teams_full": [
+        "Detroit Red Wings",
+        "Nashville Predators"
+      ],
+      "title": "Red Wings at Predators",
+      "desc": "Detroit visits Nashville with four wins in its last five and goalie Michal Postava in net, while the Predators try to hold their place in the Western Conference playoff race.",
+      "url": "/nhl/pages/red-wings-at-predators-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-cbj-wsh-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "CBJ",
+        "WSH"
+      ],
+      "teams_full": [
+        "Columbus Blue Jackets",
+        "Washington Capitals"
+      ],
+      "title": "Columbus Blue Jackets at Washington Capitals",
+      "desc": "Columbus visits Washington in the first game back from the holiday break, with the Blue Jackets riding four straight wins past regulation and the Capitals leaning on rookies Cole Hutson and Ryan Leonard.",
+      "url": "/nhl/pages/blue-jackets-at-capitals-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-van-cgy-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "VAN",
+        "CGY"
+      ],
+      "teams_full": [
+        "Vancouver Canucks",
+        "Calgary Flames"
+      ],
+      "title": "Canucks at Flames",
+      "desc": "Vancouver returns from the holiday break after a win over Utah, and Calgary looks to stop a two-game slide with Elias Pettersson out and the Flames' power play cold.",
+      "url": "/nhl/pages/canucks-at-flames-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-vgk-sj-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "VGK",
+        "SJ"
+      ],
+      "teams_full": [
+        "Vegas Golden Knights",
+        "San Jose Sharks"
+      ],
+      "title": "Golden Knights at Sharks",
+      "desc": "Vegas looks to fix its five-on-five scoring against a San Jose team riding a five-game win streak with Yaroslav Askarov out.",
+      "url": "/nhl/pages/golden-knights-at-sharks-20261226.html",
+      "because": null
+    },
+    {
+      "id": "preview-utah-la-20261226",
+      "type": "preview",
+      "date": "Dec. 26",
+      "teams": [
+        "UTA",
+        "LA"
+      ],
+      "teams_full": [
+        "Utah Mammoth",
+        "Los Angeles Kings"
+      ],
+      "title": "Utah Mammoth at Los Angeles Kings",
+      "desc": "Utah, coming off a 5-1 loss at Vancouver, visits a Kings team that is trying to turn a poor road trip into a home win after the holiday break.",
+      "url": "/nhl/pages/mammoth-at-kings-20261226.html",
+      "because": null
+    },
     {
       "id": "recap-stl-tb-20261222",
       "type": "recap",
