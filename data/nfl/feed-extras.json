@@ -1,6 +1,141 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-lar-sea-w16": {
+      "tone": [
+        {
+          "team": "SEA",
+          "short": "Seahawks",
+          "color": "#467d19",
+          "home": {
+            "city": "Seattle",
+            "s": 0.32,
+            "n": 33
+          },
+          "opp": {
+            "city": "Rams",
+            "s": -0.1,
+            "n": 8
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.26,
+            "n": 131
+          }
+        },
+        {
+          "team": "LAR",
+          "short": "Rams",
+          "color": "#003594",
+          "home": {
+            "city": "Rams",
+            "s": -0.39,
+            "n": 8
+          },
+          "opp": {
+            "city": "Seattle",
+            "s": -0.14,
+            "n": 33
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.4,
+            "n": 131
+          }
+        }
+      ],
+      "published": "2026-12-26T21:47:19Z"
+    },
+    "recap-buf-den-w16": {
+      "tone": [
+        {
+          "team": "BUF",
+          "short": "Bills",
+          "color": "#00338D",
+          "home": {
+            "city": "Buffalo",
+            "s": 0.56,
+            "n": 13
+          },
+          "opp": {
+            "city": "Denver",
+            "s": 0.21,
+            "n": 16
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.41,
+            "n": 149
+          }
+        },
+        {
+          "team": "DEN",
+          "short": "Broncos",
+          "color": "#cf3704",
+          "home": {
+            "city": "Denver",
+            "s": -0.02,
+            "n": 16
+          },
+          "opp": {
+            "city": "Buffalo",
+            "s": 0.21,
+            "n": 13
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.01,
+            "n": 149
+          }
+        }
+      ],
+      "published": "2026-12-26T21:47:19Z"
+    },
+    "recap-gb-chi-w16": {
+      "tone": [
+        {
+          "team": "CHI",
+          "short": "Bears",
+          "color": "#C83803",
+          "home": {
+            "city": "Chicago",
+            "s": 0.46,
+            "n": 36
+          },
+          "opp": {
+            "city": "Green Bay",
+            "s": 0.17,
+            "n": 13
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.29,
+            "n": 203
+          }
+        },
+        {
+          "team": "GB",
+          "short": "Packers",
+          "color": "#203731",
+          "home": {
+            "city": "Green Bay",
+            "s": -0.25,
+            "n": 13
+          },
+          "opp": {
+            "city": "Chicago",
+            "s": 0.06,
+            "n": 36
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": 203
+          }
+        }
+      ],
+      "published": "2026-12-26T21:47:19Z"
+    },
     "giants-at-lions-w16": {
       "tone": [
         {
