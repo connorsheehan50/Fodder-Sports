@@ -1,8 +1,59 @@
 {
-  "updated": "2026-12-25T21:41:18Z",
+  "updated": "2026-12-26T21:46:35Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-lar-sea-w16",
+      "type": "recap",
+      "date": "Dec. 25",
+      "teams": [
+        "LAR",
+        "SEA"
+      ],
+      "teams_full": [
+        "Los Angeles Rams",
+        "Seattle Seahawks"
+      ],
+      "title": "Seahawks 20, Rams 13: McVay's Fourth-Down Sneak Backfires as Seahawks Beat Rams on Christmas",
+      "desc": "A stuffed fourth-and-1 quarterback sneak was followed by a 29-yard touchdown to Jaxon Smith-Njigba, and Seattle held on to all but end Los Angeles's season.",
+      "url": "/nfl/pages/rams-at-seahawks-recap-w16.html",
+      "because": null
+    },
+    {
+      "id": "recap-buf-den-w16",
+      "type": "recap",
+      "date": "Dec. 25",
+      "teams": [
+        "BUF",
+        "DEN"
+      ],
+      "teams_full": [
+        "Buffalo Bills",
+        "Denver Broncos"
+      ],
+      "title": "Bills 24, Broncos 20: Allen's 46-Yard Touchdown Ends Denver's Streak of One-Score Wins",
+      "desc": "The Bills were down 20-17 with 1:30 left, scored on a deep ball to DJ Moore, and then forced a fumble to end the Broncos' run of 18 straight one-score wins.",
+      "url": "/nfl/pages/bills-at-broncos-recap-w16.html",
+      "because": null
+    },
+    {
+      "id": "recap-gb-chi-w16",
+      "type": "recap",
+      "date": "Dec. 25",
+      "teams": [
+        "GB",
+        "CHI"
+      ],
+      "teams_full": [
+        "Green Bay Packers",
+        "Chicago Bears"
+      ],
+      "title": "Bears 21, Packers 19: Bears Clinch a Playoff Spot as Packers' Mistakes Decide a Christmas Game",
+      "desc": "Eleven Green Bay penalties and two Jordan Love interceptions helped Chicago clinch the playoffs, and the Packers' late rally ended with a failed two-point try.",
+      "url": "/nfl/pages/packers-at-bears-recap-w16.html",
+      "because": null
+    },
     {
       "id": "giants-at-lions-w16",
       "type": "preview",
