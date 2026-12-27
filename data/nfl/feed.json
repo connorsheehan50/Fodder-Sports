@@ -1,8 +1,42 @@
 {
-  "updated": "2026-12-26T21:46:35Z",
+  "updated": "2026-12-27T21:54:24Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-was-min-w16",
+      "type": "recap",
+      "date": "Dec. 26",
+      "teams": [
+        "WAS",
+        "MIN"
+      ],
+      "teams_full": [
+        "Washington Commanders",
+        "Minnesota Vikings"
+      ],
+      "title": "Commanders 17, Vikings 10: A Tipped Pass at the Goal Line Keeps the Commanders Alive",
+      "desc": "Washington's defense forced two turnovers inside its own 10-yard line, and the Vikings, who led 10-0, did not score in the second half.",
+      "url": "/nfl/pages/commanders-at-vikings-recap-w16.html",
+      "because": null
+    },
+    {
+      "id": "recap-cin-ind-w16",
+      "type": "recap",
+      "date": "Dec. 26",
+      "teams": [
+        "CIN",
+        "IND"
+      ],
+      "teams_full": [
+        "Cincinnati Bengals",
+        "Indianapolis Colts"
+      ],
+      "title": "Bengals 41, Colts 23: Perine and Five Turnovers Flatten the Colts",
+      "desc": "Bengals running back Samaje Perine ran for a career-high 137 yards, and Cincinnati's defense took the ball away five times, all from Colts quarterback Anthony Richardson Sr.",
+      "url": "/nfl/pages/bengals-at-colts-recap-w16.html",
+      "because": null
+    },
     {
       "id": "recap-lar-sea-w16",
       "type": "recap",
