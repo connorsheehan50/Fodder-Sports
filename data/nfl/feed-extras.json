@@ -1,6 +1,96 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-was-min-w16": {
+      "tone": [
+        {
+          "team": "WAS",
+          "short": "Commanders",
+          "color": "#5A1414",
+          "home": {
+            "city": "Washington",
+            "s": 0.18,
+            "n": 12
+          },
+          "opp": {
+            "city": "Minnesota",
+            "s": 0.24,
+            "n": 15
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.14,
+            "n": 81
+          }
+        },
+        {
+          "team": "MIN",
+          "short": "Vikings",
+          "color": "#4F2683",
+          "home": {
+            "city": "Minnesota",
+            "s": -0.01,
+            "n": 15
+          },
+          "opp": {
+            "city": "Washington",
+            "s": -0.1,
+            "n": 12
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.12,
+            "n": 81
+          }
+        }
+      ],
+      "published": "2026-12-27T21:54:31Z"
+    },
+    "recap-cin-ind-w16": {
+      "tone": [
+        {
+          "team": "CIN",
+          "short": "Bengals",
+          "color": "#cf3704",
+          "home": {
+            "city": "Cincinnati",
+            "s": 0.41,
+            "n": 18
+          },
+          "opp": {
+            "city": "Indianapolis",
+            "s": 0.01,
+            "n": 14
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.21,
+            "n": 105
+          }
+        },
+        {
+          "team": "IND",
+          "short": "Colts",
+          "color": "#002C5F",
+          "home": {
+            "city": "Indianapolis",
+            "s": -0.45,
+            "n": 14
+          },
+          "opp": {
+            "city": "Cincinnati",
+            "s": 0.24,
+            "n": 18
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.37,
+            "n": 105
+          }
+        }
+      ],
+      "published": "2026-12-27T21:54:31Z"
+    },
     "recap-lar-sea-w16": {
       "tone": [
         {
