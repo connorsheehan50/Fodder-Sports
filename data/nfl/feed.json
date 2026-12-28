@@ -1,8 +1,161 @@
 {
-  "updated": "2026-12-27T21:54:24Z",
+  "updated": "2026-12-28T22:29:00Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-tb-atl-w16",
+      "type": "recap",
+      "date": "Dec. 27",
+      "teams": [
+        "TB",
+        "ATL"
+      ],
+      "teams_full": [
+        "Tampa Bay Buccaneers",
+        "Atlanta Falcons"
+      ],
+      "title": "Buccaneers 26, Falcons 9: Mayfield Starts 14-for-14 as the Buccaneers Sweep the Falcons",
+      "desc": "Tampa Bay scored on its first four possessions, held Atlanta to 199 yards and three field goals, and swept the series by a combined 42-9.",
+      "url": "/nfl/pages/buccaneers-at-falcons-recap-w16.html",
+      "because": null
+    },
+    {
+      "id": "recap-jax-dal-w16",
+      "type": "recap",
+      "date": "Dec. 27",
+      "teams": [
+        "JAX",
+        "DAL"
+      ],
+      "teams_full": [
+        "Jacksonville Jaguars",
+        "Dallas Cowboys"
+      ],
+      "title": "Jaguars 30, Cowboys 24: Jaguars Rally Past the Cowboys as Montaric Brown Picks Off Two",
+      "desc": "Jacksonville ran for 177 yards, got a 54-yard field goal after Brown's second interception, and stopped Dallas on fourth-and-8 with 55 seconds left.",
+      "url": "/nfl/pages/jaguars-at-cowboys-recap-w16.html",
+      "because": null
+    },
+    {
+      "id": "recap-sf-kc-w16",
+      "type": "recap",
+      "date": "Dec. 27",
+      "teams": [
+        "SF",
+        "KC"
+      ],
+      "teams_full": [
+        "San Francisco 49ers",
+        "Kansas City Chiefs"
+      ],
+      "title": "Chiefs 20, 49ers 9: Spagnuolo's Defense Shuts Down the NFL's Top-Scoring Offense",
+      "desc": "Kansas City held San Francisco without a touchdown for the first time this season, and the 49ers twice stalled inside the five-yard line.",
+      "url": "/nfl/pages/49ers-at-chiefs-recap-w16.html",
+      "because": null
+    },
+    {
+      "id": "recap-ten-lv-w16",
+      "type": "recap",
+      "date": "Dec. 27",
+      "teams": [
+        "TEN",
+        "LV"
+      ],
+      "teams_full": [
+        "Tennessee Titans",
+        "Las Vegas Raiders"
+      ],
+      "title": "Raiders 16, Titans 10: Mendoza Outduels Ward as the Raiders Hold Off the Titans 16-10",
+      "desc": "Las Vegas led 16-0 behind rookie Fernando Mendoza's 29-of-35 afternoon, and Tennessee did not score a touchdown until the final five minutes.",
+      "url": "/nfl/pages/titans-at-raiders-recap-w16.html",
+      "because": null
+    },
+    {
+      "id": "recap-cle-bal-w16",
+      "type": "recap",
+      "date": "Dec. 27",
+      "teams": [
+        "CLE",
+        "BAL"
+      ],
+      "teams_full": [
+        "Cleveland Browns",
+        "Baltimore Ravens"
+      ],
+      "title": "Ravens 23, Browns 20 (OT): Ravens End Their Nine-Game Skid in Overtime After a Near Collapse",
+      "desc": "Tyler Loop's 44-yard field goal ended Baltimore's winless streak, but only after a Derrick Henry fumble let Cleveland tie it from a 20-6 deficit.",
+      "url": "/nfl/pages/browns-at-ravens-recap-w16.html",
+      "because": null
+    },
+    {
+      "id": "recap-lac-mia-w16",
+      "type": "recap",
+      "date": "Dec. 27",
+      "teams": [
+        "LAC",
+        "MIA"
+      ],
+      "teams_full": [
+        "Los Angeles Chargers",
+        "Miami Dolphins"
+      ],
+      "title": "Chargers 22, Dolphins 20: A Deflected Pass Sinks Miami as the Chargers Win the Tank Bowl",
+      "desc": "Derwin James tipped a third-down pass to Justin Eboigbe with 1:51 left, Cameron Dicker kicked the go-ahead field goal, and a 58-yard Miami attempt hit the upright.",
+      "url": "/nfl/pages/chargers-at-dolphins-recap-w16.html",
+      "because": null
+    },
+    {
+      "id": "recap-ari-no-w16",
+      "type": "recap",
+      "date": "Dec. 27",
+      "teams": [
+        "ARI",
+        "NO"
+      ],
+      "teams_full": [
+        "Arizona Cardinals",
+        "New Orleans Saints"
+      ],
+      "title": "Saints 41, Cardinals 16: Saints Turn Four Takeaways Into a 41-16 Rout of the Cardinals",
+      "desc": "Spencer Rattler threw three touchdown passes, all on third down, and Arizona rookie Carson Beck threw three interceptions in his first start since Week 10.",
+      "url": "/nfl/pages/cardinals-at-saints-recap-w16.html",
+      "because": null
+    },
+    {
+      "id": "recap-ne-nyj-w16",
+      "type": "recap",
+      "date": "Dec. 27",
+      "teams": [
+        "NE",
+        "NYJ"
+      ],
+      "teams_full": [
+        "New England Patriots",
+        "New York Jets"
+      ],
+      "title": "Jets 34, Patriots 0: Klubnik and the Jets Shut Out the Patriots in a Stunning Rout",
+      "desc": "New York outgained New England 450 yards to 97, and rookie Cade Klubnik threw two touchdown passes after starter Geno Smith left with a knee injury.",
+      "url": "/nfl/pages/patriots-at-jets-recap-w16.html",
+      "because": null
+    },
+    {
+      "id": "recap-car-pit-w16",
+      "type": "recap",
+      "date": "Dec. 27",
+      "teams": [
+        "CAR",
+        "PIT"
+      ],
+      "teams_full": [
+        "Carolina Panthers",
+        "Pittsburgh Steelers"
+      ],
+      "title": "Panthers 16, Steelers 6: Five Interceptions Carry the Panthers Past a Reeling Steelers Offense",
+      "desc": "Carolina's defense picked off Will Howard four times in his first start and Drew Allar once, and the Panthers held on for their first winning season since 2017.",
+      "url": "/nfl/pages/panthers-at-steelers-recap-w16.html",
+      "because": null
+    },
     {
       "id": "recap-was-min-w16",
       "type": "recap",
