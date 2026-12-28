@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-28T17:29:16Z",
+ "updated": "2026-12-28T19:30:12Z",
  "items": [
+  {
+   "id": "preview-cle-bos-20261228",
+   "type": "preview",
+   "date": "Dec. 28",
+   "teams": [
+    "CLE",
+    "BOS"
+   ],
+   "teams_full": [
+    "Cleveland Cavaliers",
+    "Boston Celtics"
+   ],
+   "title": "Cavaliers at Celtics",
+   "desc": "Boston, the East's top seed on an 11-game winning streak, hosts a Cleveland team trying to get more from its Harden and Mitchell pairing while the rotation is still being sorted out.",
+   "url": "/nba/pages/cavaliers-at-celtics-20261228.html",
+   "because": null
+  },
+  {
+   "id": "preview-no-tor-20261228",
+   "type": "preview",
+   "date": "Dec. 28",
+   "teams": [
+    "NO",
+    "TOR"
+   ],
+   "teams_full": [
+    "New Orleans Pelicans",
+    "Toronto Raptors"
+   ],
+   "title": "Pelicans at Raptors",
+   "desc": "New Orleans arrives on a seven-game losing streak looking for a reason to believe, while Toronto tries to steady a season that has slipped without Scottie Barnes and Kawhi Leonard.",
+   "url": "/nba/pages/pelicans-at-raptors-20261228.html",
+   "because": null
+  },
+  {
+   "id": "preview-min-den-20261228",
+   "type": "preview",
+   "date": "Dec. 28",
+   "teams": [
+    "MIN",
+    "DEN"
+   ],
+   "teams_full": [
+    "Minnesota Timberwolves",
+    "Denver Nuggets"
+   ],
+   "title": "Timberwolves at Nuggets",
+   "desc": "The Timberwolves, 1-5 in their last six games, visit a Denver team that has won four straight behind a revamped defense, with both sides short-handed.",
+   "url": "/nba/pages/timberwolves-at-nuggets-20261228.html",
+   "because": null
+  },
+  {
+   "id": "preview-gs-phx-20261228",
+   "type": "preview",
+   "date": "Dec. 28",
+   "teams": [
+    "GS",
+    "PHX"
+   ],
+   "teams_full": [
+    "Golden State Warriors",
+    "Phoenix Suns"
+   ],
+   "title": "Warriors at Suns",
+   "desc": "The Warriors, without Stephen Curry, visit a Suns team that has lost two straight, with Devin Booker carrying the offense while Dillon Brooks is out.",
+   "url": "/nba/pages/warriors-at-suns-20261228.html",
+   "because": null
+  },
   {
    "id": "recap-wsh-cle-20261227",
    "type": "recap",

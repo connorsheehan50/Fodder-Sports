@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-28T17:29:16Z",
+ "updated": "2026-12-28T19:30:12Z",
  "items": [
+  {
+   "id": "preview-vgk-min-20261228",
+   "type": "preview",
+   "date": "Dec. 28",
+   "teams": [
+    "VGK",
+    "MIN"
+   ],
+   "teams_full": [
+    "Vegas Golden Knights",
+    "Minnesota Wild"
+   ],
+   "title": "Golden Knights at Wild",
+   "desc": "Vegas, 20-9-10, looks to get its five-on-five offense going in Saint Paul, while Minnesota, 24-9-7, tries to end a three-game losing streak at home.",
+   "url": "/nhl/pages/golden-knights-at-wild-20261228.html",
+   "because": null
+  },
+  {
+   "id": "preview-la-van-20261228",
+   "type": "preview",
+   "date": "Dec. 28",
+   "teams": [
+    "LA",
+    "VAN"
+   ],
+   "teams_full": [
+    "Los Angeles Kings",
+    "Vancouver Canucks"
+   ],
+   "title": "Kings at Canucks",
+   "desc": "The Los Angeles Kings visit the Vancouver Canucks with Los Angeles trying to climb back into the playoff race and Vancouver, the NHL's worst team by record, trying to stay competitive with a short-handed lineup.",
+   "url": "/nhl/pages/kings-at-canucks-20261228.html",
+   "because": null
+  },
+  {
+   "id": "preview-tb-car-20261228",
+   "type": "preview",
+   "date": "Dec. 28",
+   "teams": [
+    "TB",
+    "CAR"
+   ],
+   "teams_full": [
+    "Tampa Bay Lightning",
+    "Carolina Hurricanes"
+   ],
+   "title": "Lightning at Hurricanes",
+   "desc": "The Hurricanes host the Lightning with the league's top points percentage on the line, while Tampa Bay tries to end a 5-6-3 slide with a short-handed lineup.",
+   "url": "/nhl/pages/lightning-at-hurricanes-20261228.html",
+   "because": null
+  },
+  {
+   "id": "preview-edm-wsh-20261228",
+   "type": "preview",
+   "date": "Dec. 28",
+   "teams": [
+    "EDM",
+    "WSH"
+   ],
+   "teams_full": [
+    "Edmonton Oilers",
+    "Washington Capitals"
+   ],
+   "title": "Oilers at Capitals",
+   "desc": "Edmonton visits Washington atop the NHL standings with Connor McDavid on a 16-game point streak, while the Capitals try to close in on a playoff spot after a 7-3 stretch in their last 10.",
+   "url": "/nhl/pages/oilers-at-capitals-20261228.html",
+   "because": null
+  },
+  {
+   "id": "preview-nsh-fla-20261228",
+   "type": "preview",
+   "date": "Dec. 28",
+   "teams": [
+    "NSH",
+    "FLA"
+   ],
+   "teams_full": [
+    "Nashville Predators",
+    "Florida Panthers"
+   ],
+   "title": "Predators at Panthers",
+   "desc": "Nashville visits Florida with the league's top penalty kill facing a Panthers power play that scored three goals Saturday, and a regulation win could move Florida into first in the Atlantic.",
+   "url": "/nhl/pages/predators-at-panthers-20261228.html",
+   "because": null
+  },
+  {
+   "id": "preview-det-buf-20261228",
+   "type": "preview",
+   "date": "Dec. 28",
+   "teams": [
+    "DET",
+    "BUF"
+   ],
+   "teams_full": [
+    "Detroit Red Wings",
+    "Buffalo Sabres"
+   ],
+   "title": "Red Wings at Sabres",
+   "desc": "Buffalo hosts Detroit with the Sabres riding a seven-game win streak and the Red Wings trying to build on four wins in five before a loss at Nashville.",
+   "url": "/nhl/pages/red-wings-at-sabres-20261228.html",
+   "because": null
+  },
+  {
+   "id": "preview-sj-wpg-20261228",
+   "type": "preview",
+   "date": "Dec. 28",
+   "teams": [
+    "SJ",
+    "WPG"
+   ],
+   "teams_full": [
+    "San Jose Sharks",
+    "Winnipeg Jets"
+   ],
+   "title": "Sharks at Jets",
+   "desc": "The red-hot San Jose Sharks visit the Winnipeg Jets, who have won six of their last eight, in a Western Conference matchup of teams three points apart.",
+   "url": "/nhl/pages/sharks-at-jets-20261228.html",
+   "because": null
+  },
   {
    "id": "recap-dal-mtl-20261227",
    "type": "recap",
