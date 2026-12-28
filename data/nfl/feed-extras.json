@@ -1,6 +1,411 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-tb-atl-w16": {
+      "tone": [
+        {
+          "team": "TB",
+          "short": "Buccaneers",
+          "color": "#D50A0A",
+          "home": {
+            "city": "Tampa Bay",
+            "s": 0.27,
+            "n": 22
+          },
+          "opp": {
+            "city": "Atlanta",
+            "s": -0.1,
+            "n": 11
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.1,
+            "n": 73
+          }
+        },
+        {
+          "team": "ATL",
+          "short": "Falcons",
+          "color": "#000000",
+          "home": {
+            "city": "Atlanta",
+            "s": -0.18,
+            "n": 11
+          },
+          "opp": {
+            "city": "Tampa Bay",
+            "s": 0.02,
+            "n": 22
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.14,
+            "n": 73
+          }
+        }
+      ],
+      "published": "2026-12-28T22:30:31Z"
+    },
+    "recap-jax-dal-w16": {
+      "tone": [
+        {
+          "team": "JAX",
+          "short": "Jaguars",
+          "color": "#006778",
+          "home": {
+            "city": "Jacksonville",
+            "s": 0.44,
+            "n": 16
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": 0.02,
+            "n": 48
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.33,
+            "n": 167
+          }
+        },
+        {
+          "team": "DAL",
+          "short": "Cowboys",
+          "color": "#003594",
+          "home": {
+            "city": "Dallas",
+            "s": -0.29,
+            "n": 48
+          },
+          "opp": {
+            "city": "Jacksonville",
+            "s": 0.02,
+            "n": 16
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.41,
+            "n": 167
+          }
+        }
+      ],
+      "published": "2026-12-28T22:30:31Z"
+    },
+    "recap-sf-kc-w16": {
+      "tone": [
+        {
+          "team": "KC",
+          "short": "Chiefs",
+          "color": "#E31837",
+          "home": {
+            "city": "Kansas City",
+            "s": 0.34,
+            "n": 14
+          },
+          "opp": {
+            "city": "San Francisco",
+            "s": -0.05,
+            "n": 16
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.13,
+            "n": 197
+          }
+        },
+        {
+          "team": "SF",
+          "short": "49ers",
+          "color": "#AA0000",
+          "home": {
+            "city": "San Francisco",
+            "s": 0.05,
+            "n": 16
+          },
+          "opp": {
+            "city": "Kansas City",
+            "s": 0.42,
+            "n": 14
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.01,
+            "n": 197
+          }
+        }
+      ],
+      "published": "2026-12-28T22:30:31Z"
+    },
+    "recap-ten-lv-w16": {
+      "tone": [
+        {
+          "team": "LV",
+          "short": "Raiders",
+          "color": "#000000",
+          "home": {
+            "city": "Las Vegas",
+            "s": 0.13,
+            "n": 13
+          },
+          "opp": {
+            "city": "Tennessee",
+            "s": -0.18,
+            "n": 10
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.16,
+            "n": 72
+          }
+        },
+        {
+          "team": "TEN",
+          "short": "Titans",
+          "color": "#0C2340",
+          "home": {
+            "city": "Tennessee",
+            "s": -0.58,
+            "n": 10
+          },
+          "opp": {
+            "city": "Las Vegas",
+            "s": -0.08,
+            "n": 13
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.41,
+            "n": 72
+          }
+        }
+      ],
+      "published": "2026-12-28T22:30:31Z"
+    },
+    "recap-cle-bal-w16": {
+      "tone": [
+        {
+          "team": "BAL",
+          "short": "Ravens",
+          "color": "#241773",
+          "home": {
+            "city": "Baltimore",
+            "s": -0.1,
+            "n": 13
+          },
+          "opp": {
+            "city": "Cleveland",
+            "s": -0.28,
+            "n": 31
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.33,
+            "n": 159
+          }
+        },
+        {
+          "team": "CLE",
+          "short": "Browns",
+          "color": "#d23000",
+          "home": {
+            "city": "Cleveland",
+            "s": -0.18,
+            "n": 31
+          },
+          "opp": {
+            "city": "Baltimore",
+            "s": -0.17,
+            "n": 13
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": 159
+          }
+        }
+      ],
+      "published": "2026-12-28T22:30:31Z"
+    },
+    "recap-lac-mia-w16": {
+      "tone": [
+        {
+          "team": "LAC",
+          "short": "Chargers",
+          "color": "#0076b7",
+          "home": {
+            "city": "Chargers",
+            "s": -0.27,
+            "n": 11
+          },
+          "opp": {
+            "city": "Miami",
+            "s": -0.4,
+            "n": 14
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.29,
+            "n": 113
+          }
+        },
+        {
+          "team": "MIA",
+          "short": "Dolphins",
+          "color": "#008088",
+          "home": {
+            "city": "Miami",
+            "s": -0.19,
+            "n": 14
+          },
+          "opp": {
+            "city": "Chargers",
+            "s": -0.07,
+            "n": 11
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.19,
+            "n": 113
+          }
+        }
+      ],
+      "published": "2026-12-28T22:30:31Z"
+    },
+    "recap-ari-no-w16": {
+      "tone": [
+        {
+          "team": "NO",
+          "short": "Saints",
+          "color": "#876c34",
+          "home": {
+            "city": "New Orleans",
+            "s": 0.17,
+            "n": 18
+          },
+          "opp": {
+            "city": "Arizona",
+            "s": 0.0,
+            "n": 18
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": 63
+          }
+        },
+        {
+          "team": "ARI",
+          "short": "Cardinals",
+          "color": "#97233F",
+          "home": {
+            "city": "Arizona",
+            "s": -0.34,
+            "n": 18
+          },
+          "opp": {
+            "city": "New Orleans",
+            "s": -0.23,
+            "n": 18
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.36,
+            "n": 63
+          }
+        }
+      ],
+      "published": "2026-12-28T22:30:31Z"
+    },
+    "recap-ne-nyj-w16": {
+      "tone": [
+        {
+          "team": "NYJ",
+          "short": "Jets",
+          "color": "#125740",
+          "home": {
+            "city": "Jets",
+            "s": 0.37,
+            "n": 13
+          },
+          "opp": {
+            "city": "New England",
+            "s": -0.15,
+            "n": 32
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.03,
+            "n": 226
+          }
+        },
+        {
+          "team": "NE",
+          "short": "Patriots",
+          "color": "#002244",
+          "home": {
+            "city": "New England",
+            "s": -0.48,
+            "n": 32
+          },
+          "opp": {
+            "city": "Jets",
+            "s": -0.25,
+            "n": 13
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.42,
+            "n": 226
+          }
+        }
+      ],
+      "published": "2026-12-28T22:30:31Z"
+    },
+    "recap-car-pit-w16": {
+      "tone": [
+        {
+          "team": "CAR",
+          "short": "Panthers",
+          "color": "#007bbb",
+          "home": {
+            "city": "Carolina",
+            "s": 0.35,
+            "n": 17
+          },
+          "opp": {
+            "city": "Pittsburgh",
+            "s": 0.2,
+            "n": 121
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.08,
+            "n": 208
+          }
+        },
+        {
+          "team": "PIT",
+          "short": "Steelers",
+          "color": "#996900",
+          "home": {
+            "city": "Pittsburgh",
+            "s": -0.14,
+            "n": 121
+          },
+          "opp": {
+            "city": "Carolina",
+            "s": 0.32,
+            "n": 17
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.26,
+            "n": 208
+          }
+        }
+      ],
+      "published": "2026-12-28T22:30:31Z"
+    },
     "recap-was-min-w16": {
       "tone": [
         {
