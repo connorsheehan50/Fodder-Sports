@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-28T19:30:12Z",
+ "updated": "2026-12-29T17:27:49Z",
  "items": [
+  {
+   "id": "recap-vgk-min-20261228",
+   "type": "recap",
+   "date": "Dec. 28",
+   "teams": [
+    "VGK",
+    "MIN"
+   ],
+   "teams_full": [
+    "Vegas Golden Knights",
+    "Minnesota Wild"
+   ],
+   "title": "Wild 4, Golden Knights 3: Boldy Ends Vegas Comeback in Overtime",
+   "desc": "Matt Boldy scored 32 seconds into overtime to give the Wild a 4-3 win over the Golden Knights, who rallied from a two-goal deficit only to lose in overtime for the sixth straight time.",
+   "url": "/nhl/pages/golden-knights-at-wild-recap-20261228.html",
+   "because": null
+  },
+  {
+   "id": "recap-la-van-20261228",
+   "type": "recap",
+   "date": "Dec. 28",
+   "teams": [
+    "LA",
+    "VAN"
+   ],
+   "teams_full": [
+    "Los Angeles Kings",
+    "Vancouver Canucks"
+   ],
+   "title": "Kings 3, Canucks 2: Doughty Goal Caps Third-Period Rally",
+   "desc": "Los Angeles rallied from a 2-1 deficit with two third-period goals to beat Vancouver 3-2, and the Canucks have two wins in their last 16 games.",
+   "url": "/nhl/pages/kings-at-canucks-recap-20261228.html",
+   "because": null
+  },
+  {
+   "id": "recap-tb-car-20261228",
+   "type": "recap",
+   "date": "Dec. 28",
+   "teams": [
+    "TB",
+    "CAR"
+   ],
+   "teams_full": [
+    "Tampa Bay Lightning",
+    "Carolina Hurricanes"
+   ],
+   "title": "Hurricanes 6, Lightning 2: Six Scorers Bury a Depleted Tampa Bay Lineup",
+   "desc": "Carolina led 5-0 after 25 minutes and cruised past a Tampa Bay team that lost Jake Guentzel to injury and played without Brandon Hagel and Sam O'Reilly.",
+   "url": "/nhl/pages/lightning-at-hurricanes-recap-20261228.html",
+   "because": null
+  },
+  {
+   "id": "recap-edm-wsh-20261228",
+   "type": "recap",
+   "date": "Dec. 28",
+   "teams": [
+    "EDM",
+    "WSH"
+   ],
+   "teams_full": [
+    "Edmonton Oilers",
+    "Washington Capitals"
+   ],
+   "title": "Capitals 4, Oilers 2: Chychrun's Power-Play Goal Snaps Edmonton's Winning Streak",
+   "desc": "Washington beat Edmonton 4-2 in a physical game that ended the Oilers' four-game winning streak and gave Alex Ovechkin his 1,700th point in their last scheduled meeting with Connor McDavid.",
+   "url": "/nhl/pages/oilers-at-capitals-recap-20261228.html",
+   "because": null
+  },
+  {
+   "id": "recap-nsh-fla-20261228",
+   "type": "recap",
+   "date": "Dec. 28",
+   "teams": [
+    "NSH",
+    "FLA"
+   ],
+   "teams_full": [
+    "Nashville Predators",
+    "Florida Panthers"
+   ],
+   "title": "Panthers 3, Predators 2: Lundell Ends It in Overtime, Florida Ties for Atlantic Lead",
+   "desc": "Anton Lundell scored in overtime and Akira Schmid made 30 saves as the Florida Panthers beat the Nashville Predators 3-2, moving into a tie for first in the Atlantic Division.",
+   "url": "/nhl/pages/predators-at-panthers-recap-20261228.html",
+   "because": null
+  },
+  {
+   "id": "recap-det-buf-20261228",
+   "type": "recap",
+   "date": "Dec. 28",
+   "teams": [
+    "DET",
+    "BUF"
+   ],
+   "teams_full": [
+    "Detroit Red Wings",
+    "Buffalo Sabres"
+   ],
+   "title": "Red Wings 6, Sabres 2: Late Second-Period Surge Ends Buffalo's Seven-Game Win Streak",
+   "desc": "Lucas Raymond and Marco Kasper each scored twice as the Detroit Red Wings beat the Buffalo Sabres 6-2, ending Buffalo's seven-game win streak with the Sabres already missing Josh Norris.",
+   "url": "/nhl/pages/red-wings-at-sabres-recap-20261228.html",
+   "because": null
+  },
+  {
+   "id": "recap-sj-wpg-20261228",
+   "type": "recap",
+   "date": "Dec. 28",
+   "teams": [
+    "SJ",
+    "WPG"
+   ],
+   "teams_full": [
+    "San Jose Sharks",
+    "Winnipeg Jets"
+   ],
+   "title": "Sharks 5, Jets 0: Nedeljkovic Shuts Out Winnipeg as Celebrini Extends Streak",
+   "desc": "San Jose beat Winnipeg 5-0 behind Alex Nedeljkovic's 29-save shutout and a three-goal first period, while Macklin Celebrini set a franchise record with a point in 15 straight games.",
+   "url": "/nhl/pages/sharks-at-jets-recap-20261228.html",
+   "because": null
+  },
   {
    "id": "preview-vgk-min-20261228",
    "type": "preview",

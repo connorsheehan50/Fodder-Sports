@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-28T19:30:12Z",
+ "updated": "2026-12-29T17:27:49Z",
  "items": [
+  {
+   "id": "recap-cle-bos-20261228",
+   "type": "recap",
+   "date": "Dec. 28",
+   "teams": [
+    "CLE",
+    "BOS"
+   ],
+   "teams_full": [
+    "Cleveland Cavaliers",
+    "Boston Celtics"
+   ],
+   "title": "Celtics 134, Cavaliers 120: Pritchard and George Power a Fourth-Quarter Pull-Away",
+   "desc": "Payton Pritchard and Paul George carried Boston past Cleveland in the fourth quarter, and the Cavaliers saw their four-game win streak end.",
+   "url": "/nba/pages/cavaliers-at-celtics-recap-20261228.html",
+   "because": null
+  },
+  {
+   "id": "recap-no-tor-20261228",
+   "type": "recap",
+   "date": "Dec. 28",
+   "teams": [
+    "NO",
+    "TOR"
+   ],
+   "teams_full": [
+    "New Orleans Pelicans",
+    "Toronto Raptors"
+   ],
+   "title": "Raptors 108, Pelicans 95: Murray-Boyles Smothers Zion as Toronto Pulls Away in the Third",
+   "desc": "Collin Murray-Boyles held Zion Williamson in check and Jakob Poeltl finished inside as Toronto beat a Pelicans team that has lost eight straight, even though the Raptors shot 10 of 36 from three.",
+   "url": "/nba/pages/pelicans-at-raptors-recap-20261228.html",
+   "because": null
+  },
+  {
+   "id": "recap-min-den-20261228",
+   "type": "recap",
+   "date": "Dec. 28",
+   "teams": [
+    "MIN",
+    "DEN"
+   ],
+   "teams_full": [
+    "Minnesota Timberwolves",
+    "Denver Nuggets"
+   ],
+   "title": "Timberwolves 113, Nuggets 101: McDaniels and Gobert Take Over Without Edwards",
+   "desc": "Minnesota beat Denver 113-101 without Anthony Edwards, with Jaden McDaniels and Rudy Gobert setting the tone at both ends.",
+   "url": "/nba/pages/timberwolves-at-nuggets-recap-20261228.html",
+   "because": null
+  },
+  {
+   "id": "recap-gs-phx-20261228",
+   "type": "recap",
+   "date": "Dec. 28",
+   "teams": [
+    "GS",
+    "PHX"
+   ],
+   "teams_full": [
+    "Golden State Warriors",
+    "Phoenix Suns"
+   ],
+   "title": "Suns 110, Warriors 107: Booker and Murray Hold Off a Short-Handed Golden State Comeback",
+   "desc": "Phoenix held off Golden State 110-107 without Stephen Curry after letting a 23-point lead shrink to one, with Devin Booker and Dejounte Murray carrying the offense.",
+   "url": "/nba/pages/warriors-at-suns-recap-20261228.html",
+   "because": null
+  },
   {
    "id": "preview-cle-bos-20261228",
    "type": "preview",
