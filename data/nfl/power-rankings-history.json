@@ -32223,6 +32223,1964 @@
           ]
         }
       ]
+    },
+    "17": {
+      "title": "Bills and 49ers Share No. 1, Vikings and Texans Slide Three Spots",
+      "updated": "2026-12-29T12:00:00Z",
+      "teams": [
+        {
+          "abbr": "ARI",
+          "name": "Arizona Cardinals",
+          "rank": 30,
+          "prev": 30,
+          "move": 0,
+          "average": 29.4,
+          "range_best": 26,
+          "range_worst": 31,
+          "desc": "Arizona lost 41-16 to the Saints and has lost six of its last seven games, with B/R noting a minus-124 point differential over that stretch. Writers see few positives beyond rookie running back Jeremiyah Love, whom SI's Conor Orr expects to be a monster next season. A home game against the Raiders is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 31,
+              "prev": 30,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 29,
+              "prev": 28,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 26,
+              "prev": 25,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 30,
+              "prev": 30,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 29,
+              "prev": 28,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 31,
+              "prev": 30,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 28,
+              "prev": 30,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 31,
+              "prev": 30,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "ATL",
+          "name": "Atlanta Falcons",
+          "rank": 26,
+          "prev": 24,
+          "move": -2,
+          "average": 26.8,
+          "range_best": 25,
+          "range_worst": 30,
+          "desc": "Atlanta lost 26-9 to the Buccaneers in Daniel Jones' first start as Falcons quarterback, the team's fourth starter of the season. Writers say the team has little to build on at the position, though rookie linebacker Kendal Daniels leads it with 106 tackles. The Saints visit next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 25,
+              "prev": 23,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 26,
+              "prev": 25,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 30,
+              "prev": 24,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 26,
+              "prev": 25,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 26,
+              "prev": 24,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 26,
+              "prev": 25,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 29,
+              "prev": 26,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 26,
+              "prev": 25,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "BAL",
+          "name": "Baltimore Ravens",
+          "rank": 25,
+          "prev": 26,
+          "move": 1,
+          "average": 24.1,
+          "range_best": 22,
+          "range_worst": 25,
+          "desc": "Baltimore beat the Browns 23-20 in overtime for its fifth win and moved up a spot. Calais Campbell had three sacks at age 40, and the win means the Ravens no longer threaten the franchise record for fewest wins in a season. A trip to Cincinnati is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 22,
+              "prev": 25,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 25,
+              "prev": 29,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 24,
+              "prev": 27,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 25,
+              "prev": 26,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 24,
+              "prev": 25,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 24,
+              "prev": 24,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 24,
+              "prev": 25,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 25,
+              "prev": 26,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "BUF",
+          "name": "Buffalo Bills",
+          "rank": 1,
+          "prev": 2,
+          "move": 1,
+          "average": 1.5,
+          "range_best": 1,
+          "range_worst": 2,
+          "desc": "Buffalo beat Denver 24-20 to reach 13-2 and match San Francisco for the league's best record. Writers say the road to the Super Bowl on the AFC side now runs through Highmark Stadium, and the Bills are one win from the first-round bye and home-field advantage. They finish at Miami.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 1,
+              "prev": 2,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 1,
+              "prev": 2,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 2,
+              "prev": 2,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 1,
+              "prev": 2,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 2,
+              "prev": 2,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 1,
+              "prev": 2,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 2,
+              "prev": 2,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 2,
+              "prev": 2,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "CAR",
+          "name": "Carolina Panthers",
+          "rank": 11,
+          "prev": 11,
+          "move": 0,
+          "average": 10.5,
+          "range_best": 8,
+          "range_worst": 12,
+          "desc": "Carolina beat the Steelers 16-6, though SI called it one of the Panthers' sloppier games of the last month. They have won six of seven, and receiver Tetairoa McMillan has topped 1,000 yards in each of his first two seasons. A home game against Seattle is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 11,
+              "prev": 11,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 8,
+              "prev": 10,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 12,
+              "prev": 12,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 9,
+              "prev": 12,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 11,
+              "prev": 12,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 10,
+              "prev": 11,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 12,
+              "prev": 11,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 11,
+              "prev": 10,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "CHI",
+          "name": "Chicago Bears",
+          "rank": 3,
+          "prev": 3,
+          "move": 0,
+          "average": 3.2,
+          "range_best": 3,
+          "range_worst": 4,
+          "desc": "Chicago beat Green Bay 21-19 with a stop on a late two-point attempt and clinched a playoff spot at 12-3. Writers say the Bears are in line for back-to-back NFC North titles, and the division comes down to Sunday against the Lions. SI points to Chicago's league-best record against teams that made last year's playoffs.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 3,
+              "prev": 4,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 3,
+              "prev": 3,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 3,
+              "prev": 3,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 3,
+              "prev": 3,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 3,
+              "prev": 3,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 4,
+              "prev": 4,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 3,
+              "prev": 4,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 4,
+              "prev": 4,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals",
+          "rank": 9,
+          "prev": 10,
+          "move": 1,
+          "average": 9.8,
+          "range_best": 7,
+          "range_worst": 13,
+          "desc": "Cincinnati beat the Colts 41-23 to improve to 10-5, and PFT says the AFC North is all but theirs. B/R says the Bengals should be one of the scarier teams in the AFC field given the Joe Burrow, Ja'Marr Chase and Tee Higgins trio. Baltimore visits next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 7,
+              "prev": 8,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 9,
+              "prev": 14,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 13,
+              "prev": 13,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 12,
+              "prev": 13,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 9,
+              "prev": 10,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 9,
+              "prev": 10,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 10,
+              "prev": 12,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 9,
+              "prev": 9,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "CLE",
+          "name": "Cleveland Browns",
+          "rank": 15,
+          "prev": 16,
+          "move": 1,
+          "average": 15.8,
+          "range_best": 15,
+          "range_worst": 18,
+          "desc": "Cleveland lost 23-20 in overtime to the Ravens and fell to 8-7, leaving it on the outside of the playoff picture for now. The Browns are 6-1 at home but 2-6 on the road, and writers question the running game and the Shedeur Sanders situation. Indianapolis visits next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 16,
+              "prev": 16,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 15,
+              "prev": 12,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 18,
+              "prev": 18,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 15,
+              "prev": 15,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 16,
+              "prev": 16,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 15,
+              "prev": 16,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 16,
+              "prev": 16,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 15,
+              "prev": 15,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "DAL",
+          "name": "Dallas Cowboys",
+          "rank": 24,
+          "prev": 23,
+          "move": -1,
+          "average": 23.6,
+          "range_best": 21,
+          "range_worst": 25,
+          "desc": "Dallas lost 30-24 to Jacksonville and is 0-6 against teams with winning records, though USA Today noted the offense kept fighting. Coaching speculation around Brian Schottenheimer and Jerry Jones' comments on hiring keep the focus on the future. The Giants visit next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 23,
+              "prev": 19,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 24,
+              "prev": 22,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 25,
+              "prev": 28,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 24,
+              "prev": 22,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 21,
+              "prev": 21,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 23,
+              "prev": 20,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 25,
+              "prev": 22,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 24,
+              "prev": 22,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "DEN",
+          "name": "Denver Broncos",
+          "rank": 7,
+          "prev": 5,
+          "move": -2,
+          "average": 6.8,
+          "range_best": 5,
+          "range_worst": 11,
+          "desc": "Denver lost 24-20 to Buffalo, ending an 18-game streak of one-score wins, and now looks headed for the No. 2 or No. 3 seed. Writers still call the Broncos an elite team, and receiver Pat Bryant has been their top offensive player in December. A trip to New England is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 5,
+              "prev": 3,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 5,
+              "prev": 4,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 7,
+              "prev": 7,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 5,
+              "prev": 5,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 5,
+              "prev": 5,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 8,
+              "prev": 5,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 11,
+              "prev": 8,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 8,
+              "prev": 5,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "DET",
+          "name": "Detroit Lions",
+          "rank": 4,
+          "prev": 4,
+          "move": 0,
+          "average": 4.4,
+          "range_best": 3,
+          "range_worst": 6,
+          "desc": "Detroit beat the Giants to reach 12-3, though the offense was less dynamic than usual and defensive back Brian Branch was hospitalized with head and back injuries. USA Today called Branch arguably the team's most important player of the past two months. The trip to Chicago now decides the NFC North.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 4,
+              "prev": 5,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 4,
+              "prev": 5,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 6,
+              "prev": 4,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 4,
+              "prev": 4,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 4,
+              "prev": 4,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 3,
+              "prev": 3,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 4,
+              "prev": 3,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 6,
+              "prev": 6,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "GB",
+          "name": "Green Bay Packers",
+          "rank": 14,
+          "prev": 12,
+          "move": -2,
+          "average": 14.1,
+          "range_best": 11,
+          "range_worst": 18,
+          "desc": "Green Bay lost 21-19 to Chicago and is a long shot for the playoffs at 8-7. Writers say Matt LaFleur's job security is in question, and the team is also dealing with the fallout from Zaire Franklin's tackle that injured the Bears' Kyle Monangai. Houston visits next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 13,
+              "prev": 13,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 18,
+              "prev": 16,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 11,
+              "prev": 11,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 13,
+              "prev": 11,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 13,
+              "prev": 13,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 13,
+              "prev": 12,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 14,
+              "prev": 14,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 18,
+              "prev": 17,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "HOU",
+          "name": "Houston Texans",
+          "rank": 22,
+          "prev": 19,
+          "move": -3,
+          "average": 21.9,
+          "range_best": 20,
+          "range_worst": 26,
+          "desc": "Houston beat the Eagles 17-13 but dropped three spots in the consensus, helped by CBS ranking the Texans 26th. Writers describe a season that got away from them, and SI expects a CJ Stroud extension to come. A trip to Green Bay is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 26,
+              "prev": 24,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 22,
+              "prev": 23,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 21,
+              "prev": 21,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 23,
+              "prev": 21,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 20,
+              "prev": 19,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 21,
+              "prev": 19,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 22,
+              "prev": 21,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 20,
+              "prev": 19,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "IND",
+          "name": "Indianapolis Colts",
+          "rank": 27,
+          "prev": 28,
+          "move": 1,
+          "average": 28.2,
+          "range_best": 27,
+          "range_worst": 30,
+          "desc": "Indianapolis lost 41-23 to Cincinnati as Anthony Richardson committed five turnovers, the most by an NFL player in a game in more than a year. Writers say the performance makes it hard to see him as the long-term answer at quarterback. A trip to Cleveland is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 27,
+              "prev": 27,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 28,
+              "prev": 27,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 29,
+              "prev": 30,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 28,
+              "prev": 28,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 30,
+              "prev": 30,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 30,
+              "prev": 29,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 27,
+              "prev": 24,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 27,
+              "prev": 27,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "JAX",
+          "name": "Jacksonville Jaguars",
+          "rank": 5,
+          "prev": 6,
+          "move": 1,
+          "average": 5.9,
+          "range_best": 3,
+          "range_worst": 8,
+          "desc": "Jacksonville beat Dallas 30-24 to improve to 11-4, and B/R credits a strong defense and a ground-based offense for a 3-1 stretch without a 180-yard passing game. USA Today says the Jaguars are dominant at home and could be playing there in January. Washington visits next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 6,
+              "prev": 6,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 6,
+              "prev": 6,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 8,
+              "prev": 8,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 6,
+              "prev": 7,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 7,
+              "prev": 6,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 5,
+              "prev": 8,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 6,
+              "prev": 5,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 3,
+              "prev": 3,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "KC",
+          "name": "Kansas City Chiefs",
+          "rank": 8,
+          "prev": 9,
+          "move": 1,
+          "average": 7.0,
+          "range_best": 5,
+          "range_worst": 10,
+          "desc": "Kansas City beat San Francisco 20-9, holding the league's top scoring offense to nine points. Writers credit defensive coordinator Steve Spagnuolo, and the Chiefs rise a spot in the consensus. A trip to the Chargers is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 8,
+              "prev": 10,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 10,
+              "prev": 15,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 5,
+              "prev": 9,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 8,
+              "prev": 10,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 6,
+              "prev": 8,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 7,
+              "prev": 6,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 7,
+              "prev": 10,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 5,
+              "prev": 7,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "LAC",
+          "name": "Los Angeles Chargers",
+          "rank": 31,
+          "prev": 31,
+          "move": 0,
+          "average": 29.6,
+          "range_best": 27,
+          "range_worst": 31,
+          "desc": "The Chargers beat the Dolphins 22-20 to move to 3-12 and hold at No. 31. Writers say the team has played better since parting ways with offensive coordinator Mike McDaniel, with Quentin Johnston averaging 77.3 receiving yards over three weeks. Kansas City visits next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 29,
+              "prev": 31,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 31,
+              "prev": 31,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 27,
+              "prev": 26,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 31,
+              "prev": 31,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 31,
+              "prev": 31,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 27,
+              "prev": 31,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 31,
+              "prev": 31,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 30,
+              "prev": 31,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "LAR",
+          "name": "Los Angeles Rams",
+          "rank": 12,
+          "prev": 13,
+          "move": 1,
+          "average": 12.5,
+          "range_best": 8,
+          "range_worst": 17,
+          "desc": "The Rams lost 20-13 to Seattle and have only a slim chance at the playoffs at 8-7, needing to win out and get help. Opinions are split, with SI still calling them one of the league's eight best teams and Kalshi at No. 17. A trip to Tampa Bay is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 12,
+              "prev": 12,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 13,
+              "prev": 9,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 10,
+              "prev": 10,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 14,
+              "prev": 16,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 12,
+              "prev": 11,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 14,
+              "prev": 14,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 8,
+              "prev": 9,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 17,
+              "prev": 16,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "LV",
+          "name": "Las Vegas Raiders",
+          "rank": 20,
+          "prev": 20,
+          "move": 0,
+          "average": 20.2,
+          "range_best": 16,
+          "range_worst": 23,
+          "desc": "Las Vegas beat the Titans 16-10, and writers liked that Ashton Jeanty got going in the run game. Rookie Fernando Mendoza has shown growth each week since taking over as the starter in November. The Raiders visit Arizona next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 21,
+              "prev": 22,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 21,
+              "prev": 21,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 16,
+              "prev": 17,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 19,
+              "prev": 19,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 23,
+              "prev": 23,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 20,
+              "prev": 21,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 19,
+              "prev": 19,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 23,
+              "prev": 23,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "MIA",
+          "name": "Miami Dolphins",
+          "rank": 32,
+          "prev": 32,
+          "move": 0,
+          "average": 32.0,
+          "range_best": 32,
+          "range_worst": 32,
+          "desc": "Miami lost 22-20 to the Chargers and holds No. 32 in all eight lists at 1-14. USA Today says the first pick in next year's draft is all but secured. Rookie receiver Caleb Douglas had eight catches for 180 yards, and Buffalo visits next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 32,
+              "prev": 32,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 32,
+              "prev": 32,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 32,
+              "prev": 32,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 32,
+              "prev": 32,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 32,
+              "prev": 32,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 32,
+              "prev": 32,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 32,
+              "prev": 32,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 32,
+              "prev": 32,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "MIN",
+          "name": "Minnesota Vikings",
+          "rank": 10,
+          "prev": 7,
+          "move": -3,
+          "average": 10.0,
+          "range_best": 9,
+          "range_worst": 11,
+          "desc": "Minnesota lost 17-10 to Washington and dropped three spots after back-to-back home losses at 10-5. B/R says the offense is sloppy and conservative and the run defense gave up 218 yards. Quarterback play under Kirk Cousins is the main concern, and a trip to the Jets is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 10,
+              "prev": 7,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 11,
+              "prev": 7,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 9,
+              "prev": 6,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 10,
+              "prev": 6,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 10,
+              "prev": 7,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 11,
+              "prev": 9,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 9,
+              "prev": 7,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 10,
+              "prev": 8,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "NE",
+          "name": "New England Patriots",
+          "rank": 16,
+          "prev": 15,
+          "move": -1,
+          "average": 16.0,
+          "range_best": 12,
+          "range_worst": 19,
+          "desc": "New England lost 34-0 to the Jets and slid a spot, with CBS calling it an embarrassment a week after the win over the Chiefs. Drake Maye is at least a week from practicing. The Patriots would still be the No. 7 seed if the season ended today, and Denver visits next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 14,
+              "prev": 14,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 16,
+              "prev": 13,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 19,
+              "prev": 14,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 17,
+              "prev": 14,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 15,
+              "prev": 15,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 17,
+              "prev": 17,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 18,
+              "prev": 13,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 12,
+              "prev": 13,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "NO",
+          "name": "New Orleans Saints",
+          "rank": 23,
+          "prev": 25,
+          "move": 2,
+          "average": 23.2,
+          "range_best": 22,
+          "range_worst": 25,
+          "desc": "New Orleans beat Arizona 41-16 behind Spencer Rattler and has won back-to-back games for the first time with him at quarterback. USA Today notes the Saints have trailed in all 32 games coached by Kellen Moore. A trip to Atlanta is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 24,
+              "prev": 26,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 23,
+              "prev": 26,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 22,
+              "prev": 22,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 22,
+              "prev": 23,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 25,
+              "prev": 27,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 25,
+              "prev": 28,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 23,
+              "prev": 28,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 22,
+              "prev": 24,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "NYG",
+          "name": "New York Giants",
+          "rank": 13,
+          "prev": 13,
+          "move": 0,
+          "average": 13.1,
+          "range_best": 11,
+          "range_worst": 15,
+          "desc": "The Giants lost to the Lions on Monday night, and quarterback J.J. McCarthy broke his thumb in the game. Writers question whether Jameis Winston can hold off the Commanders over the final two weeks. A trip to Dallas is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 15,
+              "prev": 15,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 12,
+              "prev": 11,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 15,
+              "prev": 16,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 11,
+              "prev": 9,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 14,
+              "prev": 14,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 12,
+              "prev": 13,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 13,
+              "prev": 15,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 13,
+              "prev": 12,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "NYJ",
+          "name": "New York Jets",
+          "rank": 19,
+          "prev": 21,
+          "move": 2,
+          "average": 18.1,
+          "range_best": 14,
+          "range_worst": 21,
+          "desc": "The Jets beat the Patriots 34-0 and have won four of five, outscoring opponents 69-14 over the past two weeks. USA Today says they are better than the AFC teams fighting for the last wild-card spots, and CBS expects Aaron Glenn back as coach. Minnesota visits next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 19,
+              "prev": 21,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 14,
+              "prev": 18,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 17,
+              "prev": 19,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 21,
+              "prev": 24,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 19,
+              "prev": 20,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 19,
+              "prev": 22,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 17,
+              "prev": 18,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 19,
+              "prev": 21,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "PHI",
+          "name": "Philadelphia Eagles",
+          "rank": 27,
+          "prev": 27,
+          "move": 0,
+          "average": 28.2,
+          "range_best": 26,
+          "range_worst": 31,
+          "desc": "Philadelphia lost 17-13 to Houston at 4-11, with B/R saying injuries piled up after a 2-0 start. The Nick Sirianni and Zach Ertz feud is a talking point. A trip to San Francisco is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 28,
+              "prev": 28,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 30,
+              "prev": 30,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 31,
+              "prev": 31,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 27,
+              "prev": 27,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 27,
+              "prev": 26,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 29,
+              "prev": 26,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 26,
+              "prev": 29,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 28,
+              "prev": 28,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "PIT",
+          "name": "Pittsburgh Steelers",
+          "rank": 18,
+          "prev": 17,
+          "move": -1,
+          "average": 18.0,
+          "range_best": 14,
+          "range_worst": 21,
+          "desc": "Pittsburgh lost 16-6 to Carolina and was fortunate that the Browns and Patriots also lost. USA Today says the offense is averaging a league-worst 13.6 points per game since Aaron Rodgers was released, and Mike McCarthy's hold on the job looks shaky. A trip to Tennessee is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 18,
+              "prev": 17,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 19,
+              "prev": 17,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 20,
+              "prev": 20,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 18,
+              "prev": 17,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 18,
+              "prev": 17,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 16,
+              "prev": 15,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 21,
+              "prev": 20,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 14,
+              "prev": 14,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "SEA",
+          "name": "Seattle Seahawks",
+          "rank": 6,
+          "prev": 8,
+          "move": 2,
+          "average": 6.6,
+          "range_best": 4,
+          "range_worst": 9,
+          "desc": "Seattle beat the Rams 20-13 for its fourth straight win, and writers say Sam Darnold is playing like last year's version. The league's top-ranked defense has not allowed a 100-yard rusher in 44 games, and CBS's Pete Prisco calls the Seahawks one of the most dangerous teams in the field. A trip to Carolina is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 9,
+              "prev": 9,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 7,
+              "prev": 8,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 4,
+              "prev": 5,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 7,
+              "prev": 8,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 8,
+              "prev": 9,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 6,
+              "prev": 7,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 5,
+              "prev": 6,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 7,
+              "prev": 11,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "SF",
+          "name": "San Francisco 49ers",
+          "rank": 1,
+          "prev": 1,
+          "move": 0,
+          "average": 1.5,
+          "range_best": 1,
+          "range_worst": 2,
+          "desc": "San Francisco lost 20-9 at Kansas City, a result writers largely explain away by the weather, the torn-up field and a banged-up receiver group. The 49ers share No. 1 with Buffalo after PFT, Fox, B/R and CBS moved them to No. 2. Philadelphia visits next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 2,
+              "prev": 1,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 2,
+              "prev": 1,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 1,
+              "prev": 1,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 2,
+              "prev": 1,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 1,
+              "prev": 1,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 2,
+              "prev": 1,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 1,
+              "prev": 1,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 1,
+              "prev": 1,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "TB",
+          "name": "Tampa Bay Buccaneers",
+          "rank": 21,
+          "prev": 22,
+          "move": 1,
+          "average": 21.0,
+          "range_best": 20,
+          "range_worst": 23,
+          "desc": "Tampa Bay beat the Falcons 26-9, but rookie linebacker Josiah Trotter tore his ACL. Running back Sean Tucker has 222 yards and three touchdowns since taking over as the lead back. The Rams visit next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 20,
+              "prev": 20,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 20,
+              "prev": 20,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 23,
+              "prev": 23,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 20,
+              "prev": 20,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 22,
+              "prev": 22,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 22,
+              "prev": 23,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 20,
+              "prev": 27,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 21,
+              "prev": 20,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "TEN",
+          "name": "Tennessee Titans",
+          "rank": 29,
+          "prev": 29,
+          "move": 0,
+          "average": 28.6,
+          "range_best": 27,
+          "range_worst": 30,
+          "desc": "Tennessee lost 16-10 to the Raiders, with B/R noting that this year's No. 1 pick, Raiders rookie Fernando Mendoza, outplayed last year's, Cam Ward. Rookie receiver Carnell Tate leads all rookies with 932 receiving yards. Pittsburgh visits next, and a win could jeopardize the No. 2 pick in the draft order.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 30,
+              "prev": 29,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 27,
+              "prev": 24,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 28,
+              "prev": 29,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 29,
+              "prev": 29,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 28,
+              "prev": 29,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 28,
+              "prev": 27,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 30,
+              "prev": 23,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 29,
+              "prev": 29,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        },
+        {
+          "abbr": "WAS",
+          "name": "Washington Commanders",
+          "rank": 17,
+          "prev": 18,
+          "move": 1,
+          "average": 16.2,
+          "range_best": 14,
+          "range_worst": 18,
+          "desc": "Washington beat the Vikings 17-10 and is still alive at 7-7-1. A league-leading +13 turnover margin and a Sonny Styles interception that set up a tying touchdown have kept the postseason hopes going. A trip to Jacksonville is next.",
+          "outlets": [
+            {
+              "name": "CBS Sports",
+              "rank": 17,
+              "prev": 18,
+              "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+            },
+            {
+              "name": "ProFootballTalk",
+              "rank": 17,
+              "prev": 19,
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+            },
+            {
+              "name": "USA Today",
+              "rank": 14,
+              "prev": 15,
+              "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-17-132619327.html"
+            },
+            {
+              "name": "Fox Sports",
+              "rank": 16,
+              "prev": 18,
+              "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+            },
+            {
+              "name": "ESPN",
+              "rank": 17,
+              "prev": 18,
+              "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+            },
+            {
+              "name": "Bleacher Report",
+              "rank": 18,
+              "prev": 18,
+              "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
+            },
+            {
+              "name": "Sports Illustrated",
+              "rank": 15,
+              "prev": 17,
+              "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+            },
+            {
+              "name": "Kalshi",
+              "rank": 16,
+              "prev": 18,
+              "url": "https://kalshi.com/nfl/power-rankings"
+            }
+          ]
+        }
+      ]
     }
   }
 }

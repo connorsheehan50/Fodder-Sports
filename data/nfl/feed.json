@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-28T22:29:00Z",
+  "updated": "2026-12-29T17:45:00Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "rankings-w17",
+      "type": "rankings",
+      "date": "Dec. 29",
+      "teams": [],
+      "teams_full": [],
+      "title": "Week 17 Power Rankings: Bills and 49ers Share No. 1, Vikings and Texans Slide Three Spots",
+      "desc": "The Bills and 49ers tie for No. 1 after four outlets flipped San Francisco to No. 2 following its loss in Kansas City. The Vikings and Texans each fall three spots, while the Seahawks, Jets and Saints each climb two.",
+      "url": "/nfl/power-rankings.html",
+      "because": null
+    },
     {
       "id": "recap-tb-atl-w16",
       "type": "recap",
@@ -759,7 +770,7 @@
       "teams_full": [],
       "title": "Week 16 Power Rankings: 49ers Hold No. 1, Bills Pass Bears for No. 2, Panthers Jump Four Spots",
       "desc": "The 49ers hold No. 1 for another week, and the Bills pass the Bears for No. 2. The Panthers jump four spots after beating the Bengals, while the Browns and Steelers each fall five.",
-      "url": "/nfl/power-rankings.html",
+      "url": "/nfl/power-rankings-w16.html",
       "because": null
     },
     {
