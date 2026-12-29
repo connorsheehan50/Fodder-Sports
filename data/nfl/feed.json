@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-29T17:45:00Z",
+  "updated": "2026-12-29T21:50:40Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-nyg-det-w16",
+      "type": "recap",
+      "date": "Dec. 28",
+      "teams": [
+        "NYG",
+        "DET"
+      ],
+      "teams_full": [
+        "New York Giants",
+        "Detroit Lions"
+      ],
+      "title": "Lions 17, Giants 10: Lions Survive Three Fumbles and a Giants Rally",
+      "desc": "Two Detroit touchdowns before halftime and two failed Giants fourth-down tries decided it, even after two Lions fumbles let New York pull within four.",
+      "url": "/nfl/pages/giants-at-lions-recap-w16.html",
+      "because": null
+    },
     {
       "id": "rankings-w17",
       "type": "rankings",
