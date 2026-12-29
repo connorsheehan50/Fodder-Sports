@@ -1,6 +1,159 @@
 {
- "updated": "2026-12-29T17:27:49Z",
+ "updated": "2026-12-29T19:32:47Z",
  "items": [
+  {
+   "id": "preview-phi-sac-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "PHI",
+    "SAC"
+   ],
+   "teams_full": [
+    "Philadelphia 76ers",
+    "Sacramento Kings"
+   ],
+   "title": "76ers at Kings",
+   "desc": "Philadelphia looks for a third straight win at Sacramento, where the 4-26 Kings have the league's worst record, with LeBron James and Joel Embiid both listed as questionable.",
+   "url": "/nba/pages/76ers-at-kings-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-mil-okc-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "MIL",
+    "OKC"
+   ],
+   "teams_full": [
+    "Milwaukee Bucks",
+    "Oklahoma City Thunder"
+   ],
+   "title": "Milwaukee Bucks at Oklahoma City Thunder",
+   "desc": "Milwaukee brings a 10-game losing streak into Oklahoma City, where the Thunder, riding a three-game winning streak, try to keep rolling without several starters.",
+   "url": "/nba/pages/bucks-at-thunder-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-chi-atl-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "CHI",
+    "ATL"
+   ],
+   "teams_full": [
+    "Chicago Bulls",
+    "Atlanta Hawks"
+   ],
+   "title": "Bulls at Hawks",
+   "desc": "Chicago opens a back-to-back at Atlanta with rookie Caleb Wilson back on a minutes limit, while the Hawks try to stay afloat without Jalen Johnson.",
+   "url": "/nba/pages/bulls-at-hawks-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-lac-ind-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "LAC",
+    "IND"
+   ],
+   "teams_full": [
+    "LA Clippers",
+    "Indiana Pacers"
+   ],
+   "title": "Clippers at Pacers",
+   "desc": "The Clippers, 1-9 over their last 10, visit a Pacers team missing Tyrese Haliburton, with Darius Garland's status uncertain.",
+   "url": "/nba/pages/clippers-at-pacers-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-mia-dal-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "MIA",
+    "DAL"
+   ],
+   "teams_full": [
+    "Miami Heat",
+    "Dallas Mavericks"
+   ],
+   "title": "Heat at Mavericks",
+   "desc": "Miami comes in on a three-game losing streak looking to steady its defense, while Dallas, riding a four-game winning streak behind Cooper Flagg, looks to keep its momentum going.",
+   "url": "/nba/pages/heat-at-mavericks-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-orl-cha-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "ORL",
+    "CHA"
+   ],
+   "teams_full": [
+    "Orlando Magic",
+    "Charlotte Hornets"
+   ],
+   "title": "Magic at Hornets",
+   "desc": "The Magic visit a Hornets team that has won eight of its last nine, with Paolo Banchero and Franz Wagner still out for Orlando.",
+   "url": "/nba/pages/magic-at-hornets-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-bkn-por-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "BKN",
+    "POR"
+   ],
+   "teams_full": [
+    "Brooklyn Nets",
+    "Portland Trail Blazers"
+   ],
+   "title": "Nets at Trail Blazers",
+   "desc": "Brooklyn visits Portland on Tuesday, Dec. 29, hoping to repeat its 112-95 win from Dec. 21, while the Blazers, on a four-game losing streak, wait on Damian Lillard's return.",
+   "url": "/nba/pages/nets-at-trail-blazers-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-hou-lal-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "HOU",
+    "LAL"
+   ],
+   "teams_full": [
+    "Houston Rockets",
+    "Los Angeles Lakers"
+   ],
+   "title": "Rockets at Lakers",
+   "desc": "Houston, 22-9 and the third seed in the West, visits Los Angeles, 24-8 and the second seed, as the Lakers look to bounce back from back-to-back losses with Luka Doncic's status still in question.",
+   "url": "/nba/pages/rockets-at-lakers-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-sa-mem-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "SA",
+    "MEM"
+   ],
+   "teams_full": [
+    "San Antonio Spurs",
+    "Memphis Grizzlies"
+   ],
+   "title": "Spurs at Grizzlies",
+   "desc": "San Antonio, on a five-game winning streak with the league's best record and Victor Wembanyama's status uncertain, visits a Memphis team that has climbed to fourth in the West without Ty Jerome.",
+   "url": "/nba/pages/spurs-at-grizzlies-20261229.html",
+   "because": null
+  },
   {
    "id": "recap-cle-bos-20261228",
    "type": "recap",

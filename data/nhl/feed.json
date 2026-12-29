@@ -1,6 +1,193 @@
 {
- "updated": "2026-12-29T17:27:49Z",
+ "updated": "2026-12-29T19:32:47Z",
  "items": [
+  {
+   "id": "preview-cbj-mtl-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "CBJ",
+    "MTL"
+   ],
+   "teams_full": [
+    "Columbus Blue Jackets",
+    "Montreal Canadiens"
+   ],
+   "title": "Blue Jackets at Canadiens",
+   "desc": "Columbus visits a Montreal team missing Dylan Larkin, Juraj Slafkovsky and Ivan Demidov, while the Canadiens try to hold their place in a tight Eastern Conference race.",
+   "url": "/nhl/pages/blue-jackets-at-canadiens-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-stl-col-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "STL",
+    "COL"
+   ],
+   "teams_full": [
+    "St. Louis Blues",
+    "Colorado Avalanche"
+   ],
+   "title": "Blues at Avalanche",
+   "desc": "St. Louis visits Colorado with the Central Division race tight, and the Avalanche must steady their goaltending without Mackenzie Blackwood.",
+   "url": "/nhl/pages/blues-at-avalanche-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-nj-utah-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "NJ",
+    "UTA"
+   ],
+   "teams_full": [
+    "New Jersey Devils",
+    "Utah Mammoth"
+   ],
+   "title": "Devils at Mammoth",
+   "desc": "New Jersey and Utah both arrive on losing skids, with the Devils trying to snap a four-game slide and the Mammoth looking to end a three-game one.",
+   "url": "/nhl/pages/devils-at-mammoth-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-phi-sea-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "PHI",
+    "SEA"
+   ],
+   "teams_full": [
+    "Philadelphia Flyers",
+    "Seattle Kraken"
+   ],
+   "title": "Flyers at Kraken",
+   "desc": "Philadelphia and Seattle both arrive off losses, with the Flyers looking to bounce back from Chicago and the Kraken hoping to end a four-game slide.",
+   "url": "/nhl/pages/flyers-at-kraken-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-vgk-chi-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "VGK",
+    "CHI"
+   ],
+   "teams_full": [
+    "Vegas Golden Knights",
+    "Chicago Blackhawks"
+   ],
+   "title": "Golden Knights at Blackhawks",
+   "desc": "Vegas wants to finish close games after a run of overtime and shootout losses, while Chicago looks to build on a 3-1 win over Philadelphia with Patrick Kane back in the lineup.",
+   "url": "/nhl/pages/golden-knights-at-blackhawks-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-car-pit-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "CAR",
+    "PIT"
+   ],
+   "teams_full": [
+    "Carolina Hurricanes",
+    "Pittsburgh Penguins"
+   ],
+   "title": "Hurricanes at Penguins",
+   "desc": "Carolina, 29-6-3 and playing the second half of a back-to-back, visits a Pittsburgh team that is trying to get Evgeni Malkin back into the lineup and salvage a rough season.",
+   "url": "/nhl/pages/hurricanes-at-penguins-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-tor-ana-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "TOR",
+    "ANA"
+   ],
+   "teams_full": [
+    "Toronto Maple Leafs",
+    "Anaheim Ducks"
+   ],
+   "title": "Maple Leafs at Ducks",
+   "desc": "Toronto, 12-21-7 and last in the Atlantic Division, opens the Gerard Gallant era in Anaheim, where the Ducks, 19-18-3, are trying to climb back into the playoff bubble.",
+   "url": "/nhl/pages/maple-leafs-at-ducks-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-nsh-tb-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "NSH",
+    "TB"
+   ],
+   "teams_full": [
+    "Nashville Predators",
+    "Tampa Bay Lightning"
+   ],
+   "title": "Predators at Lightning",
+   "desc": "Nashville visits Tampa Bay with Steven Stamkos back in his old building, while the Lightning try to hold their wild-card spot without leading scorer Jake Guentzel.",
+   "url": "/nhl/pages/predators-at-lightning-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-det-nyr-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "DET",
+    "NYR"
+   ],
+   "teams_full": [
+    "Detroit Red Wings",
+    "New York Rangers"
+   ],
+   "title": "Red Wings at Rangers",
+   "desc": "Detroit closes a three-game road trip at Madison Square Garden, where the Rangers look to keep their playoff push going with Alexis Lafreniere on a long point streak.",
+   "url": "/nhl/pages/red-wings-at-rangers-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-sj-cgy-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "SJ",
+    "CGY"
+   ],
+   "teams_full": [
+    "San Jose Sharks",
+    "Calgary Flames"
+   ],
+   "title": "Sharks at Flames",
+   "desc": "San Jose arrives on a seven-game winning streak built around Macklin Celebrini's record point run, while Calgary looks to build on its Boxing Day win with Dustin Wolf in goal and Kevin Bahl and Zayne Parekh out.",
+   "url": "/nhl/pages/sharks-at-flames-20261229.html",
+   "because": null
+  },
+  {
+   "id": "preview-dal-ott-20261229",
+   "type": "preview",
+   "date": "Dec. 29",
+   "teams": [
+    "DAL",
+    "OTT"
+   ],
+   "teams_full": [
+    "Dallas Stars",
+    "Ottawa Senators"
+   ],
+   "title": "Dallas Stars at Ottawa Senators",
+   "desc": "Dallas visits Ottawa with several forwards out, while the Senators, first in the Atlantic, try to avoid their usual post-Christmas letdown.",
+   "url": "/nhl/pages/stars-at-senators-20261229.html",
+   "because": null
+  },
   {
    "id": "recap-vgk-min-20261228",
    "type": "recap",
