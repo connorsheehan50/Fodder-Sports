@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:32:47Z",
+ "updated": "2026-12-30T17:29:06Z",
  "items": [
   {
    "id": "preview-phi-sac-20261229",
@@ -3314,6 +3314,159 @@
    "title": "Wizards at Nets",
    "desc": "The 10-18 Wizards, fresh off beating the Knicks without Anthony Davis, visit a 9-18 Nets team that is 2-10 at Barclays Center and chasing a play-in spot.",
    "url": "/nba/pages/wizards-at-nets-20261220.html",
+   "because": null
+  },
+  {
+   "id": "recap-phi-sac-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "PHI",
+    "SAC"
+   ],
+   "teams_full": [
+    "Philadelphia 76ers",
+    "Sacramento Kings"
+   ],
+   "title": "76ers 128, Kings 85: LeBron James Triple-Double Powers a 43-Point Rout",
+   "desc": "Philadelphia rolled past Sacramento 128-85 at Golden 1 Center, with all five starters in double figures and LeBron James posting the fastest triple-double of his career, while the Kings fell to 4-27.",
+   "url": "/nba/pages/76ers-at-kings-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-mil-okc-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "MIL",
+    "OKC"
+   ],
+   "teams_full": [
+    "Milwaukee Bucks",
+    "Oklahoma City Thunder"
+   ],
+   "title": "Thunder 116, Bucks 104: Gilgeous-Alexander Scores 40 in His Return From Injury",
+   "desc": "Oklahoma City beat Milwaukee 116-104 at Paycom Center as Shai Gilgeous-Alexander returned from a sprained ankle with 40 points, and the Bucks lost their 11th straight game.",
+   "url": "/nba/pages/bucks-at-thunder-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-chi-atl-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "CHI",
+    "ATL"
+   ],
+   "teams_full": [
+    "Chicago Bulls",
+    "Atlanta Hawks"
+   ],
+   "title": "Hawks 112, Bulls 111: Alexander-Walker's Fourth Quarter Holds Off Powell's Rally",
+   "desc": "Atlanta snapped a two-game skid on Nickeil Alexander-Walker's fourth quarter, while Chicago fell short despite a late run from Norman Powell.",
+   "url": "/nba/pages/bulls-at-hawks-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-lac-ind-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "LAC",
+    "IND"
+   ],
+   "teams_full": [
+    "LA Clippers",
+    "Indiana Pacers"
+   ],
+   "title": "Pacers 120, Clippers 118: Oubre's Late Three Completes a 23-Point Comeback",
+   "desc": "Indiana erased a 23-point second-half deficit on Kelly Oubre Jr.'s late three, beating the Clippers 120-118 and stretching Los Angeles's losing streak to three.",
+   "url": "/nba/pages/clippers-at-pacers-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-mia-dal-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "MIA",
+    "DAL"
+   ],
+   "teams_full": [
+    "Miami Heat",
+    "Dallas Mavericks"
+   ],
+   "title": "Mavericks 115, Heat 99: Cooper Flagg Triple-Double Powers Dallas Past Miami",
+   "desc": "Cooper Flagg's 39-point triple-double carried the Mavericks past the Heat 115-99, handing Miami its fourth straight loss while Dallas extended its winning streak to five.",
+   "url": "/nba/pages/heat-at-mavericks-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-orl-cha-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "ORL",
+    "CHA"
+   ],
+   "teams_full": [
+    "Orlando Magic",
+    "Charlotte Hornets"
+   ],
+   "title": "Hornets 102, Magic 79: Charlotte Pulls Away in the Third and Holds Orlando to 13% From Three",
+   "desc": "Charlotte outscored Orlando 29-16 in the third quarter to win 102-79 and extend its winning streak to five, while the Magic fell to 17-15 without Paolo Banchero and Franz Wagner.",
+   "url": "/nba/pages/magic-at-hornets-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-bkn-por-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "BKN",
+    "POR"
+   ],
+   "teams_full": [
+    "Brooklyn Nets",
+    "Portland Trail Blazers"
+   ],
+   "title": "Trail Blazers 132, Nets 118: Lillard Returns and Avdija Scores 34",
+   "desc": "Damian Lillard returned from a 14-game absence to help the Portland Trail Blazers beat the Brooklyn Nets 132-118, while Brooklyn's three-point shooting kept the Nets close until the final minutes.",
+   "url": "/nba/pages/nets-at-trail-blazers-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-hou-lal-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "HOU",
+    "LAL"
+   ],
+   "teams_full": [
+    "Houston Rockets",
+    "Los Angeles Lakers"
+   ],
+   "title": "Lakers 131, Rockets 113: Doncic Scores 40 in His Return",
+   "desc": "Luka Doncic returned from a two-game absence with 40 points to lead the Lakers past the Rockets 131-113, and Houston dropped its second straight game.",
+   "url": "/nba/pages/rockets-at-lakers-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-sa-mem-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "SA",
+    "MEM"
+   ],
+   "teams_full": [
+    "San Antonio Spurs",
+    "Memphis Grizzlies"
+   ],
+   "title": "Spurs 123, Grizzlies 104: Wembanyama and a Dominant First Half Settle It",
+   "desc": "Without De'Aaron Fox and Keldon Johnson, the Spurs beat the Grizzlies for their sixth straight win, with Victor Wembanyama back from an ankle sprain and leading the way.",
+   "url": "/nba/pages/spurs-at-grizzlies-recap-20261229.html",
    "because": null
   }
  ]

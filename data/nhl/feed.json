@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:32:47Z",
+ "updated": "2026-12-30T17:29:06Z",
  "items": [
   {
    "id": "preview-cbj-mtl-20261229",
@@ -3008,6 +3008,193 @@
    "title": "Stars at Jets",
    "desc": "Dallas looks to snap a three-game skid and protect its spot in a crowded Central race, while Winnipeg tries to sweep the back-to-back and keep pace in the Western wild-card chase.",
    "url": "/nhl/pages/stars-at-jets-20261220.html",
+   "because": null
+  },
+  {
+   "id": "recap-cbj-mtl-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "CBJ",
+    "MTL"
+   ],
+   "teams_full": [
+    "Columbus Blue Jackets",
+    "Montreal Canadiens"
+   ],
+   "title": "Blue Jackets 4, Canadiens 3: Jack Williams's First Career Goal Wins It",
+   "desc": "The Blue Jackets held off a late Canadiens push at the Bell Centre, ending Montreal's eight-game point streak, with rookie Jack Williams scoring the winner.",
+   "url": "/nhl/pages/blue-jackets-at-canadiens-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-stl-col-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "STL",
+    "COL"
+   ],
+   "teams_full": [
+    "St. Louis Blues",
+    "Colorado Avalanche"
+   ],
+   "title": "Avalanche 5, Blues 3: Makar's Late Goal Gives Colorado the Win Over St. Louis",
+   "desc": "The Avalanche beat the Blues 5-3 at Ball Arena with two power-play goals, a third-period push from Nathan MacKinnon and Cale Makar, and an empty-net goal from Martin Necas, while St. Louis lost its second straight game and fell out of the second wild card spot in the West.",
+   "url": "/nhl/pages/blues-at-avalanche-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-nj-utah-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "NJ",
+    "UTA"
+   ],
+   "teams_full": [
+    "New Jersey Devils",
+    "Utah Mammoth"
+   ],
+   "title": "Mammoth 5, Devils 2: Utah Scores Four Third-Period Goals to Beat New Jersey",
+   "desc": "Utah rallied from a 2-1 deficit with four third-period goals to beat the Devils 5-2 at Delta Center, extending New Jersey's losing streak to five games, while rookie defenseman Anton Silaev left the game with an injury in the first period.",
+   "url": "/nhl/pages/devils-at-mammoth-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-phi-sea-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "PHI",
+    "SEA"
+   ],
+   "teams_full": [
+    "Philadelphia Flyers",
+    "Seattle Kraken"
+   ],
+   "title": "Kraken 3, Flyers 1: Grubauer Shines as Seattle Ends Skid",
+   "desc": "Seattle beat Philadelphia 3-1 behind Philipp Grubauer's 24 saves, and the Flyers closed the calendar year on a three-game losing streak after a flat effort on their Pacific road stop.",
+   "url": "/nhl/pages/flyers-at-kraken-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-vgk-chi-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "VGK",
+    "CHI"
+   ],
+   "teams_full": [
+    "Vegas Golden Knights",
+    "Chicago Blackhawks"
+   ],
+   "title": "Golden Knights 5, Blackhawks 2: Shorthanded Goals Sink Chicago",
+   "desc": "The Golden Knights broke a 2-2 tie with two shorthanded goals in the third period to beat the Blackhawks 5-2, a late power-play collapse that cost Chicago a game it had controlled for long stretches.",
+   "url": "/nhl/pages/golden-knights-at-blackhawks-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-car-pit-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "CAR",
+    "PIT"
+   ],
+   "teams_full": [
+    "Carolina Hurricanes",
+    "Pittsburgh Penguins"
+   ],
+   "title": "Hurricanes 7, Penguins 4: Carolina's Third Period Holds Off Pittsburgh's Comeback",
+   "desc": "Carolina's third-period surge broke a 4-4 tie and sealed a 7-4 win over Pittsburgh, moving the Hurricanes to 30 wins and leaving the Penguins on a three-game losing streak.",
+   "url": "/nhl/pages/hurricanes-at-penguins-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-tor-ana-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "TOR",
+    "ANA"
+   ],
+   "teams_full": [
+    "Toronto Maple Leafs",
+    "Anaheim Ducks"
+   ],
+   "title": "Maple Leafs 5, Ducks 2: Gallant's Debut Sparks Toronto Win",
+   "desc": "Gerard Gallant's first game as Toronto's interim coach produced a 5-2 win over Anaheim that snapped the Maple Leafs' seven-game losing streak.",
+   "url": "/nhl/pages/maple-leafs-at-ducks-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-nsh-tb-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "NSH",
+    "TB"
+   ],
+   "teams_full": [
+    "Nashville Predators",
+    "Tampa Bay Lightning"
+   ],
+   "title": "Predators 5, Lightning 4: Forsberg Ties It, Then Wins It in a Shootout",
+   "desc": "Filip Forsberg scored the tying goal with two seconds left in regulation and the shootout winner, as the Predators beat the Lightning in Tampa.",
+   "url": "/nhl/pages/predators-at-lightning-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-det-nyr-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "DET",
+    "NYR"
+   ],
+   "teams_full": [
+    "Detroit Red Wings",
+    "New York Rangers"
+   ],
+   "title": "Rangers 5, Red Wings 4: Tarasenko and the Third Line Carry New York Past Detroit",
+   "desc": "Vladimir Tarasenko scored twice and the Rangers' third line dominated, as New York held off a late Detroit push for a 5-4 win over the Red Wings.",
+   "url": "/nhl/pages/red-wings-at-rangers-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-sj-cgy-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "SJ",
+    "CGY"
+   ],
+   "teams_full": [
+    "San Jose Sharks",
+    "Calgary Flames"
+   ],
+   "title": "Flames 5, Sharks 1: Calgary Ends San Jose's Seven-Game Streak",
+   "desc": "Calgary's fast start and four-for-four penalty kill ended the Sharks' seven-game winning streak, and Ty Dellandrea's ejection in the second period added a costly moment for San Jose.",
+   "url": "/nhl/pages/sharks-at-flames-recap-20261229.html",
+   "because": null
+  },
+  {
+   "id": "recap-dal-ott-20261229",
+   "type": "recap",
+   "date": "Dec. 29",
+   "teams": [
+    "DAL",
+    "OTT"
+   ],
+   "teams_full": [
+    "Dallas Stars",
+    "Ottawa Senators"
+   ],
+   "title": "Senators 5, Stars 2: Four First-Period Goals Power Ottawa Past Dallas",
+   "desc": "Ottawa's four-goal first period and Claude Giroux's 800th career assist carried the Senators past a Dallas team missing several key forwards.",
+   "url": "/nhl/pages/stars-at-senators-recap-20261229.html",
    "because": null
   }
  ]
