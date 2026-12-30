@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "ravens-at-bengals-w17",
+      "type": "preview",
+      "date": "Thu, Dec. 31 · 8:15 PM ET",
+      "teams": [
+        "BAL",
+        "CIN"
+      ],
+      "teams_full": [
+        "Baltimore Ravens",
+        "Cincinnati Bengals"
+      ],
+      "title": "#25 Baltimore at #9 Cincinnati",
+      "desc": "Bengals can clinch the AFC North on New Year's Eve against a Ravens team that has stopped losing, if not yet stopped hurting",
+      "url": "/nfl/pages/ravens-at-bengals-w17.html",
+      "because": null
+    },
+    {
       "id": "recap-nyg-det-w16",
       "type": "recap",
       "date": "Dec. 28",
