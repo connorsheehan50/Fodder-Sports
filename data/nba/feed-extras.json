@@ -1,6 +1,141 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "preview-ny-phx-20261231": {
+      "tone": [
+        {
+          "team": "NY",
+          "short": "Knicks",
+          "color": "#1d428a",
+          "home": {
+            "city": "New York",
+            "s": -0.17,
+            "n": null
+          },
+          "opp": {
+            "city": "Phoenix",
+            "s": -0.31,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.3,
+            "n": 206
+          }
+        },
+        {
+          "team": "PHX",
+          "short": "Suns",
+          "color": "#29127a",
+          "home": {
+            "city": "Phoenix",
+            "s": 0.06,
+            "n": null
+          },
+          "opp": {
+            "city": "New York",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.22,
+            "n": 206
+          }
+        }
+      ],
+      "published": "2026-12-31T23:44:01Z"
+    },
+    "preview-lal-no-20261231": {
+      "tone": [
+        {
+          "team": "LAL",
+          "short": "Lakers",
+          "color": "#552583",
+          "home": {
+            "city": "Los Angeles",
+            "s": -0.01,
+            "n": null
+          },
+          "opp": {
+            "city": "New Orleans",
+            "s": -0.43,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.17,
+            "n": 224
+          }
+        },
+        {
+          "team": "NO",
+          "short": "Pelicans",
+          "color": "#0a2240",
+          "home": {
+            "city": "New Orleans",
+            "s": -0.43,
+            "n": null
+          },
+          "opp": {
+            "city": "Los Angeles",
+            "s": -0.47,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.64,
+            "n": 224
+          }
+        }
+      ],
+      "published": "2026-12-31T23:44:01Z"
+    },
+    "preview-mia-okc-20261231": {
+      "tone": [
+        {
+          "team": "MIA",
+          "short": "Heat",
+          "color": "#98002e",
+          "home": {
+            "city": "Miami",
+            "s": -0.22,
+            "n": null
+          },
+          "opp": {
+            "city": "Oklahoma City",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.18,
+            "n": 120
+          }
+        },
+        {
+          "team": "OKC",
+          "short": "Thunder",
+          "color": "#007ac1",
+          "home": {
+            "city": "Oklahoma City",
+            "s": 0.22,
+            "n": null
+          },
+          "opp": {
+            "city": "Miami",
+            "s": 0.52,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.03,
+            "n": 120
+          }
+        }
+      ],
+      "published": "2026-12-31T23:44:01Z"
+    },
     "recap-wsh-tor-20261230": {
       "tone": [
         {

@@ -1,6 +1,96 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "preview-nyr-dal-20261231": {
+      "tone": [
+        {
+          "team": "NYR",
+          "short": "Rangers",
+          "color": "#0056ae",
+          "home": {
+            "city": "New York",
+            "s": 0.29,
+            "n": null
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.07,
+            "n": 39
+          }
+        },
+        {
+          "team": "DAL",
+          "short": "Stars",
+          "color": "#20864c",
+          "home": {
+            "city": "Dallas",
+            "s": 0.28,
+            "n": null
+          },
+          "opp": {
+            "city": "New York",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.05,
+            "n": 39
+          }
+        }
+      ],
+      "published": "2026-12-31T23:44:01Z"
+    },
+    "preview-wpg-cgy-20261231": {
+      "tone": [
+        {
+          "team": "WPG",
+          "short": "Jets",
+          "color": "#002d62",
+          "home": {
+            "city": "Winnipeg",
+            "s": 0.02,
+            "n": null
+          },
+          "opp": {
+            "city": "Calgary",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.02,
+            "n": 32
+          }
+        },
+        {
+          "team": "CGY",
+          "short": "Flames",
+          "color": "#dd1a32",
+          "home": {
+            "city": "Calgary",
+            "s": 0.23,
+            "n": null
+          },
+          "opp": {
+            "city": "Winnipeg",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.16,
+            "n": 32
+          }
+        }
+      ],
+      "published": "2026-12-31T23:44:01Z"
+    },
     "recap-buf-fla-20261230": {
       "tone": [
         {
