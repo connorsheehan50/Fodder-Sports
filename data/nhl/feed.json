@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-31T23:41:53Z",
+  "updated": "2026-12-31T23:43:52Z",
   "items": [
+    {
+      "id": "preview-nyr-dal-20261231",
+      "type": "preview",
+      "date": "Dec. 31",
+      "teams": [
+        "NYR",
+        "DAL"
+      ],
+      "teams_full": [
+        "New York Rangers",
+        "Dallas Stars"
+      ],
+      "title": "Rangers at Stars",
+      "desc": "The Rangers visit the Stars on New Year's Eve in the final NHL game of 2026, with New York riding a three-game win streak and Dallas missing its top two scorers.",
+      "url": "/nhl/pages/rangers-at-stars-20261231.html",
+      "because": null
+    },
+    {
+      "id": "preview-wpg-cgy-20261231",
+      "type": "preview",
+      "date": "Dec. 31",
+      "teams": [
+        "WPG",
+        "CGY"
+      ],
+      "teams_full": [
+        "Winnipeg Jets",
+        "Calgary Flames"
+      ],
+      "title": "Jets at Flames",
+      "desc": "Winnipeg wants to shake off a 5-0 loss to San Jose, while Calgary looks to extend a two-game home winning run against a Jets club it has not met this season.",
+      "url": "/nhl/pages/jets-at-flames-20261231.html",
+      "because": null
+    },
     {
       "id": "recap-buf-fla-20261230",
       "type": "recap",

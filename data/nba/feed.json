@@ -1,6 +1,57 @@
 {
-  "updated": "2026-12-31T23:41:53Z",
+  "updated": "2026-12-31T23:43:52Z",
   "items": [
+    {
+      "id": "preview-ny-phx-20261231",
+      "type": "preview",
+      "date": "Dec. 31",
+      "teams": [
+        "NY",
+        "PHX"
+      ],
+      "teams_full": [
+        "New York Knicks",
+        "Phoenix Suns"
+      ],
+      "title": "Knicks at Suns",
+      "desc": "New York wants to carry momentum from its win over Brooklyn into a six-game Western trip, while Phoenix looks to ride Devin Booker's hot streak through a five-game homestand.",
+      "url": "/nba/pages/knicks-at-suns-20261231.html",
+      "because": null
+    },
+    {
+      "id": "preview-lal-no-20261231",
+      "type": "preview",
+      "date": "Dec. 31",
+      "teams": [
+        "LAL",
+        "NO"
+      ],
+      "teams_full": [
+        "Los Angeles Lakers",
+        "New Orleans Pelicans"
+      ],
+      "title": "Lakers at Pelicans",
+      "desc": "Los Angeles, 25-8 and 7-3 over its last 10, visits a New Orleans team on a nine-game losing streak that must play without Zion Williamson.",
+      "url": "/nba/pages/lakers-at-pelicans-20261231.html",
+      "because": null
+    },
+    {
+      "id": "preview-mia-okc-20261231",
+      "type": "preview",
+      "date": "Dec. 31",
+      "teams": [
+        "MIA",
+        "OKC"
+      ],
+      "teams_full": [
+        "Miami Heat",
+        "Oklahoma City Thunder"
+      ],
+      "title": "Heat at Thunder",
+      "desc": "Oklahoma City, 8-2 over its last 10, hosts a Miami team trying to end a four-game losing streak and fix its depth and defense.",
+      "url": "/nba/pages/heat-at-thunder-20261231.html",
+      "because": null
+    },
     {
       "id": "recap-wsh-tor-20261230",
       "type": "recap",
