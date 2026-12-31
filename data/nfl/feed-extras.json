@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "ravens-at-bengals-w17": {
+      "tone": [
+        {
+          "team": "BAL",
+          "short": "Ravens",
+          "color": "#241773",
+          "home": {
+            "city": "Baltimore",
+            "s": -0.26,
+            "n": null
+          },
+          "opp": {
+            "city": "Cincinnati",
+            "s": -0.15,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.45,
+            "n": null
+          }
+        },
+        {
+          "team": "CIN",
+          "short": "Bengals",
+          "color": "#cf3704",
+          "home": {
+            "city": "Cincinnati",
+            "s": 0.29,
+            "n": null
+          },
+          "opp": {
+            "city": "Baltimore",
+            "s": 0.0,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.19,
+            "n": null
+          }
+        }
+      ],
+      "published": "2026-12-30T21:41:31Z"
+    },
     "recap-nyg-det-w16": {
       "tone": [
         {
