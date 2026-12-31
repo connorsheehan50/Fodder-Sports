@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-30T19:32:27Z",
+  "updated": "2026-12-31T23:41:53Z",
   "items": [
+    {
+      "id": "recap-wsh-tor-20261230",
+      "type": "recap",
+      "date": "Dec. 30",
+      "teams": [
+        "WSH",
+        "TOR"
+      ],
+      "teams_full": [
+        "Washington Wizards",
+        "Toronto Raptors"
+      ],
+      "title": "Raptors 113, Wizards 100: Barrett Scores 35 as Toronto Wins the Glass",
+      "desc": "Toronto beat Washington 113-100 behind RJ Barrett's season-high 35 points and a 44-29 rebounding edge, winning its second straight while the Wizards, missing Kyshawn George and Will Riley, dropped to 12-22.",
+      "url": "/nba/pages/wizards-at-raptors-recap-20261230.html",
+      "because": null
+    },
+    {
+      "id": "recap-bos-chi-20261230",
+      "type": "recap",
+      "date": "Dec. 30",
+      "teams": [
+        "BOS",
+        "CHI"
+      ],
+      "teams_full": [
+        "Boston Celtics",
+        "Chicago Bulls"
+      ],
+      "title": "Celtics 115, Bulls 100: Boston Finishes December Unbeaten",
+      "desc": "The Celtics extended their winning streak to 13 games and finished December unbeaten, while the Bulls lost their third straight game and fell to 13-20.",
+      "url": "/nba/pages/celtics-at-bulls-recap-20261230.html",
+      "because": null
+    },
     {
       "id": "preview-no-det-20261230",
       "type": "preview",

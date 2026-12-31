@@ -1,6 +1,57 @@
 {
-  "updated": "2026-12-30T19:32:27Z",
+  "updated": "2026-12-31T23:41:53Z",
   "items": [
+    {
+      "id": "recap-buf-fla-20261230",
+      "type": "recap",
+      "date": "Dec. 30",
+      "teams": [
+        "BUF",
+        "FLA"
+      ],
+      "teams_full": [
+        "Buffalo Sabres",
+        "Florida Panthers"
+      ],
+      "title": "Panthers 4, Sabres 3: Tkachuk Shootout Goal Gives Florida Win After Rally",
+      "desc": "Florida rallied from a 3-1 deficit and beat Buffalo in a six-round shootout, while the Sabres played without Jack Quinn and Josh Norris.",
+      "url": "/nhl/pages/sabres-at-panthers-recap-20261230.html",
+      "because": null
+    },
+    {
+      "id": "recap-wsh-nyi-20261230",
+      "type": "recap",
+      "date": "Dec. 30",
+      "teams": [
+        "WSH",
+        "NYI"
+      ],
+      "teams_full": [
+        "Washington Capitals",
+        "New York Islanders"
+      ],
+      "title": "Capitals 4, Islanders 2: Dubois Scores Twice as Injuries Thin New York",
+      "desc": "Washington rallied from two goals down to beat New York, which finished the game without Ryan Pulock, Ben Hutton, and Victor Eklund.",
+      "url": "/nhl/pages/capitals-at-islanders-recap-20261230.html",
+      "because": null
+    },
+    {
+      "id": "recap-edm-bos-20261230",
+      "type": "recap",
+      "date": "Dec. 30",
+      "teams": [
+        "EDM",
+        "BOS"
+      ],
+      "teams_full": [
+        "Edmonton Oilers",
+        "Boston Bruins"
+      ],
+      "title": "Oilers 4, Bruins 1: Power Play Carries Edmonton to 12th Win in 14",
+      "desc": "Edmonton's power play produced both first-period goals, and the Oilers pulled away to beat a Bruins team that took its first loss since the holiday break.",
+      "url": "/nhl/pages/oilers-at-bruins-recap-20261230.html",
+      "because": null
+    },
     {
       "id": "preview-wsh-nyi-20261230",
       "type": "preview",
