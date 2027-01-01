@@ -1,8 +1,25 @@
 {
-  "updated": "2026-12-29T21:50:40Z",
+  "updated": "2027-01-01T21:41:20Z",
   "week": 13,
   "season": 2026,
   "items": [
+    {
+      "id": "recap-bal-cin-w17",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "BAL",
+        "CIN"
+      ],
+      "teams_full": [
+        "Baltimore Ravens",
+        "Cincinnati Bengals"
+      ],
+      "title": "Bengals 37, Ravens 30 (OT): Brissett's Late Fumble Hands the Bengals the AFC North in Overtime",
+      "desc": "Baltimore fumbled away a field-goal chance in the final minute, and Burrow and Chase, with Lawrence's back-to-back sacks, finished the job in overtime.",
+      "url": "/nfl/pages/ravens-at-bengals-recap-w17.html",
+      "because": null
+    },
     {
       "id": "commanders-at-jaguars-w17",
       "type": "preview",
