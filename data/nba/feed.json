@@ -1,6 +1,108 @@
 {
-  "updated": "2027-01-01T17:29:30Z",
+  "updated": "2027-01-01T19:43:43Z",
   "items": [
+    {
+      "id": "preview-sa-wsh-20270101",
+      "type": "preview",
+      "date": "Jan. 1",
+      "teams": [
+        "SA",
+        "WSH"
+      ],
+      "teams_full": [
+        "San Antonio Spurs",
+        "Washington Wizards"
+      ],
+      "title": "Spurs at Wizards",
+      "desc": "The Spurs visit the Wizards on a seven-game winning streak, while Washington rebuilds after trading Anthony Davis to the Warriors.",
+      "url": "/nba/pages/spurs-at-wizards-20270101.html",
+      "because": null
+    },
+    {
+      "id": "preview-dal-hou-20270101",
+      "type": "preview",
+      "date": "Jan. 1",
+      "teams": [
+        "DAL",
+        "HOU"
+      ],
+      "teams_full": [
+        "Dallas Mavericks",
+        "Houston Rockets"
+      ],
+      "title": "Mavericks at Rockets",
+      "desc": "The Mavericks try to extend a five-game winning streak at Houston with Cooper Flagg doubtful, while the Rockets look to snap a three-game losing streak at Toyota Center.",
+      "url": "/nba/pages/mavericks-at-rockets-20270101.html",
+      "because": null
+    },
+    {
+      "id": "preview-orl-det-20270101",
+      "type": "preview",
+      "date": "Jan. 1",
+      "teams": [
+        "ORL",
+        "DET"
+      ],
+      "teams_full": [
+        "Orlando Magic",
+        "Detroit Pistons"
+      ],
+      "title": "Magic at Pistons",
+      "desc": "Orlando, at 18-15, visits Detroit, at 20-13, on New Year's Day, with the Magic waiting on Paolo Banchero and Franz Wagner and the Pistons still without Cade Cunningham.",
+      "url": "/nba/pages/magic-at-pistons-20270101.html",
+      "because": null
+    },
+    {
+      "id": "preview-lac-tor-20270101",
+      "type": "preview",
+      "date": "Jan. 1",
+      "teams": [
+        "LAC",
+        "TOR"
+      ],
+      "teams_full": [
+        "LA Clippers",
+        "Toronto Raptors"
+      ],
+      "title": "Clippers at Raptors",
+      "desc": "Toronto, without Scottie Barnes and Kawhi Leonard, looks for a third straight win, while Los Angeles, on a four-game skid, looks to steady a backcourt built around Darius Garland and Keaton Wagler.",
+      "url": "/nba/pages/clippers-at-raptors-20270101.html",
+      "because": null
+    },
+    {
+      "id": "preview-bos-utah-20270101",
+      "type": "preview",
+      "date": "Jan. 1",
+      "teams": [
+        "BOS",
+        "UTAH"
+      ],
+      "teams_full": [
+        "Boston Celtics",
+        "Utah Jazz"
+      ],
+      "title": "Celtics at Jazz",
+      "desc": "Boston, riding a 13-game winning streak, visits a Utah team that is missing at least five players and has lost its last two games.",
+      "url": "/nba/pages/celtics-at-jazz-20270101.html",
+      "because": null
+    },
+    {
+      "id": "preview-phi-mil-20270101",
+      "type": "preview",
+      "date": "Jan. 1",
+      "teams": [
+        "PHI",
+        "MIL"
+      ],
+      "teams_full": [
+        "Philadelphia 76ers",
+        "Milwaukee Bucks"
+      ],
+      "title": "76ers at Bucks",
+      "desc": "The Sixers try to finish their road trip in Milwaukee, where a Bucks team on a 12-game losing streak is looking to Brayden Burries and Kel'el Ware while it weighs trades.",
+      "url": "/nba/pages/76ers-at-bucks-20270101.html",
+      "because": null
+    },
     {
       "id": "recap-mil-atl-20261231",
       "type": "recap",

@@ -1,6 +1,91 @@
 {
-  "updated": "2027-01-01T17:29:31Z",
+  "updated": "2027-01-01T19:43:43Z",
   "items": [
+    {
+      "id": "preview-min-pit-20270101",
+      "type": "preview",
+      "date": "Jan. 1",
+      "teams": [
+        "MIN",
+        "PIT"
+      ],
+      "teams_full": [
+        "Minnesota Wild",
+        "Pittsburgh Penguins"
+      ],
+      "title": "Wild at Penguins",
+      "desc": "Minnesota arrives in first place in the Central with Kirill Kaprizov on a five-game point streak, while Pittsburgh tries to end a four-game losing streak and keep its young players growing.",
+      "url": "/nhl/pages/wild-at-penguins-20270101.html",
+      "because": null
+    },
+    {
+      "id": "preview-fla-nsh-20270101",
+      "type": "preview",
+      "date": "Jan. 1",
+      "teams": [
+        "FLA",
+        "NSH"
+      ],
+      "teams_full": [
+        "Florida Panthers",
+        "Nashville Predators"
+      ],
+      "title": "Panthers at Predators",
+      "desc": "Florida, second in the Atlantic Division, visits Nashville on New Year's Day for a rematch of its 3-2 overtime win, while the Predators ride a six-game point streak into a game without Mavrik Bourque.",
+      "url": "/nhl/pages/panthers-at-predators-20270101.html",
+      "because": null
+    },
+    {
+      "id": "preview-phi-sj-20270101",
+      "type": "preview",
+      "date": "Jan. 1",
+      "teams": [
+        "PHI",
+        "SJ"
+      ],
+      "teams_full": [
+        "Philadelphia Flyers",
+        "San Jose Sharks"
+      ],
+      "title": "Flyers at Sharks",
+      "desc": "The Philadelphia Flyers try to bounce back from back-to-back 3-1 losses at San Jose, where the Sharks are 8-2-0 over their last 10 games and still chasing a playoff spot.",
+      "url": "/nhl/pages/flyers-at-sharks-20270101.html",
+      "because": null
+    },
+    {
+      "id": "preview-nj-ana-20270101",
+      "type": "preview",
+      "date": "Jan. 1",
+      "teams": [
+        "NJ",
+        "ANA"
+      ],
+      "teams_full": [
+        "New Jersey Devils",
+        "Anaheim Ducks"
+      ],
+      "title": "Devils at Ducks",
+      "desc": "The New Jersey Devils try to end a five-game losing streak at Anaheim, where the Ducks must do without goalie Ville Husso for four to six weeks.",
+      "url": "/nhl/pages/devils-at-ducks-20270101.html",
+      "because": null
+    },
+    {
+      "id": "preview-bos-chi-20270101",
+      "type": "preview",
+      "date": "Jan. 1",
+      "teams": [
+        "BOS",
+        "CHI"
+      ],
+      "teams_full": [
+        "Boston Bruins",
+        "Chicago Blackhawks"
+      ],
+      "title": "Bruins at Blackhawks",
+      "desc": "Boston, still without four injured players, visits Chicago in an Original Six matchup between teams that are 3-7 and 2-8 over their last 10, with Connor Bedard and Bowen Byram still out.",
+      "url": "/nhl/pages/bruins-at-blackhawks-20270101.html",
+      "because": null
+    },
     {
       "id": "recap-col-utah-20261231",
       "type": "recap",
