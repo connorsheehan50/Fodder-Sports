@@ -1,6 +1,276 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "preview-sa-wsh-20270101": {
+      "tone": [
+        {
+          "team": "SA",
+          "short": "Spurs",
+          "color": "#000000",
+          "home": {
+            "city": "San Antonio",
+            "s": 0.38,
+            "n": null
+          },
+          "opp": {
+            "city": "Washington",
+            "s": 0.18,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.25,
+            "n": 219
+          }
+        },
+        {
+          "team": "WSH",
+          "short": "Wizards",
+          "color": "#e31837",
+          "home": {
+            "city": "Washington",
+            "s": -0.19,
+            "n": null
+          },
+          "opp": {
+            "city": "San Antonio",
+            "s": -0.13,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.25,
+            "n": 219
+          }
+        }
+      ],
+      "published": "2027-01-01T19:43:56Z"
+    },
+    "preview-dal-hou-20270101": {
+      "tone": [
+        {
+          "team": "DAL",
+          "short": "Mavericks",
+          "color": "#0064b1",
+          "home": {
+            "city": "Dallas",
+            "s": 0.42,
+            "n": null
+          },
+          "opp": {
+            "city": "Houston",
+            "s": 0.38,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.36,
+            "n": 175
+          }
+        },
+        {
+          "team": "HOU",
+          "short": "Rockets",
+          "color": "#ce0e2d",
+          "home": {
+            "city": "Houston",
+            "s": -0.37,
+            "n": null
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": -0.18,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.4,
+            "n": 175
+          }
+        }
+      ],
+      "published": "2027-01-01T19:43:56Z"
+    },
+    "preview-orl-det-20270101": {
+      "tone": [
+        {
+          "team": "ORL",
+          "short": "Magic",
+          "color": "#0150b5",
+          "home": {
+            "city": "Orlando",
+            "s": 0.14,
+            "n": null
+          },
+          "opp": {
+            "city": "Detroit",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.02,
+            "n": 57
+          }
+        },
+        {
+          "team": "DET",
+          "short": "Pistons",
+          "color": "#c8102e",
+          "home": {
+            "city": "Detroit",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Orlando",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.06,
+            "n": 57
+          }
+        }
+      ],
+      "published": "2027-01-01T19:43:56Z"
+    },
+    "preview-lac-tor-20270101": {
+      "tone": [
+        {
+          "team": "LAC",
+          "short": "Clippers",
+          "color": "#12173f",
+          "home": {
+            "city": "LA",
+            "s": -0.4,
+            "n": null
+          },
+          "opp": {
+            "city": "Toronto",
+            "s": -0.4,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.46,
+            "n": 85
+          }
+        },
+        {
+          "team": "TOR",
+          "short": "Raptors",
+          "color": "#d91244",
+          "home": {
+            "city": "Toronto",
+            "s": -0.09,
+            "n": null
+          },
+          "opp": {
+            "city": "LA",
+            "s": -0.29,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.24,
+            "n": 85
+          }
+        }
+      ],
+      "published": "2027-01-01T19:43:56Z"
+    },
+    "preview-bos-utah-20270101": {
+      "tone": [
+        {
+          "team": "BOS",
+          "short": "Celtics",
+          "color": "#008348",
+          "home": {
+            "city": "Boston",
+            "s": 0.49,
+            "n": null
+          },
+          "opp": {
+            "city": "Utah",
+            "s": 0.35,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.5,
+            "n": 123
+          }
+        },
+        {
+          "team": "UTAH",
+          "short": "Jazz",
+          "color": "#4e008e",
+          "home": {
+            "city": "Utah",
+            "s": -0.11,
+            "n": null
+          },
+          "opp": {
+            "city": "Boston",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.17,
+            "n": 123
+          }
+        }
+      ],
+      "published": "2027-01-01T19:43:56Z"
+    },
+    "preview-phi-mil-20270101": {
+      "tone": [
+        {
+          "team": "PHI",
+          "short": "76ers",
+          "color": "#1d428a",
+          "home": {
+            "city": "Philadelphia",
+            "s": 0.07,
+            "n": null
+          },
+          "opp": {
+            "city": "Milwaukee",
+            "s": -0.27,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.04,
+            "n": 149
+          }
+        },
+        {
+          "team": "MIL",
+          "short": "Bucks",
+          "color": "#00471b",
+          "home": {
+            "city": "Milwaukee",
+            "s": -0.33,
+            "n": null
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": -0.52,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.48,
+            "n": 149
+          }
+        }
+      ],
+      "published": "2027-01-01T19:43:56Z"
+    },
     "recap-mil-atl-20261231": {
       "tone": [
         {

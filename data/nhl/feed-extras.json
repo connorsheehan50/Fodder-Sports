@@ -1,6 +1,231 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "preview-min-pit-20270101": {
+      "tone": [
+        {
+          "team": "MIN",
+          "short": "Wild",
+          "color": "#124734",
+          "home": {
+            "city": "Minnesota",
+            "s": -0.03,
+            "n": null
+          },
+          "opp": {
+            "city": "Pittsburgh",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.09,
+            "n": 85
+          }
+        },
+        {
+          "team": "PIT",
+          "short": "Penguins",
+          "color": "#000000",
+          "home": {
+            "city": "Pittsburgh",
+            "s": -0.24,
+            "n": null
+          },
+          "opp": {
+            "city": "Minnesota",
+            "s": -0.29,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.23,
+            "n": 85
+          }
+        }
+      ],
+      "published": "2027-01-01T19:43:56Z"
+    },
+    "preview-fla-nsh-20270101": {
+      "tone": [
+        {
+          "team": "FLA",
+          "short": "Panthers",
+          "color": "#e51937",
+          "home": {
+            "city": "Florida",
+            "s": 0.38,
+            "n": null
+          },
+          "opp": {
+            "city": "Nashville",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.31,
+            "n": 46
+          }
+        },
+        {
+          "team": "NSH",
+          "short": "Predators",
+          "color": "#966502",
+          "home": {
+            "city": "Nashville",
+            "s": 0.51,
+            "n": null
+          },
+          "opp": {
+            "city": "Florida",
+            "s": 0.1,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": 46
+          }
+        }
+      ],
+      "published": "2027-01-01T19:43:56Z"
+    },
+    "preview-phi-sj-20270101": {
+      "tone": [
+        {
+          "team": "PHI",
+          "short": "Flyers",
+          "color": "#d53201",
+          "home": {
+            "city": "Philadelphia",
+            "s": -0.04,
+            "n": null
+          },
+          "opp": {
+            "city": "San Jose",
+            "s": -0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.17,
+            "n": 73
+          }
+        },
+        {
+          "team": "SJ",
+          "short": "Sharks",
+          "color": "#00788a",
+          "home": {
+            "city": "San Jose",
+            "s": 0.19,
+            "n": null
+          },
+          "opp": {
+            "city": "Philadelphia",
+            "s": -0.03,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.02,
+            "n": 73
+          }
+        }
+      ],
+      "published": "2027-01-01T19:43:56Z"
+    },
+    "preview-nj-ana-20270101": {
+      "tone": [
+        {
+          "team": "NJ",
+          "short": "Devils",
+          "color": "#e30b2b",
+          "home": {
+            "city": "New Jersey",
+            "s": -0.08,
+            "n": null
+          },
+          "opp": {
+            "city": "Anaheim",
+            "s": -0.16,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.03,
+            "n": 77
+          }
+        },
+        {
+          "team": "ANA",
+          "short": "Ducks",
+          "color": "#cf3d02",
+          "home": {
+            "city": "Anaheim",
+            "s": -0.26,
+            "n": null
+          },
+          "opp": {
+            "city": "New Jersey",
+            "s": -0.03,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.02,
+            "n": 77
+          }
+        }
+      ],
+      "published": "2027-01-01T19:43:56Z"
+    },
+    "preview-bos-chi-20270101": {
+      "tone": [
+        {
+          "team": "BOS",
+          "short": "Bruins",
+          "color": "#231f20",
+          "home": {
+            "city": "Boston",
+            "s": 0.27,
+            "n": null
+          },
+          "opp": {
+            "city": "Chicago",
+            "s": -0.07,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.06,
+            "n": 101
+          }
+        },
+        {
+          "team": "CHI",
+          "short": "Blackhawks",
+          "color": "#e31937",
+          "home": {
+            "city": "Chicago",
+            "s": 0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Boston",
+            "s": -0.34,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.06,
+            "n": 101
+          }
+        }
+      ],
+      "published": "2027-01-01T19:43:56Z"
+    },
     "recap-col-utah-20261231": {
       "tone": [
         {
