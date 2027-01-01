@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "commanders-at-jaguars-w17",
+      "type": "preview",
+      "date": "Sat, Jan. 2 · 4:30 PM ET",
+      "teams": [
+        "WAS",
+        "JAX"
+      ],
+      "teams_full": [
+        "Washington Commanders",
+        "Jacksonville Jaguars"
+      ],
+      "title": "#17 Washington at #5 Jacksonville",
+      "desc": "Commanders need a win in Jacksonville to stay alive in the NFC East, and the Jaguars are unbeaten at home",
+      "url": "/nfl/pages/commanders-at-jaguars-w17.html",
+      "because": null
+    },
+    {
       "id": "ravens-at-bengals-w17",
       "type": "preview",
       "date": "Thu, Dec. 31 · 8:15 PM ET",
