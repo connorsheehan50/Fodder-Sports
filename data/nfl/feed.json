@@ -4,6 +4,23 @@
   "season": 2026,
   "items": [
     {
+      "id": "chiefs-at-chargers-w17",
+      "type": "preview",
+      "date": "Sat, Jan. 2 · 8:00 PM ET",
+      "teams": [
+        "KC",
+        "LAC"
+      ],
+      "teams_full": [
+        "Kansas City Chiefs",
+        "Los Angeles Chargers"
+      ],
+      "title": "#8 Kansas City at #31 Chargers",
+      "desc": "Chiefs can clinch a playoff spot at SoFi Stadium against a Chargers team playing out the string",
+      "url": "/nfl/pages/chiefs-at-chargers-w17.html",
+      "because": null
+    },
+    {
       "id": "recap-bal-cin-w17",
       "type": "recap",
       "date": "Dec. 31",
