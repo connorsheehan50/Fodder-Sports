@@ -1,6 +1,51 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "recap-bal-cin-w17": {
+      "tone": [
+        {
+          "team": "CIN",
+          "short": "Bengals",
+          "color": "#cf3704",
+          "home": {
+            "city": "Cincinnati",
+            "s": 0.53,
+            "n": 14
+          },
+          "opp": {
+            "city": "Baltimore",
+            "s": 0.44,
+            "n": 10
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.31,
+            "n": 116
+          }
+        },
+        {
+          "team": "BAL",
+          "short": "Ravens",
+          "color": "#241773",
+          "home": {
+            "city": "Baltimore",
+            "s": -0.33,
+            "n": 10
+          },
+          "opp": {
+            "city": "Cincinnati",
+            "s": -0.1,
+            "n": 14
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.48,
+            "n": 116
+          }
+        }
+      ],
+      "published": "2027-01-01T21:42:08Z"
+    },
     "commanders-at-jaguars-w17": {
       "tone": [
         {
