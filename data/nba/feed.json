@@ -1,6 +1,159 @@
 {
-  "updated": "2026-12-31T23:43:52Z",
+  "updated": "2027-01-01T17:29:30Z",
   "items": [
+    {
+      "id": "recap-mil-atl-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "MIL",
+        "ATL"
+      ],
+      "teams_full": [
+        "Milwaukee Bucks",
+        "Atlanta Hawks"
+      ],
+      "title": "Hawks 128, Bucks 111: Alexander-Walker's 32 Points Sink Milwaukee's 12th Straight Loss",
+      "desc": "Nickeil Alexander-Walker scored 32 points and Atlanta pulled away in the second half, while Brayden Burries, Kel'el Ware and Nate Ament combined for 72 points in a losing effort for the Bucks.",
+      "url": "/nba/pages/bucks-at-hawks-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-lac-cle-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "LAC",
+        "CLE"
+      ],
+      "teams_full": [
+        "LA Clippers",
+        "Cleveland Cavaliers"
+      ],
+      "title": "Cavaliers 135, Clippers 123: Donovan Mitchell's 42 Points Power Cleveland Past Los Angeles",
+      "desc": "Cleveland used Donovan Mitchell's season-high 42 points and a third-quarter run to beat the Clippers, who lost a fourth straight game while Darius Garland and Max Strus faced their former team for the first time.",
+      "url": "/nba/pages/clippers-at-cavaliers-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-mia-okc-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "MIA",
+        "OKC"
+      ],
+      "teams_full": [
+        "Miami Heat",
+        "Oklahoma City Thunder"
+      ],
+      "title": "Thunder 114, Heat 109: Gilgeous-Alexander and McCain Hold Off Miami",
+      "desc": "Oklahoma City beat Miami 114-109 behind 40 points from Shai Gilgeous-Alexander and two late threes from Jared McCain, and the Heat lost their fifth straight despite 27 points from Giannis Antetokounmpo.",
+      "url": "/nba/pages/heat-at-thunder-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-ny-phx-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "NY",
+        "PHX"
+      ],
+      "teams_full": [
+        "New York Knicks",
+        "Phoenix Suns"
+      ],
+      "title": "Suns 121, Knicks 102: Booker and the Bench Bury the Defending Champs",
+      "desc": "Devin Booker scored 37 and the Phoenix bench outscored New York 55-18 as the Suns beat the defending champion Knicks, while Jalen Brunson's slump and a thin rotation left New York at .500.",
+      "url": "/nba/pages/knicks-at-suns-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-lal-no-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "LAL",
+        "NO"
+      ],
+      "teams_full": [
+        "Los Angeles Lakers",
+        "New Orleans Pelicans"
+      ],
+      "title": "Lakers 116, Pelicans 111: Doncic and Reaves Hold Off New Orleans",
+      "desc": "Luka Doncic and Austin Reaves combined for 69 points as the Lakers survived a late New Orleans rally for a 116-111 win that started 2027 on a three-game streak, while the Pelicans lost their 10th straight game.",
+      "url": "/nba/pages/lakers-at-pelicans-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-orl-ind-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "ORL",
+        "IND"
+      ],
+      "teams_full": [
+        "Orlando Magic",
+        "Indiana Pacers"
+      ],
+      "title": "Magic 135, Pacers 110: Orlando Sinks 20 Threes and Dishes 40 Assists in Indiana",
+      "desc": "Orlando shot 47.6 percent from three and handed out a season-high 40 assists to roll past an Indiana team that was without Tyrese Haliburton again.",
+      "url": "/nba/pages/magic-at-pacers-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-bkn-sac-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "BKN",
+        "SAC"
+      ],
+      "teams_full": [
+        "Brooklyn Nets",
+        "Sacramento Kings"
+      ],
+      "title": "Nets 129, Kings 105: Murphy and Brown Lead a Brooklyn Rout of Sacramento",
+      "desc": "The Nets rolled past the Kings 129-105 on New Year's Eve, with Trey Murphy III's seven threes and Mikel Brown Jr.'s rookie night overwhelming a Sacramento team that fell to 4-28.",
+      "url": "/nba/pages/nets-at-kings-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-den-min-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "DEN",
+        "MIN"
+      ],
+      "teams_full": [
+        "Denver Nuggets",
+        "Minnesota Timberwolves"
+      ],
+      "title": "Nuggets 123, Timberwolves 114: Murray and Johnson Power Denver Past a Shorthanded Minnesota",
+      "desc": "The Nuggets avenged a Dec. 28 loss by outscoring a short-handed Timberwolves team 70-61 after halftime, with Jamal Murray's 32 points leading the way.",
+      "url": "/nba/pages/nuggets-at-timberwolves-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-sa-cha-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "SA",
+        "CHA"
+      ],
+      "teams_full": [
+        "San Antonio Spurs",
+        "Charlotte Hornets"
+      ],
+      "title": "Spurs 115, Hornets 93: Second-Half Surge Carries San Antonio to Seventh Straight Win",
+      "desc": "San Antonio outscored Charlotte 60-35 after halftime to win its seventh straight game, while the Hornets lost for only the second time in 11 games and saw their five-game win streak end.",
+      "url": "/nba/pages/spurs-at-hornets-recap-20261231.html",
+      "because": null
+    },
     {
       "id": "preview-ny-phx-20261231",
       "type": "preview",

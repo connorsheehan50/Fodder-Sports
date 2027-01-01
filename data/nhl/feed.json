@@ -1,6 +1,142 @@
 {
-  "updated": "2026-12-31T23:43:52Z",
+  "updated": "2027-01-01T17:29:31Z",
   "items": [
+    {
+      "id": "recap-col-utah-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "COL",
+        "UTA"
+      ],
+      "teams_full": [
+        "Colorado Avalanche",
+        "Utah Mammoth"
+      ],
+      "title": "Mammoth 2, Avalanche 1: Utah Rallies Late in the Winter Classic",
+      "desc": "Utah scored twice in the final six minutes to beat Colorado 2-1 in its first Winter Classic, while the Avalanche lost a lead they held for most of the game after two late faceoff losses.",
+      "url": "/nhl/pages/avalanche-at-mammoth-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-stl-vgk-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "STL",
+        "VGK"
+      ],
+      "teams_full": [
+        "St. Louis Blues",
+        "Vegas Golden Knights"
+      ],
+      "title": "Blues 4, Golden Knights 2: A Second-Period Surge Sinks Vegas",
+      "desc": "St. Louis answered each Vegas goal, then scored three straight to beat the Golden Knights 4-2 on New Year's Eve and end 2026 on a winning note, while Vegas closed the year on a 3-3-5 skid.",
+      "url": "/nhl/pages/blues-at-golden-knights-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-mtl-tb-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "MTL",
+        "TB"
+      ],
+      "teams_full": [
+        "Montreal Canadiens",
+        "Tampa Bay Lightning"
+      ],
+      "title": "Canadiens 4, Lightning 1: Hutson Drives Montreal Past Tampa Bay Without Kucherov",
+      "desc": "Montreal beat Tampa Bay 4-1 in the first game since the Lightning suspended Nikita Kucherov, with Lane Hutson and Cole Caufield driving the offense.",
+      "url": "/nhl/pages/canadiens-at-lightning-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-wsh-cbj-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "WSH",
+        "CBJ"
+      ],
+      "teams_full": [
+        "Washington Capitals",
+        "Columbus Blue Jackets"
+      ],
+      "title": "Capitals 8, Blue Jackets 3: Protas and Strome Lead a Second-Period Rout",
+      "desc": "Washington beat Columbus 8-3 to reach five straight wins and return to a playoff spot, while the Blue Jackets closed a solid December with a lopsided loss.",
+      "url": "/nhl/pages/capitals-at-blue-jackets-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-car-det-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "CAR",
+        "DET"
+      ],
+      "teams_full": [
+        "Carolina Hurricanes",
+        "Detroit Red Wings"
+      ],
+      "title": "Hurricanes 5, Red Wings 3: Carrier's Third-Period Goal Sinks Detroit on New Year's Eve",
+      "desc": "Carolina built a 3-0 first-period lead, Detroit fought back to tie the game, and William Carrier's go-ahead goal gave the defending champions the final word on 2026.",
+      "url": "/nhl/pages/hurricanes-at-red-wings-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-wpg-cgy-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "WPG",
+        "CGY"
+      ],
+      "teams_full": [
+        "Winnipeg Jets",
+        "Calgary Flames"
+      ],
+      "title": "Flames 5, Jets 2: Sharangovich Passes Grabovski as Calgary Holds Off Winnipeg",
+      "desc": "Calgary beat Winnipeg 5-2 on Dec. 31, with Yegor Sharangovich and Mikael Backlund each scoring twice, while the Jets remained below the playoff line.",
+      "url": "/nhl/pages/jets-at-flames-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-pit-ott-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "PIT",
+        "OTT"
+      ],
+      "teams_full": [
+        "Pittsburgh Penguins",
+        "Ottawa Senators"
+      ],
+      "title": "Senators 6, Penguins 3: Giroux Scores Twice as Ottawa Builds a 5-0 Lead",
+      "desc": "Ottawa built a 5-0 lead through two periods behind Claude Giroux and held off a third-period push, while Pittsburgh dropped its fourth straight game.",
+      "url": "/nhl/pages/penguins-at-senators-recap-20261231.html",
+      "because": null
+    },
+    {
+      "id": "recap-nyr-dal-20261231",
+      "type": "recap",
+      "date": "Dec. 31",
+      "teams": [
+        "NYR",
+        "DAL"
+      ],
+      "teams_full": [
+        "New York Rangers",
+        "Dallas Stars"
+      ],
+      "title": "Rangers 5, Stars 4: Kartye and Lafrenière Spark a Third-Period Rally",
+      "desc": "The Rangers rallied from a 4-3 deficit to beat Dallas 5-4 on Dec. 31, while the Stars played without Jason Robertson and Mikko Rantanen, their top two scorers.",
+      "url": "/nhl/pages/rangers-at-stars-recap-20261231.html",
+      "because": null
+    },
     {
       "id": "preview-nyr-dal-20261231",
       "type": "preview",
