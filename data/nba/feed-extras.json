@@ -1,6 +1,456 @@
 {
   "_note": "Built by scripts/build_feed_extras.py from the pages. Do not edit by hand.",
   "items": {
+    "preview-min-ind-20270102": {
+      "tone": [
+        {
+          "team": "MIN",
+          "short": "Timberwolves",
+          "color": "#266092",
+          "home": {
+            "city": "Minnesota",
+            "s": -0.11,
+            "n": null
+          },
+          "opp": {
+            "city": "Indiana",
+            "s": 0.03,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.05,
+            "n": 95
+          }
+        },
+        {
+          "team": "IND",
+          "short": "Pacers",
+          "color": "#0c2340",
+          "home": {
+            "city": "Indiana",
+            "s": -0.42,
+            "n": null
+          },
+          "opp": {
+            "city": "Minnesota",
+            "s": 0.0,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.26,
+            "n": 95
+          }
+        }
+      ],
+      "published": "2027-01-02T19:36:16Z"
+    },
+    "preview-bkn-gs-20270102": {
+      "tone": [
+        {
+          "team": "BKN",
+          "short": "Nets",
+          "color": "#000000",
+          "home": {
+            "city": "Brooklyn",
+            "s": 0.01,
+            "n": null
+          },
+          "opp": {
+            "city": "Golden State",
+            "s": -0.15,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.01,
+            "n": 370
+          }
+        },
+        {
+          "team": "GS",
+          "short": "Warriors",
+          "color": "#9b6b02",
+          "home": {
+            "city": "Golden State",
+            "s": -0.03,
+            "n": null
+          },
+          "opp": {
+            "city": "Brooklyn",
+            "s": -0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.02,
+            "n": 370
+          }
+        }
+      ],
+      "published": "2027-01-02T19:36:16Z"
+    },
+    "preview-dal-atl-20270102": {
+      "tone": [
+        {
+          "team": "DAL",
+          "short": "Mavericks",
+          "color": "#0064b1",
+          "home": {
+            "city": "Dallas",
+            "s": 0.42,
+            "n": null
+          },
+          "opp": {
+            "city": "Atlanta",
+            "s": 0.38,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.34,
+            "n": 161
+          }
+        },
+        {
+          "team": "ATL",
+          "short": "Hawks",
+          "color": "#c8102e",
+          "home": {
+            "city": "Atlanta",
+            "s": -0.12,
+            "n": null
+          },
+          "opp": {
+            "city": "Dallas",
+            "s": 0.12,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.08,
+            "n": 161
+          }
+        }
+      ],
+      "published": "2027-01-02T19:36:16Z"
+    },
+    "preview-lal-chi-20270102": {
+      "tone": [
+        {
+          "team": "LAL",
+          "short": "Lakers",
+          "color": "#552583",
+          "home": {
+            "city": "Los Angeles",
+            "s": 0.21,
+            "n": null
+          },
+          "opp": {
+            "city": "Chicago",
+            "s": 0.36,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.12,
+            "n": 201
+          }
+        },
+        {
+          "team": "CHI",
+          "short": "Bulls",
+          "color": "#ce1141",
+          "home": {
+            "city": "Chicago",
+            "s": -0.13,
+            "n": null
+          },
+          "opp": {
+            "city": "Los Angeles",
+            "s": 0.09,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.1,
+            "n": 201
+          }
+        }
+      ],
+      "published": "2027-01-02T19:36:16Z"
+    },
+    "preview-ny-den-20270102": {
+      "tone": [
+        {
+          "team": "NY",
+          "short": "Knicks",
+          "color": "#1d428a",
+          "home": {
+            "city": "New York",
+            "s": -0.2,
+            "n": null
+          },
+          "opp": {
+            "city": "Denver",
+            "s": -0.21,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.25,
+            "n": 191
+          }
+        },
+        {
+          "team": "DEN",
+          "short": "Nuggets",
+          "color": "#8b6701",
+          "home": {
+            "city": "Denver",
+            "s": 0.08,
+            "n": null
+          },
+          "opp": {
+            "city": "New York",
+            "s": 0.2,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.13,
+            "n": 191
+          }
+        }
+      ],
+      "published": "2027-01-02T19:36:16Z"
+    },
+    "preview-sac-phx-20270102": {
+      "tone": [
+        {
+          "team": "SAC",
+          "short": "Kings",
+          "color": "#5a2d81",
+          "home": {
+            "city": "Sacramento",
+            "s": -0.42,
+            "n": null
+          },
+          "opp": {
+            "city": "Phoenix",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.52,
+            "n": 80
+          }
+        },
+        {
+          "team": "PHX",
+          "short": "Suns",
+          "color": "#29127a",
+          "home": {
+            "city": "Phoenix",
+            "s": 0.14,
+            "n": null
+          },
+          "opp": {
+            "city": "Sacramento",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.07,
+            "n": 80
+          }
+        }
+      ],
+      "published": "2027-01-02T19:36:16Z"
+    },
+    "preview-utah-okc-20270102": {
+      "tone": [
+        {
+          "team": "UTAH",
+          "short": "Jazz",
+          "color": "#4e008e",
+          "home": {
+            "city": "Utah",
+            "s": -0.16,
+            "n": null
+          },
+          "opp": {
+            "city": "Oklahoma City",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.31,
+            "n": 51
+          }
+        },
+        {
+          "team": "OKC",
+          "short": "Thunder",
+          "color": "#007ac1",
+          "home": {
+            "city": "Oklahoma City",
+            "s": 0.19,
+            "n": null
+          },
+          "opp": {
+            "city": "Utah",
+            "s": 0.52,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.03,
+            "n": 51
+          }
+        }
+      ],
+      "published": "2027-01-02T19:36:16Z"
+    },
+    "preview-mia-no-20270102": {
+      "tone": [
+        {
+          "team": "MIA",
+          "short": "Heat",
+          "color": "#98002e",
+          "home": {
+            "city": "Miami",
+            "s": -0.22,
+            "n": null
+          },
+          "opp": {
+            "city": "New Orleans",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.19,
+            "n": 94
+          }
+        },
+        {
+          "team": "NO",
+          "short": "Pelicans",
+          "color": "#0a2240",
+          "home": {
+            "city": "New Orleans",
+            "s": -0.54,
+            "n": null
+          },
+          "opp": {
+            "city": "Miami",
+            "s": -0.48,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.66,
+            "n": 94
+          }
+        }
+      ],
+      "published": "2027-01-02T19:36:16Z"
+    },
+    "preview-bos-por-20270102": {
+      "tone": [
+        {
+          "team": "BOS",
+          "short": "Celtics",
+          "color": "#008348",
+          "home": {
+            "city": "Boston",
+            "s": 0.46,
+            "n": null
+          },
+          "opp": {
+            "city": "Portland",
+            "s": 0.31,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.44,
+            "n": 170
+          }
+        },
+        {
+          "team": "POR",
+          "short": "Trail Blazers",
+          "color": "#de2d31",
+          "home": {
+            "city": "Portland",
+            "s": -0.02,
+            "n": null
+          },
+          "opp": {
+            "city": "Boston",
+            "s": null,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.14,
+            "n": 170
+          }
+        }
+      ],
+      "published": "2027-01-02T19:36:16Z"
+    },
+    "preview-cle-cha-20270102": {
+      "tone": [
+        {
+          "team": "CLE",
+          "short": "Cavaliers",
+          "color": "#860038",
+          "home": {
+            "city": "Cleveland",
+            "s": -0.01,
+            "n": null
+          },
+          "opp": {
+            "city": "Charlotte",
+            "s": 0.14,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": -0.09,
+            "n": 93
+          }
+        },
+        {
+          "team": "CHA",
+          "short": "Hornets",
+          "color": "#007f99",
+          "home": {
+            "city": "Charlotte",
+            "s": 0.34,
+            "n": null
+          },
+          "opp": {
+            "city": "Cleveland",
+            "s": 0.23,
+            "n": null
+          },
+          "nat": {
+            "city": "National",
+            "s": 0.31,
+            "n": 93
+          }
+        }
+      ],
+      "published": "2027-01-02T19:36:16Z"
+    },
     "recap-sa-wsh-20270101": {
       "tone": [
         {
